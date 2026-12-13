@@ -1,1653 +1,424 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-
-
-    <script src="https://cdn.tailwindcss.com"></script>
-
-    
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Dhruv Ladla | Devotional Singer — Official Site</title>
-<meta name="description" content="Dhruv Ladla — Devotional Bhajan & Kirtan Singer from Vrindavan. Book live bhajan sandhya, jagran, wedding sangeet & temple events across India.">
+<meta name="description" content="Dhruv Ladla — Devotional Bhajan & Kirtan Singer from Vrindavan. Book live bhajan sandhya, kirtan, wedding sangeet & temple events across India.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Marcellus&family=Mukta:wght@300;400;500;600;700;800&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
 <style>
-:root{
-  --bg-void:#0b0603;
-  --bg-deep:#160c07;
-  --bg-panel:#1d120a;
-  --bg-panel-2:#241608;
-  --gold:#d9a94f;
-  --gold-bright:#f3cd77;
-  --gold-dim:#8a6a30;
-  --saffron:#ff7a1a;
-  --saffron-deep:#c9450f;
-  --maroon:#5c0f14;
-  --ivory:#f4e9d8;
-  --ivory-dim:#c9b89a;
-  --line:rgba(217,169,79,0.22);
-  --shadow-gold:0 0 40px rgba(217,169,79,0.25);
-  --yt-red:#ff0000;
-  --ig1:#f9ce34; --ig2:#ee2a7b; --ig3:#6228d7;
-  --fb-blue:#1877f2;
-  --sp-green:#1db954;
-  --sp-black:#121212;
-  --ff-display:'Cinzel Decorative', serif;
-  --ff-elegant:'Marcellus', serif;
-  --ff-body:'Mukta', sans-serif;
-  --ff-quote:'Cormorant Garamond', serif;
-}
-*{margin:0;padding:0;box-sizing:border-box;}
-html{scroll-behavior:smooth;}
-body{
-  background:var(--bg-void);
-  color:var(--ivory);
-  font-family:var(--ff-body);
-  overflow-x:hidden;
-  position:relative;
-  line-height:1.6;
-}
-body::before{
-  content:'';
-  position:fixed;inset:0;
-  background-image:
-    radial-gradient(circle at 15% 20%, rgba(217,169,79,0.07), transparent 40%),
-    radial-gradient(circle at 85% 75%, rgba(255,122,26,0.06), transparent 45%),
-    repeating-linear-gradient(45deg, rgba(217,169,79,0.015) 0px, rgba(217,169,79,0.015) 1px, transparent 1px, transparent 40px);
-  pointer-events:none;
-  z-index:0;
-}
-::selection{background:var(--saffron);color:#1a0d05;}
-a{text-decoration:none;color:inherit;}
-ul{list-style:none;}
-img{max-width:100%;display:block;}
-button{font-family:inherit;cursor:pointer;border:none;}
-.container{max-width:1180px;margin:0 auto;padding:0 24px;position:relative;z-index:2;}
-.section-tag{
-  display:inline-flex;align-items:center;gap:10px;
-  font-family:var(--ff-elegant);letter-spacing:4px;text-transform:uppercase;
-  font-size:12.5px;color:var(--gold);margin-bottom:14px;
-}
-.section-tag::before,.section-tag::after{content:'';width:26px;height:1px;background:linear-gradient(90deg,transparent,var(--gold));}
-.section-tag::after{background:linear-gradient(90deg,var(--gold),transparent);}
-.section-title{
-  font-family:var(--ff-display);
-  font-size:clamp(28px,4.4vw,50px);
-  color:var(--ivory);
-  font-weight:700;
-  margin-bottom:16px;
-  line-height:1.25;
-}
-.section-title span{color:var(--gold-bright);}
-.section-sub{
-  font-family:var(--ff-quote);font-style:italic;font-size:19px;
-  color:var(--ivory-dim);max-width:640px;margin-bottom:46px;
-}
-.center{text-align:center;margin-left:auto;margin-right:auto;}
-.gold-btn{
-  display:inline-flex;align-items:center;gap:10px;
-  background:linear-gradient(135deg,var(--gold-bright),var(--saffron-deep));
-  color:#1c0d03;font-weight:700;font-family:var(--ff-body);
-  padding:15px 32px;border-radius:50px;font-size:15px;letter-spacing:0.4px;
-  box-shadow:0 10px 30px rgba(255,122,26,0.28), inset 0 1px 0 rgba(255,255,255,0.4);
-  transition:transform .35s cubic-bezier(.2,.8,.2,1), box-shadow .35s;
-  position:relative; transform-style:preserve-3d;
-}
-.gold-btn:hover{transform:translateY(-4px) rotateX(6deg) scale(1.02);box-shadow:0 18px 40px rgba(255,122,26,0.42);}
-.ghost-btn{
-  display:inline-flex;align-items:center;gap:10px;
-  border:1.5px solid var(--gold-dim);color:var(--gold-bright);
-  padding:14px 30px;border-radius:50px;font-weight:600;font-size:15px;
-  background:rgba(217,169,79,0.05); backdrop-filter:blur(6px);
-  transition:all .3s;
-}
-.ghost-btn:hover{background:rgba(217,169,79,0.15);border-color:var(--gold-bright);transform:translateY(-3px);}
-.wa-btn{background:linear-gradient(135deg,#25d366,#128c46);color:#06210f;box-shadow:0 10px 26px rgba(37,211,102,0.3);}
-.wa-btn:hover{box-shadow:0 16px 36px rgba(37,211,102,0.45);}
-
-/* ---------- PRELOADER ---------- */
-#preloader{
-  position:fixed;inset:0;z-index:9999;background:var(--bg-void);
-  display:flex;align-items:center;justify-content:center;flex-direction:column;gap:22px;
-  transition:opacity .8s ease, visibility .8s ease;
-}
-#preloader.hide{opacity:0;visibility:hidden;}
-.om-loader{width:90px;height:90px;position:relative;perspective:600px;}
-.om-loader svg{width:100%;height:100%;animation:spin3d 2.2s linear infinite;filter:drop-shadow(0 0 14px rgba(217,169,79,0.6));}
-@keyframes spin3d{
-  0%{transform:rotateY(0deg) rotateX(10deg);}
-  100%{transform:rotateY(360deg) rotateX(10deg);}
-}
-.preloader-text{font-family:var(--ff-elegant);letter-spacing:6px;color:var(--gold);font-size:13px;text-transform:uppercase;}
-
-/* ---------- PARTICLE CANVAS ---------- */
-#particle-canvas{position:fixed;inset:0;z-index:1;pointer-events:none;opacity:0.55;}
-
-/* ---------- NAVBAR ---------- */
-header{
-  position:fixed;top:0;left:0;right:0;z-index:1000;
-  padding:22px 0;transition:all .4s ease;
-}
-header.scrolled{
-  padding:12px 0;background:rgba(11,6,3,0.85);backdrop-filter:blur(16px);
-  border-bottom:1px solid var(--line);
-}
-.nav-inner{display:flex;align-items:center;justify-content:space-between;max-width:1180px;margin:0 auto;padding:0 24px;position:relative;z-index:5;}
-.logo{font-family:var(--ff-display);font-size:23px;color:var(--gold-bright);display:flex;align-items:center;gap:10px;letter-spacing:0.5px;}
-.logo .om{font-size:26px;color:var(--saffron);}
-.nav-links{display:flex;gap:34px;align-items:center;}
-.nav-links a{
-  font-size:14px;font-weight:600;letter-spacing:0.5px;color:var(--ivory-dim);
-  position:relative;transition:color .3s;
-}
-.nav-links a::after{content:'';position:absolute;left:0;bottom:-6px;width:0;height:2px;background:var(--gold-bright);transition:width .3s;}
-.nav-links a:hover,.nav-links a.active{color:var(--gold-bright);}
-.nav-links a:hover::after,.nav-links a.active::after{width:100%;}
-.nav-cta{display:flex;gap:12px;align-items:center;}
-.nav-cta .gold-btn{padding:11px 22px;font-size:13px;}
-.burger{display:none;flex-direction:column;gap:5px;cursor:pointer;z-index:1200;}
-.burger span{width:26px;height:2px;background:var(--gold-bright);transition:.3s;}
-.mobile-menu{
-  position:fixed;top:0;right:-100%;width:78%;max-width:320px;height:100vh;
-  background:linear-gradient(160deg,var(--bg-panel),var(--bg-void));
-  z-index:1100;padding:100px 30px 40px;transition:right .45s cubic-bezier(.2,.8,.2,1);
-  border-left:1px solid var(--line);overflow-y:auto;
-}
-.mobile-menu.open{right:0;}
-.mobile-menu a{display:block;padding:14px 0;font-size:17px;color:var(--ivory-dim);border-bottom:1px solid rgba(217,169,79,0.1);font-family:var(--ff-elegant);}
-.mobile-menu a:hover{color:var(--gold-bright);}
-.overlay-bg{position:fixed;inset:0;background:rgba(0,0,0,0.6);z-index:1050;opacity:0;visibility:hidden;transition:.4s;}
-.overlay-bg.show{opacity:1;visibility:visible;}
-
-/* ---------- HERO ---------- */
-.hero{
-  min-height:100vh;display:flex;align-items:center;position:relative;
-  padding:140px 0 80px;overflow:hidden;
-}
-.hero-grid{display:grid;grid-template-columns:1.1fr 0.9fr;gap:40px;align-items:center;}
-.hero-eyebrow{font-family:var(--ff-elegant);color:var(--saffron);letter-spacing:5px;text-transform:uppercase;font-size:13px;margin-bottom:18px;display:flex;align-items:center;gap:12px;}
-.hero-eyebrow::before{content:'';width:40px;height:1px;background:var(--saffron);}
-.hero h1{
-  font-family:var(--ff-display);font-size:clamp(42px,7vw,78px);line-height:1.08;
-  color:var(--ivory);font-weight:700;margin-bottom:8px;
-  text-shadow:0 0 60px rgba(217,169,79,0.25);
-}
-.hero h1 .accent{
-  background:linear-gradient(120deg,var(--gold-bright),var(--saffron));
-  -webkit-background-clip:text;background-clip:text;color:transparent;
-}
-.hero-sub{
-  font-family:var(--ff-quote);font-style:italic;font-size:22px;color:var(--ivory-dim);
-  margin:18px 0 30px;max-width:520px;
-}
-.hero-actions{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:44px;}
-.hero-mini-stats{display:flex;gap:34px;flex-wrap:wrap;}
-.hero-mini-stats div{display:flex;flex-direction:column;}
-.hero-mini-stats b{font-family:var(--ff-display);font-size:26px;color:var(--gold-bright);}
-.hero-mini-stats span{font-size:12.5px;color:var(--ivory-dim);letter-spacing:1px;text-transform:uppercase;}
-
-.hero-visual{position:relative;height:520px;display:flex;align-items:center;justify-content:center;perspective:1200px;}
-.mandala-wrap{position:relative;width:420px;height:420px;transform-style:preserve-3d;animation:floatY 6s ease-in-out infinite;}
-@keyframes floatY{0%,100%{transform:translateY(0px) rotateZ(0deg);}50%{transform:translateY(-18px) rotateZ(2deg);}}
-.mandala-ring{
-  position:absolute;inset:0;border-radius:50%;
-  border:1px dashed rgba(217,169,79,0.35);
-  animation:rotate3d 22s linear infinite;
-}
-.mandala-ring.r2{inset:38px;border:1px solid rgba(255,122,26,0.28);animation-duration:16s;animation-direction:reverse;}
-.mandala-ring.r3{inset:76px;border:1px dashed rgba(217,169,79,0.5);animation-duration:30s;}
-@keyframes rotate3d{
-  0%{transform:rotateY(0deg) rotateX(60deg) rotateZ(0deg);}
-  100%{transform:rotateY(360deg) rotateX(60deg) rotateZ(360deg);}
-}
-.artist-portrait{
-  position:absolute;inset:56px;border-radius:50%;overflow:hidden;
-  border:4px solid var(--gold);
-  box-shadow:0 0 60px rgba(217,169,79,0.45), inset 0 0 40px rgba(0,0,0,0.4);
-  background:linear-gradient(155deg,var(--maroon),var(--bg-panel-2) 60%, var(--saffron-deep));
-  display:flex;align-items:center;justify-content:center;
-  animation:pulseGlow 4s ease-in-out infinite;
-}
-.artist-portrait img{width:100%;height:100%;object-fit:cover;border-radius:50%;}
-@keyframes pulseGlow{0%,100%{box-shadow:0 0 60px rgba(217,169,79,0.45), inset 0 0 40px rgba(0,0,0,0.4);}50%{box-shadow:0 0 90px rgba(255,122,26,0.55), inset 0 0 50px rgba(0,0,0,0.3);}}
-.artist-portrait .om-glyph{font-family:var(--ff-display);font-size:130px;color:rgba(244,233,216,0.85);text-shadow:0 0 40px rgba(217,169,79,0.7);}
-.floating-note{position:absolute;font-size:26px;color:var(--gold-bright);opacity:0.85;animation:noteFloat 5s ease-in-out infinite;filter:drop-shadow(0 0 8px rgba(217,169,79,.6));}
-.floating-note:nth-child(4){top:6%;left:0%;animation-delay:0s;}
-.floating-note:nth-child(5){bottom:10%;right:2%;animation-delay:1.4s;}
-.floating-note:nth-child(6){top:50%;right:-4%;animation-delay:2.6s;}
-@keyframes noteFloat{0%,100%{transform:translateY(0) rotate(0deg);}50%{transform:translateY(-24px) rotate(12deg);}}
-
-.scroll-cue{position:absolute;bottom:28px;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:8px;color:var(--gold-dim);font-size:11px;letter-spacing:3px;text-transform:uppercase;}
-.scroll-cue .line{width:1px;height:34px;background:linear-gradient(var(--gold),transparent);animation:scrollLine 1.8s ease-in-out infinite;}
-@keyframes scrollLine{0%{opacity:0;transform:scaleY(0.3);}50%{opacity:1;}100%{opacity:0;transform:scaleY(1);}}
-
-/* ---------- MARQUEE ---------- */
-.marquee-bar{background:linear-gradient(90deg,var(--maroon),var(--saffron-deep),var(--maroon));padding:14px 0;overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line);position:relative;z-index:2;}
-.marquee-track{display:flex;white-space:nowrap;animation:marquee 28s linear infinite;}
-.marquee-track span{font-family:var(--ff-elegant);font-size:16px;letter-spacing:2px;color:var(--ivory);padding:0 30px;text-transform:uppercase;display:flex;align-items:center;gap:14px;}
-.marquee-track span::after{content:'✦';color:var(--gold-bright);}
-@keyframes marquee{0%{transform:translateX(0);}100%{transform:translateX(-50%);}}
-
-/* ---------- GENERIC SECTION ---------- */
-section{position:relative;padding:120px 0;z-index:2;}
-.section-alt{background:linear-gradient(180deg,transparent,rgba(217,169,79,0.035),transparent);}
-
-/* ---------- NEXT EVENT BANNER ---------- */
-.next-event-banner{
-  background:linear-gradient(120deg,var(--maroon),var(--saffron-deep) 60%, var(--maroon));
-  border-top:1px solid var(--line);border-bottom:1px solid var(--line);
-  padding:26px 0;
-}
-.next-event-inner{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;}
-.next-event-left{display:flex;align-items:center;gap:18px;flex-wrap:wrap;}
-.next-event-badge{
-  font-family:var(--ff-elegant);letter-spacing:2px;text-transform:uppercase;font-size:12px;
-  background:var(--gold-bright);color:#1c0d03;padding:8px 16px;border-radius:50px;font-weight:700;
-  animation:pulseBadge 2s ease-in-out infinite;
-}
-@keyframes pulseBadge{0%,100%{box-shadow:0 0 0 0 rgba(243,205,119,0.5);}50%{box-shadow:0 0 0 8px rgba(243,205,119,0);}}
-.next-event-text b{font-family:var(--ff-elegant);font-size:17px;color:var(--ivory);display:block;}
-.next-event-text span{font-size:13.5px;color:var(--ivory-dim);}
-
-/* ---------- ABOUT ---------- */
-.about-grid{display:grid;grid-template-columns:0.85fr 1.15fr;gap:60px;align-items:start;}
-.about-frame{position:relative;perspective:1000px;}
-.about-photo{
-  width:100%;aspect-ratio:3/4;border-radius:16px;
-  background:linear-gradient(155deg,var(--bg-panel-2),var(--maroon) 70%);
-  border:1px solid var(--line);position:relative;overflow:hidden;
-  display:flex;align-items:center;justify-content:center;
-  transition:transform .5s;transform-style:preserve-3d;
-  box-shadow:0 30px 60px rgba(0,0,0,0.5);
-}
-.about-photo:hover{transform:rotateY(6deg) rotateX(3deg) scale(1.02);}
-.about-photo img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0;}
-.about-photo .om-glyph{font-family:var(--ff-display);font-size:120px;color:rgba(217,169,79,0.5);}
-.about-photo .frame-corner{position:absolute;width:34px;height:34px;border:2px solid var(--gold);z-index:2;}
-.about-photo .frame-corner.tl{top:14px;left:14px;border-right:none;border-bottom:none;}
-.about-photo .frame-corner.br{bottom:14px;right:14px;border-left:none;border-top:none;}
-.about-badge{
-  position:absolute;bottom:-24px;right:-24px;background:var(--gold-bright);color:#1c0d03;
-  padding:18px 22px;border-radius:14px;font-family:var(--ff-elegant);text-align:center;
-  box-shadow:0 15px 30px rgba(0,0,0,0.4);z-index:3;
-}
-.about-badge b{display:block;font-size:26px;font-family:var(--ff-display);}
-.about-badge span{font-size:11px;letter-spacing:1px;text-transform:uppercase;}
-.about-text p{color:var(--ivory-dim);margin-bottom:18px;font-size:16px;}
-.about-text strong{color:var(--gold-bright);}
-.timeline{margin-top:36px;border-left:2px solid var(--line);padding-left:26px;}
-.timeline-item{position:relative;padding-bottom:26px;}
-.timeline-item::before{content:'';position:absolute;left:-32px;top:4px;width:12px;height:12px;border-radius:50%;background:var(--gold-bright);box-shadow:0 0 12px var(--gold-bright);}
-.timeline-item b{color:var(--gold-bright);font-family:var(--ff-elegant);font-size:15px;}
-.timeline-item p{color:var(--ivory-dim);font-size:14.5px;margin-top:4px;}
-
-/* ---------- SERVICES ---------- */
-.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;}
-.service-card{
-  background:linear-gradient(155deg,var(--bg-panel),var(--bg-panel-2));
-  border:1px solid var(--line);border-radius:18px;padding:36px 28px;
-  transition:transform .45s cubic-bezier(.2,.8,.2,1), box-shadow .45s;
-  transform-style:preserve-3d;position:relative;overflow:hidden;
-}
-.service-card::before{content:'';position:absolute;top:-50%;left:-50%;width:200%;height:200%;background:radial-gradient(circle,rgba(217,169,79,0.12),transparent 60%);opacity:0;transition:opacity .4s;}
-.service-card:hover{transform:translateY(-10px) rotateX(4deg);box-shadow:0 25px 50px rgba(0,0,0,0.45),var(--shadow-gold);border-color:var(--gold-dim);}
-.service-card:hover::before{opacity:1;}
-.service-icon{width:56px;height:56px;border-radius:14px;background:linear-gradient(135deg,var(--gold-bright),var(--saffron-deep));display:flex;align-items:center;justify-content:center;font-size:26px;margin-bottom:20px;box-shadow:0 8px 20px rgba(255,122,26,0.3);}
-.service-card h3{font-family:var(--ff-elegant);font-size:21px;color:var(--ivory);margin-bottom:10px;}
-.service-card p{color:var(--ivory-dim);font-size:14.5px;}
-
-/* ---------- STATS BAR ---------- */
-.stats-band{
-  background:linear-gradient(120deg,var(--bg-panel-2),var(--maroon) 60%, var(--bg-panel-2));
-  border-top:1px solid var(--line);border-bottom:1px solid var(--line);
-  padding:64px 0;
-}
-.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;text-align:center;}
-.stat-item b{font-family:var(--ff-display);font-size:clamp(30px,4vw,44px);color:var(--gold-bright);display:block;text-shadow:0 0 24px rgba(217,169,79,0.4);}
-.stat-item span{font-size:12.5px;letter-spacing:1.5px;text-transform:uppercase;color:var(--ivory-dim);}
-
-/* ---------- SOCIAL SECTION SHARED ---------- */
-.social-block{margin-bottom:10px;}
-.platform-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:36px;flex-wrap:wrap;gap:18px;}
-.platform-title{display:flex;align-items:center;gap:14px;}
-.platform-title .p-icon{width:50px;height:50px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:24px;color:#fff;flex-shrink:0;}
-.platform-title h3{font-family:var(--ff-elegant);font-size:26px;color:var(--ivory);}
-.platform-title p{font-size:13px;color:var(--ivory-dim);}
-
-/* ---- YOUTUBE UI ---- */
-.yt-shell{background:#0f0f0f;border-radius:20px;overflow:hidden;border:1px solid #272727;box-shadow:0 30px 70px rgba(0,0,0,0.5);}
-.yt-banner{height:150px;background:linear-gradient(120deg,#3a0a0a,#7a1a1a,#c9450f);position:relative;overflow:hidden;}
-.yt-banner img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0;}
-.yt-banner::after{content:'';position:absolute;inset:0;background:repeating-linear-gradient(45deg,rgba(255,255,255,0.03) 0 2px,transparent 2px 14px);}
-.yt-channel-row{display:flex;align-items:flex-end;gap:20px;padding:0 30px;margin-top:-26px;position:relative;flex-wrap:wrap;}
-.yt-avatar{width:100px;height:100px;border-radius:50%;border:4px solid #0f0f0f;background:linear-gradient(140deg,var(--saffron),var(--maroon));display:flex;align-items:center;justify-content:center;font-family:var(--ff-display);font-size:34px;color:#fff;overflow:hidden;flex-shrink:0;}
-.yt-avatar img{width:100%;height:100%;object-fit:cover;}
-.yt-channel-info{padding-bottom:10px;flex:1;min-width:200px;}
-.yt-channel-info h4{color:#fff;font-size:22px;font-family:var(--ff-elegant);display:flex;align-items:center;gap:8px;}
-.yt-channel-info .yt-verified{color:#aaa;font-size:13px;}
-.yt-channel-info .yt-meta{color:#aaa;font-size:13.5px;margin-top:4px;}
-.yt-sub-btn{
-  background:#fff;color:#0f0f0f;font-weight:700;padding:12px 26px;border-radius:50px;font-size:14px;
-  display:flex;align-items:center;gap:8px;margin:0 30px 20px auto;transition:.3s;
-}
-.yt-sub-btn:hover{background:#ddd;}
-.yt-tabs{display:flex;gap:28px;padding:0 30px;border-bottom:1px solid #272727;margin-top:14px;overflow-x:auto;}
-.yt-tabs span{padding:14px 4px;color:#aaa;font-size:14.5px;font-weight:600;border-bottom:2px solid transparent;white-space:nowrap;}
-.yt-tabs span.active{color:#fff;border-color:#fff;}
-.yt-video-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:26px 30px 34px;}
-.yt-card{cursor:pointer;transition:transform .3s;}
-.yt-card:hover{transform:translateY(-6px);}
-.yt-thumb{
-  aspect-ratio:16/9;border-radius:12px;position:relative;overflow:hidden;
-  background:linear-gradient(135deg,var(--bg-panel-2),var(--maroon));
-  display:flex;align-items:center;justify-content:center;margin-bottom:10px;
-}
-.yt-thumb img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0;}
-.yt-thumb .play-ic{width:46px;height:46px;border-radius:50%;background:rgba(255,0,0,0.85);display:flex;align-items:center;justify-content:center;color:#fff;font-size:16px;position:relative;z-index:2;}
-.yt-thumb .dur{position:absolute;bottom:6px;right:6px;background:rgba(0,0,0,0.8);color:#fff;font-size:11px;padding:2px 6px;border-radius:4px;z-index:2;}
-.yt-card h5{color:#fff;font-size:14.5px;font-weight:600;line-height:1.35;margin-bottom:4px;}
-.yt-card span{color:#aaa;font-size:12.5px;}
-.yt-shorts-row{display:flex;gap:16px;padding:0 30px 34px;overflow-x:auto;}
-.yt-short{
-  min-width:130px;aspect-ratio:9/16;border-radius:14px;position:relative;overflow:hidden;flex-shrink:0;
-  background:linear-gradient(160deg,var(--saffron-deep),var(--bg-panel-2));display:flex;align-items:flex-end;padding:10px;cursor:pointer;
-}
-.yt-short img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0;}
-.yt-short span{color:#fff;font-size:12px;font-weight:600;position:relative;z-index:2;text-shadow:0 1px 4px rgba(0,0,0,0.6);}
-.yt-short .play-ic-sm{position:absolute;top:44%;left:50%;transform:translate(-50%,-50%);width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,0.25);display:flex;align-items:center;justify-content:center;color:#fff;z-index:2;}
-
-/* ---- INSTAGRAM UI ---- */
-.ig-shell{background:#000;border-radius:20px;overflow:hidden;border:1px solid #262626;box-shadow:0 30px 70px rgba(0,0,0,0.5);}
-.ig-topbar{display:flex;align-items:center;justify-content:space-between;padding:18px 24px;border-bottom:1px solid #262626;}
-.ig-topbar b{color:#fff;font-family:var(--ff-elegant);font-size:18px;}
-.ig-profile-row{display:flex;gap:24px;padding:26px 24px 10px;align-items:center;flex-wrap:wrap;}
-.ig-avatar{
-  width:92px;height:92px;border-radius:50%;padding:3px;flex-shrink:0;
-  background:conic-gradient(from 90deg, var(--ig1), var(--ig2), var(--ig3), var(--ig1));
-}
-.ig-avatar div{width:100%;height:100%;border-radius:50%;background:var(--bg-panel-2);display:flex;align-items:center;justify-content:center;font-family:var(--ff-display);font-size:30px;color:var(--gold-bright);border:3px solid #000;overflow:hidden;}
-.ig-avatar img{width:100%;height:100%;object-fit:cover;border-radius:50%;}
-.ig-counts{display:flex;gap:30px;flex:1;flex-wrap:wrap;}
-.ig-counts div{text-align:center;}
-.ig-counts b{display:block;color:#fff;font-size:19px;font-weight:700;}
-.ig-counts span{color:#a8a8a8;font-size:13px;}
-.ig-bio{padding:6px 24px 20px;color:#fff;}
-.ig-bio b{display:block;font-size:15px;margin-bottom:4px;}
-.ig-bio p{color:#dbdbdb;font-size:13.5px;line-height:1.6;}
-.ig-bio a{color:#7db8ff;}
-.ig-actions{display:flex;gap:10px;padding:0 24px 20px;}
-.ig-actions button, .ig-actions a{flex:1;text-align:center;padding:9px;border-radius:8px;font-weight:600;font-size:13.5px;background:#262626;color:#fff;}
-.ig-actions .ig-follow{background:linear-gradient(90deg,var(--ig1),var(--ig2));color:#fff;}
-.ig-highlights{display:flex;gap:18px;padding:8px 24px 22px;overflow-x:auto;}
-.ig-highlight{display:flex;flex-direction:column;align-items:center;gap:6px;flex-shrink:0;}
-.ig-h-circle{width:60px;height:60px;border-radius:50%;border:1.5px solid #444;display:flex;align-items:center;justify-content:center;font-size:20px;background:#111;overflow:hidden;}
-.ig-h-circle img{width:100%;height:100%;object-fit:cover;border-radius:50%;}
-.ig-highlight span{font-size:11px;color:#dbdbdb;}
-.ig-tab-row{display:flex;justify-content:center;gap:60px;border-top:1px solid #262626;padding-top:2px;}
-.ig-tab-row span{padding:14px 4px;color:#a8a8a8;font-size:12px;letter-spacing:1px;text-transform:uppercase;border-top:1.5px solid transparent;display:flex;align-items:center;gap:6px;}
-.ig-tab-row span.active{color:#fff;border-color:#fff;}
-.ig-reel-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:3px;padding:3px;}
-.ig-reel{
-  aspect-ratio:9/16;position:relative;overflow:hidden;cursor:pointer;
-  background:linear-gradient(165deg,var(--maroon),var(--bg-panel-2) 55%, var(--saffron-deep));
-  display:flex;align-items:flex-end;padding:6px;
-}
-.ig-reel img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0;}
-.ig-reel .reel-plays{color:#fff;font-size:10.5px;font-weight:700;display:flex;align-items:center;gap:3px;position:relative;z-index:2;}
-.ig-reel .reel-ic{position:absolute;top:6px;right:6px;color:#fff;font-size:13px;z-index:2;}
-
-/* ---- FACEBOOK UI ---- */
-.fb-shell{background:#18191a;border-radius:20px;overflow:hidden;border:1px solid #303030;box-shadow:0 30px 70px rgba(0,0,0,0.5);}
-.fb-cover{height:160px;background:linear-gradient(120deg,#0d3b8f,var(--fb-blue),#0a2a63);position:relative;overflow:hidden;}
-.fb-cover img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0;}
-.fb-profile-row{display:flex;align-items:flex-end;gap:18px;padding:0 26px;margin-top:-40px;flex-wrap:wrap;position:relative;}
-.fb-avatar{width:96px;height:96px;border-radius:50%;border:4px solid #18191a;background:linear-gradient(140deg,var(--saffron),var(--maroon));display:flex;align-items:center;justify-content:center;font-family:var(--ff-display);font-size:32px;color:#fff;overflow:hidden;flex-shrink:0;}
-.fb-avatar img{width:100%;height:100%;object-fit:cover;}
-.fb-info{padding-bottom:12px;flex:1;min-width:200px;}
-.fb-info h4{color:#e4e6eb;font-family:var(--ff-elegant);font-size:22px;}
-.fb-info span{color:#b0b3b8;font-size:13.5px;}
-.fb-btns{display:flex;gap:10px;padding:16px 26px 20px;border-bottom:1px solid #303030;flex-wrap:wrap;}
-.fb-btns a{padding:10px 20px;border-radius:8px;font-weight:700;font-size:14px;display:flex;align-items:center;gap:8px;}
-.fb-btn-primary{background:var(--fb-blue);color:#fff;}
-.fb-btn-secondary{background:#3a3b3c;color:#e4e6eb;}
-.fb-post{padding:20px 26px;border-bottom:1px solid #303030;}
-.fb-post-head{display:flex;gap:12px;align-items:center;margin-bottom:12px;}
-.fb-post-avatar{width:42px;height:42px;border-radius:50%;background:linear-gradient(140deg,var(--saffron),var(--maroon));flex-shrink:0;overflow:hidden;}
-.fb-post-avatar img{width:100%;height:100%;object-fit:cover;}
-.fb-post-head b{color:#e4e6eb;font-size:14.5px;display:block;}
-.fb-post-head span{color:#b0b3b8;font-size:12px;}
-.fb-post p{color:#e4e6eb;font-size:14.5px;margin-bottom:14px;white-space:pre-line;}
-.fb-post-media{aspect-ratio:16/9;border-radius:10px;background:linear-gradient(150deg,var(--bg-panel-2),var(--maroon));display:flex;align-items:center;justify-content:center;font-family:var(--ff-display);font-size:60px;color:rgba(217,169,79,0.4);margin-bottom:12px;overflow:hidden;position:relative;}
-.fb-post-media img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0;}
-.fb-post-stats{display:flex;justify-content:space-between;color:#b0b3b8;font-size:13px;padding-top:10px;border-top:1px solid #303030;}
-.fb-about-card{background:#242526;border-radius:14px;padding:22px 24px;margin-top:16px;}
-.fb-about-card h5{font-family:var(--ff-elegant);color:#e4e6eb;font-size:16px;margin-bottom:14px;}
-.fb-about-row{display:flex;align-items:center;gap:12px;padding:8px 0;color:#e4e6eb;font-size:13.5px;}
-.fb-about-row .ic{width:22px;text-align:center;color:#b0b3b8;}
-
-/* ---- SPOTIFY UI ---- */
-.sp-shell{background:linear-gradient(180deg,#1a1a1a,#000);border-radius:20px;overflow:hidden;border:1px solid #2a2a2a;box-shadow:0 30px 70px rgba(0,0,0,0.5);padding-bottom:10px;}
-.sp-header{background:linear-gradient(160deg,var(--sp-green),#0c4a26);padding:40px 30px 26px;display:flex;align-items:center;gap:22px;flex-wrap:wrap;}
-.sp-avatar{width:110px;height:110px;border-radius:50%;background:radial-gradient(circle,var(--bg-panel-2),var(--maroon));display:flex;align-items:center;justify-content:center;font-family:var(--ff-display);font-size:38px;color:#fff;box-shadow:0 10px 30px rgba(0,0,0,0.4);flex-shrink:0;overflow:hidden;}
-.sp-avatar img{width:100%;height:100%;object-fit:cover;}
-.sp-header h4{color:#fff;font-family:var(--ff-display);font-size:clamp(26px,4vw,40px);}
-.sp-header p{color:#e5ffe9;font-size:13.5px;margin-top:6px;}
-.sp-tracks{padding:24px 26px;}
-.sp-track-wrap{margin-bottom:18px;border-radius:14px;overflow:hidden;background:#181818;}
-.sp-track-wrap iframe{display:block;width:100%;border:0;}
-.sp-cta-row{display:flex;gap:14px;padding:6px 26px 26px;flex-wrap:wrap;}
-.sp-cta-row a{flex:1;min-width:180px;justify-content:center;}
-.sp-follow-btn{background:transparent;border:1.5px solid #fff;color:#fff;padding:12px 24px;border-radius:50px;font-weight:700;font-size:14px;}
-
-/* ---------- GALLERY ---------- */
-.gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;}
-.gallery-grid .g-item:nth-child(3n+1){grid-row:span 2;}
-.g-item{
-  border-radius:14px;overflow:hidden;position:relative;cursor:pointer;
-  background:linear-gradient(160deg,var(--bg-panel-2),var(--maroon));
-  min-height:150px;display:flex;align-items:center;justify-content:center;
-  transition:transform .4s;border:1px solid var(--line);
-}
-.g-item img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0;}
-.g-item:hover{transform:scale(1.04) rotate(-1deg);z-index:3;}
-.g-item span{font-family:var(--ff-display);font-size:38px;color:rgba(217,169,79,0.45);}
-
-/* ---------- EVENTS ---------- */
-.events-list{display:flex;flex-direction:column;gap:0;}
-.event-row{display:grid;grid-template-columns:110px 1fr auto;gap:26px;align-items:center;padding:26px 0;border-bottom:1px solid var(--line);transition:.3s;}
-.event-row:hover{background:rgba(217,169,79,0.04);padding-left:14px;padding-right:14px;border-radius:12px;}
-.event-row.event-tba{opacity:0.6;}
-.event-date{text-align:center;background:linear-gradient(150deg,var(--bg-panel-2),var(--maroon));border:1px solid var(--gold-dim);border-radius:12px;padding:14px 8px;}
-.event-date b{display:block;font-family:var(--ff-display);font-size:26px;color:var(--gold-bright);}
-.event-date span{font-size:11px;letter-spacing:1px;text-transform:uppercase;color:var(--ivory-dim);}
-.event-info h4{font-family:var(--ff-elegant);font-size:19px;color:var(--ivory);margin-bottom:6px;}
-.event-info span{font-size:13.5px;color:var(--ivory-dim);}
-.event-tag{display:inline-block;background:var(--gold-bright);color:#1c0d03;font-size:10.5px;font-weight:700;padding:3px 10px;border-radius:50px;margin-bottom:8px;letter-spacing:0.5px;text-transform:uppercase;}
-
-/* ---------- BOOKING FORM ---------- */
-.booking-wrap{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:flex-start;}
-.booking-info-card{background:linear-gradient(160deg,var(--maroon),var(--bg-panel-2));border:1px solid var(--line);border-radius:20px;padding:38px;}
-.booking-info-card h3{font-family:var(--ff-display);font-size:26px;margin-bottom:16px;color:var(--gold-bright);}
-.booking-info-card p{color:var(--ivory-dim);margin-bottom:26px;font-size:15px;}
-.contact-line{display:flex;align-items:center;gap:14px;padding:14px 0;border-top:1px solid rgba(217,169,79,0.15);}
-.contact-line:first-of-type{border-top:none;}
-.contact-line .c-ic{width:44px;height:44px;border-radius:12px;background:rgba(217,169,79,0.12);display:flex;align-items:center;justify-content:center;font-size:19px;flex-shrink:0;}
-.contact-line b{display:block;font-size:14px;color:var(--ivory);}
-.contact-line span{font-size:13px;color:var(--ivory-dim);}
-.form-card{background:var(--bg-panel);border:1px solid var(--line);border-radius:20px;padding:38px;}
-.form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px;}
-.field{display:flex;flex-direction:column;gap:7px;margin-bottom:16px;}
-.field label{font-size:12.5px;letter-spacing:1px;text-transform:uppercase;color:var(--gold-dim);}
-.field input,.field select,.field textarea{
-  background:rgba(255,255,255,0.03);border:1px solid var(--line);border-radius:10px;
-  padding:13px 14px;color:var(--ivory);font-family:var(--ff-body);font-size:14.5px;
-  transition:border .3s, background .3s;width:100%;
-}
-.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--gold-bright);background:rgba(217,169,79,0.06);}
-.field textarea{resize:vertical;min-height:90px;}
-.field-error{font-size:12px;color:#ff9b8a;min-height:16px;margin-top:2px;}
-.form-actions{display:flex;gap:14px;margin-top:8px;flex-wrap:wrap;}
-.form-actions button{flex:1;min-width:180px;justify-content:center;}
-.form-note{font-size:12.5px;color:var(--ivory-dim);margin-top:14px;text-align:center;}
-
-/* ---------- FOOTER ---------- */
-footer{background:var(--bg-void);border-top:1px solid var(--line);padding:70px 0 26px;position:relative;z-index:2;}
-.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:40px;margin-bottom:50px;}
-.footer-brand .logo{margin-bottom:14px;}
-.footer-brand p{color:var(--ivory-dim);font-size:14px;max-width:280px;}
-.footer-col h5{font-family:var(--ff-elegant);color:var(--gold-bright);font-size:16px;margin-bottom:18px;letter-spacing:0.5px;}
-.footer-col a{display:block;color:var(--ivory-dim);font-size:14px;margin-bottom:11px;transition:.3s;}
-.footer-col a:hover{color:var(--gold-bright);padding-left:4px;}
-.social-icons-row{display:flex;gap:12px;margin-top:20px;flex-wrap:wrap;}
-.social-icons-row a{width:42px;height:42px;border-radius:50%;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;font-size:16px;transition:.3s;}
-.social-icons-row a:hover{background:var(--gold-bright);color:#1c0d03;transform:translateY(-4px);}
-.footer-bottom{border-top:1px solid var(--line);padding-top:26px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;color:var(--ivory-dim);font-size:13px;}
-
-/* ---------- BACK TO TOP / WHATSAPP FLOAT ---------- */
-.float-btn{
-  position:fixed;bottom:28px;z-index:900;width:56px;height:56px;border-radius:50%;
-  display:flex;align-items:center;justify-content:center;font-size:24px;box-shadow:0 12px 30px rgba(0,0,0,0.4);
-  transition:transform .3s;
-}
-.float-btn:hover{transform:scale(1.1) translateY(-3px);}
-#wa-float{right:28px;background:linear-gradient(135deg,#25d366,#128c46);color:#fff;}
-#top-float{right:96px;background:var(--bg-panel);border:1px solid var(--gold-dim);color:var(--gold-bright);opacity:0;visibility:hidden;}
-#top-float.show{opacity:1;visibility:visible;}
-
-/* ---------- TOAST ---------- */
-#toast{
-  position:fixed;bottom:96px;left:50%;transform:translateX(-50%) translateY(20px);
-  background:var(--bg-panel);border:1px solid var(--gold-dim);color:var(--ivory);
-  padding:14px 24px;border-radius:12px;font-size:14px;z-index:2000;
-  opacity:0;visibility:hidden;transition:.35s;box-shadow:0 12px 30px rgba(0,0,0,0.5);
-  max-width:88%;text-align:center;
-}
-#toast.show{opacity:1;visibility:visible;transform:translateX(-50%) translateY(0);}
-
-/* ---------- VIDEO / REEL MODAL ---------- */
-#videoViewer{
-  position:fixed;inset:0;z-index:9999;background:rgba(0,0,0,0.85);
-  display:none;align-items:center;justify-content:center;padding:16px;
-  backdrop-filter:blur(8px);
-}
-#videoViewer.open{display:flex;}
-.video-modal-inner{position:relative;width:100%;max-width:420px;}
-.video-modal-inner.yt-mode{max-width:820px;}
-.video-frame-wrap{
-  position:relative;width:100%;border-radius:16px;overflow:hidden;
-  background:#000;box-shadow:0 30px 70px rgba(0,0,0,0.6);
-  border:1px solid var(--line);
-}
-.video-frame-wrap.ratio-916{aspect-ratio:9/16;max-height:85vh;margin:0 auto;}
-.video-frame-wrap.ratio-169{aspect-ratio:16/9;}
-.video-frame-wrap iframe{position:absolute;inset:0;width:100%;height:100%;border:0;}
-.video-modal-close{
-  position:absolute;top:-46px;right:0;width:38px;height:38px;border-radius:50%;
-  background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.2);color:#fff;
-  display:flex;align-items:center;justify-content:center;font-size:22px;cursor:pointer;
-}
-.video-modal-open-link{
-  display:inline-flex;align-items:center;gap:8px;margin-top:14px;
-  font-size:13.5px;color:var(--gold-bright);
-}
-
-/* ---------- REVEAL ANIMATIONS ---------- */
-.reveal{opacity:0;transform:translateY(46px);transition:opacity .9s cubic-bezier(.2,.8,.2,1), transform .9s cubic-bezier(.2,.8,.2,1);}
-.reveal.in{opacity:1;transform:translateY(0);}
-.reveal-delay-1{transition-delay:.1s;}
-.reveal-delay-2{transition-delay:.22s;}
-.reveal-delay-3{transition-delay:.34s;}
-
-@media(prefers-reduced-motion: reduce){
-  .reveal{opacity:1;transform:none;transition:none;}
-  .mandala-wrap,.artist-portrait,.mandala-ring,.floating-note,.scroll-cue .line{animation:none !important;}
-}
-
-/* ---------- RESPONSIVE ---------- */
-@media(max-width:1000px){
-  .hero-grid{grid-template-columns:1fr;}
-  .hero-visual{height:380px;order:-1;}
-  .mandala-wrap{width:300px;height:300px;}
-  .about-grid,.booking-wrap{grid-template-columns:1fr;}
-  .services-grid{grid-template-columns:repeat(2,1fr);}
-  .stats-grid{grid-template-columns:repeat(2,1fr);row-gap:34px;}
-  .gallery-grid{grid-template-columns:repeat(2,1fr);}
-  .yt-video-grid{grid-template-columns:repeat(2,1fr);}
-  .ig-reel-grid{grid-template-columns:repeat(3,1fr);}
-  .footer-grid{grid-template-columns:1fr 1fr;}
-}
-@media(max-width:720px){
-  .nav-links,.nav-cta{display:none;}
-  .burger{display:flex;}
-  section{padding:80px 0;}
-  .form-row{grid-template-columns:1fr;}
-  .yt-video-grid{grid-template-columns:1fr;}
-  .ig-reel-grid{grid-template-columns:repeat(2,1fr);}
-  .services-grid{grid-template-columns:1fr;}
-  .footer-grid{grid-template-columns:1fr;}
-  .event-row{grid-template-columns:80px 1fr;}
-  .event-row .gold-btn,.event-row .ghost-btn{grid-column:1/-1;justify-self:start;margin-top:10px;}
-  #wa-float{right:18px;bottom:18px;width:50px;height:50px;font-size:20px;}
-  #top-float{right:78px;bottom:18px;width:44px;height:44px;}
-  .gallery-grid{grid-template-columns:repeat(2,1fr);}
-  .hero-mini-stats{gap:22px;}
-  .next-event-inner{flex-direction:column;align-items:flex-start;}
-  .fb-btns a{flex:1;justify-content:center;}
-}
-@media(max-width:420px){
-  .yt-channel-row,.fb-profile-row{margin-top:-30px;}
-  .yt-avatar,.fb-avatar{width:76px;height:76px;}
-  .about-badge{right:0;bottom:-18px;padding:12px 16px;}
-  .about-badge b{font-size:20px;}
-}
+:root{--bg:#fdfaf3;--panel:#fff;--panel2:#f7efdc;--gold:#a8741c;--gb:#b9811f;--gd:#c9a35a;--sf:#c8590d;--sfd:#a8420a;--mr:#6e1424;--royal:#3a0913;--ink:#2b1a0d;--ink2:#6a5436;--cream:#fff8e6;--line:rgba(168,116,28,.3);
+--fd:'Cinzel Decorative',serif;--fe:'Marcellus',serif;--fb:'Mukta',sans-serif;--fq:'Cormorant Garamond',serif;
+--ext:1px 1px 0 #e6c887,2px 2px 0 #d8b062,3px 3px 0 #c99a45,4px 4px 0 #b8832f,5px 8px 14px rgba(60,30,5,.3)}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:var(--fb);overflow-x:hidden;line-height:1.6}
+body::before{content:'';position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(circle at 12% 18%,rgba(217,169,79,.16),transparent 40%),radial-gradient(circle at 88% 78%,rgba(200,89,13,.1),transparent 45%),repeating-linear-gradient(45deg,rgba(168,116,28,.035) 0 1px,transparent 1px 38px)}
+::selection{background:var(--sf);color:#fff}
+a{text-decoration:none;color:inherit}ul{list-style:none}img{max-width:100%;display:block}button{font-family:inherit;cursor:pointer;border:none}
+.container{max-width:1180px;margin:0 auto;padding:0 24px;position:relative;z-index:2}
+section{position:relative;padding:140px 0;z-index:2}
+.alt{background:linear-gradient(180deg,transparent,rgba(217,169,79,.14),transparent)}
+.tag{display:inline-flex;align-items:center;gap:10px;font-family:var(--fe);letter-spacing:4px;text-transform:uppercase;font-size:12.5px;color:var(--gold);margin-bottom:14px}
+.tag::before,.tag::after{content:'';width:26px;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}
+.tag::after{background:linear-gradient(90deg,var(--gold),transparent)}
+.title{font-family:var(--fd);font-size:clamp(28px,4.4vw,50px);font-weight:700;margin-bottom:16px;line-height:1.25;text-shadow:1px 1px 0 #e6d3a8,2px 2px 0 #d8bf86,3px 4px 8px rgba(60,30,5,.25)}
+.title span{color:var(--gb)}
+.sub{font-family:var(--fq);font-style:italic;font-size:19px;color:var(--ink2);max-width:640px;margin-bottom:46px}
+.center{text-align:center;margin-left:auto;margin-right:auto}
+.gold-btn,.ghost-btn{display:inline-flex;align-items:center;gap:10px;border-radius:50px;font-weight:700;font-size:15px;transition:transform .25s,box-shadow .25s}
+.gold-btn{background:linear-gradient(135deg,#dba636,var(--sfd));color:#fffaf0;padding:15px 32px;box-shadow:0 6px 0 #7a2f08,0 18px 28px rgba(122,47,8,.35),inset 0 1px 0 rgba(255,255,255,.4)}
+.gold-btn:hover{transform:translateY(-4px)}.gold-btn:active{transform:translateY(4px);box-shadow:0 2px 0 #7a2f08}
+.ghost-btn{border:1.5px solid var(--gd);color:var(--gold);padding:14px 30px;background:#fffdf7;box-shadow:0 5px 0 rgba(168,116,28,.35),0 14px 24px rgba(0,0,0,.08)}
+.ghost-btn:hover{transform:translateY(-4px);border-color:var(--gb)}
+.wa-btn{background:linear-gradient(135deg,#25d366,#128c46);color:#fff;box-shadow:0 6px 0 #0b5a2b,0 18px 28px rgba(18,140,70,.35)}
+#preloader{position:fixed;inset:0;z-index:9999;background:var(--bg);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:22px;transition:opacity .8s,visibility .8s}
+#preloader.hide{opacity:0;visibility:hidden}
+.om-loader{width:90px;height:90px;perspective:600px}.om-loader svg{width:100%;height:100%;animation:spin3d 2.2s linear infinite;filter:drop-shadow(0 6px 8px rgba(120,70,10,.4))}
+@keyframes spin3d{to{transform:rotateY(360deg) rotateX(10deg)}}
+.pl-t{font-family:var(--fe);letter-spacing:6px;color:var(--gold);font-size:13px;text-transform:uppercase}
+#particle-canvas{position:fixed;inset:0;z-index:1;pointer-events:none;opacity:.6}
+header{position:fixed;top:0;left:0;right:0;z-index:1000;padding:22px 0;transition:.4s}
+header.scrolled{padding:12px 0;background:rgba(253,250,243,.88);backdrop-filter:blur(16px);border-bottom:1px solid var(--line);box-shadow:0 10px 30px rgba(110,70,10,.12)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;max-width:1180px;margin:0 auto;padding:0 24px}
+.logo{font-family:var(--fd);font-size:23px;color:var(--gb);display:flex;align-items:center;gap:10px;text-shadow:1px 1px 0 #e6d3a8,2px 3px 5px rgba(60,30,5,.25)}
+.logo .om{font-size:26px;color:var(--sf)}
+.nav-links{display:flex;gap:22px;align-items:center}
+.nav-links a{font-size:14px;font-weight:600;color:var(--ink2);position:relative;transition:.3s}
+.nav-links a::after{content:'';position:absolute;left:0;bottom:-6px;width:0;height:2px;background:var(--gb);transition:width .3s}
+.nav-links a:hover,.nav-links a.active{color:var(--gb)}.nav-links a:hover::after,.nav-links a.active::after{width:100%}
+.nav-drop{position:relative}.nav-drop-btn{font-size:14px;font-weight:600;color:var(--ink2);background:none;display:inline-flex;align-items:center;gap:5px;padding:0;transition:.3s}.nav-drop-btn:hover{color:var(--gb)}
+.nav-drop-menu{position:absolute;top:calc(100% + 14px);right:0;min-width:225px;background:rgba(253,250,243,.98);backdrop-filter:blur(16px);border:1px solid var(--line);border-radius:14px;padding:10px;box-shadow:0 20px 45px rgba(60,30,5,.22);opacity:0;visibility:hidden;transform:translateY(8px);transition:.25s;z-index:1100}
+.nav-drop:hover .nav-drop-menu,.nav-drop.open .nav-drop-menu{opacity:1;visibility:visible;transform:translateY(0)}
+.nav-drop-menu a{display:flex;align-items:center;gap:9px;padding:9px 12px;border-radius:9px;font-size:13.5px;color:var(--ink);font-weight:600}.nav-drop-menu a:hover{background:rgba(217,169,79,.16);color:var(--sfd)}.nav-drop-menu a::after{display:none}
+.nav-cta .gold-btn{padding:11px 22px;font-size:13px}
+.burger{display:none;flex-direction:column;gap:5px;z-index:1200}.burger span{width:26px;height:2px;background:var(--gb)}
+.mobile-menu{position:fixed;top:0;right:-100%;width:78%;max-width:320px;height:100vh;background:linear-gradient(160deg,#fff,var(--panel2));z-index:1100;padding:100px 30px 40px;transition:right .45s;border-left:1px solid var(--line);overflow-y:auto}
+.mobile-menu.open{right:0}.mobile-menu a{display:block;padding:14px 0;font-size:17px;color:var(--ink2);border-bottom:1px solid var(--line);font-family:var(--fe)}
+.overlay-bg{position:fixed;inset:0;background:rgba(40,20,5,.5);z-index:1050;opacity:0;visibility:hidden;transition:.4s}.overlay-bg.show{opacity:1;visibility:visible}
+.hero{min-height:100vh;display:flex;align-items:center;padding:140px 0 80px;overflow:hidden;background:radial-gradient(circle at 72% 42%,#fff,transparent 60%)}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.eyebrow{font-family:var(--fe);color:var(--sf);letter-spacing:5px;text-transform:uppercase;font-size:13px;margin-bottom:18px;display:flex;align-items:center;gap:12px}
+.eyebrow::before{content:'';width:40px;height:1px;background:var(--sf)}
+.hero h1{font-family:var(--fd);font-size:clamp(42px,7vw,78px);line-height:1.1;font-weight:700;margin-bottom:8px;text-shadow:var(--ext)}
+.hero h1 .accent{background:linear-gradient(120deg,#d49a2c,var(--sfd));-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;filter:drop-shadow(2px 3px 0 #8a5a14) drop-shadow(0 10px 10px rgba(60,30,5,.25))}
+.hero-sub{font-family:var(--fq);font-style:italic;font-size:22px;color:var(--ink2);margin:18px 0 30px;max-width:520px}
+.hero-actions{display:flex;gap:18px;flex-wrap:wrap;margin-bottom:44px}
+.mini{display:flex;gap:34px;flex-wrap:wrap}.mini div{display:flex;flex-direction:column}
+.mini b{font-family:var(--fd);font-size:26px;color:var(--gb);text-shadow:1px 1px 0 #e6d3a8,2px 3px 4px rgba(60,30,5,.25)}
+.mini span{font-size:12.5px;color:var(--ink2);letter-spacing:1px;text-transform:uppercase}
+.hero-visual{position:relative;height:520px;display:flex;align-items:center;justify-content:center;perspective:1200px}
+.mandala{position:relative;width:420px;height:420px;transform-style:preserve-3d;animation:flt 6s ease-in-out infinite}
+@keyframes flt{50%{transform:translateY(-18px) rotateZ(2deg)}}
+.ring3{position:absolute;inset:0;border-radius:50%;border:2px dashed rgba(168,116,28,.5);animation:r3d 22s linear infinite}
+.ring3.r2{inset:38px;border:2px solid rgba(200,89,13,.4);animation-duration:16s;animation-direction:reverse}
+.ring3.r3{inset:76px;animation-duration:30s}
+@keyframes r3d{to{transform:rotateY(360deg) rotateX(60deg) rotateZ(360deg)}}
+.portrait{position:absolute;inset:56px;border-radius:50%;overflow:hidden;border:5px solid var(--gb);background:linear-gradient(155deg,var(--mr),var(--sfd));box-shadow:0 0 0 8px #fff,0 0 0 10px var(--gd),0 40px 60px rgba(90,50,10,.4);transform:translateZ(40px)}
+.portrait img{width:100%;height:100%;object-fit:cover;object-position:top center}
+.note{position:absolute;font-size:30px;animation:nf 5s ease-in-out infinite;filter:drop-shadow(0 8px 6px rgba(60,30,5,.35))}
+.note:nth-of-type(1){top:6%;left:0}.note:nth-of-type(2){bottom:10%;right:2%;animation-delay:1.4s}.note:nth-of-type(3){top:50%;right:-4%;animation-delay:2.6s}
+@keyframes nf{50%{transform:translateY(-24px) rotate(12deg) translateZ(60px)}}
+.cube-wrap{position:absolute;left:2%;bottom:4%;width:80px;height:80px;perspective:600px;z-index:5}
+.cube{width:100%;height:100%;position:relative;transform-style:preserve-3d;animation:cube 14s linear infinite}
+.cube i{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-style:normal;font-size:34px;background:linear-gradient(135deg,#fff,#f1dca0);border:1px solid var(--gd);box-shadow:inset 0 0 20px rgba(168,116,28,.35)}
+.cube i:nth-child(1){transform:translateZ(40px)}.cube i:nth-child(2){transform:rotateY(90deg) translateZ(40px)}.cube i:nth-child(3){transform:rotateY(180deg) translateZ(40px)}.cube i:nth-child(4){transform:rotateY(-90deg) translateZ(40px)}.cube i:nth-child(5){transform:rotateX(90deg) translateZ(40px)}.cube i:nth-child(6){transform:rotateX(-90deg) translateZ(40px)}
+@keyframes cube{from{transform:rotateX(-20deg) rotateY(0)}to{transform:rotateX(340deg) rotateY(360deg)}}
+.marquee{background:linear-gradient(90deg,var(--royal),var(--mr),var(--royal));padding:14px 0;overflow:hidden;border-block:2px solid var(--gb);position:relative;z-index:2;box-shadow:0 12px 24px rgba(58,9,19,.3)}
+.mq{display:flex;white-space:nowrap;animation:mq 28s linear infinite}
+.mq span{font-family:var(--fe);font-size:16px;letter-spacing:2px;color:var(--cream);padding:0 30px;text-transform:uppercase;display:flex;align-items:center;gap:14px}
+.mq span::after{content:'✦';color:#f3cd77}
+@keyframes mq{to{transform:translateX(-50%)}}
+.next{background:linear-gradient(120deg,var(--royal),var(--mr) 60%,var(--royal));padding:26px 0;position:relative;z-index:2}
+.next-in{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.next-l{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.badge{font-family:var(--fe);letter-spacing:2px;text-transform:uppercase;font-size:12px;background:#f3cd77;color:var(--ink);padding:8px 16px;border-radius:50px;font-weight:700;box-shadow:0 4px 0 #a8741c;animation:pb 2s infinite}
+@keyframes pb{50%{box-shadow:0 4px 0 #a8741c,0 0 0 8px rgba(243,205,119,0)}}
+.next b{font-family:var(--fe);font-size:17px;color:var(--cream);display:block}.next span.d{font-size:13.5px;color:#ecd9b0}
+.next-thumb{width:54px;height:54px;border-radius:50%;overflow:hidden;border:2px solid #f3cd77;flex-shrink:0;box-shadow:0 4px 12px rgba(0,0,0,.35)}.next-thumb img{width:100%;height:100%;object-fit:cover;object-position:top center}
+.next .ghost-btn{background:transparent;color:var(--cream);border-color:#e8c777}
+.about-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:60px;align-items:start}
+.about-photo{position:relative;aspect-ratio:3/4;border-radius:16px;background:linear-gradient(155deg,var(--panel2),var(--mr));border:6px solid #fff;outline:1px solid var(--gd);overflow:hidden;box-shadow:0 8px 0 #d8bb78,0 40px 60px rgba(90,50,10,.35);display:flex;align-items:center;justify-content:center}
+.about-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top center}
+.fc{position:absolute;width:34px;height:34px;border:2px solid #fff;z-index:2}.fc.tl{top:14px;left:14px;border-right:0;border-bottom:0}.fc.br{bottom:14px;right:14px;border-left:0;border-top:0}
+.about-frame{position:relative}
+.abadge{position:absolute;bottom:-24px;right:-24px;background:linear-gradient(135deg,#dba636,var(--sfd));color:#fff;padding:18px 22px;border-radius:14px;font-family:var(--fe);text-align:center;box-shadow:0 6px 0 #7a2f08,0 20px 30px rgba(0,0,0,.3);z-index:3;transform:translateZ(60px)}
+.abadge b{display:block;font-size:26px;font-family:var(--fd)}.abadge span{font-size:11px;letter-spacing:1px;text-transform:uppercase}
+.about-text p{color:var(--ink2);margin-bottom:18px;font-size:16px}.about-text strong{color:var(--sfd)}
+.timeline{margin-top:36px;border-left:2px solid var(--line);padding-left:26px}
+.ti{position:relative;padding-bottom:26px}.ti::before{content:'';position:absolute;left:-33px;top:4px;width:14px;height:14px;border-radius:50%;background:radial-gradient(circle at 30% 30%,#fff,var(--gb));box-shadow:0 4px 6px rgba(60,30,5,.4)}
+.ti b{color:var(--gold);font-family:var(--fe);font-size:15px}.ti p{font-size:14.5px;margin:4px 0 0}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;perspective:1400px}
+.card{background:linear-gradient(155deg,#fff,#f8eed8);border:1px solid var(--line);border-radius:18px;padding:36px 28px;transform-style:preserve-3d;box-shadow:0 1px 0 #fff inset,0 7px 0 #d8bb78,0 30px 40px rgba(110,70,10,.2);transition:box-shadow .3s}
+.card .ic{width:56px;height:56px;border-radius:14px;background:linear-gradient(135deg,#dba636,var(--sfd));display:flex;align-items:center;justify-content:center;font-size:26px;margin-bottom:20px;box-shadow:0 5px 0 #7a2f08,0 14px 20px rgba(122,47,8,.3);transform:translateZ(50px)}
+.card h3{font-family:var(--fe);font-size:21px;margin-bottom:10px;transform:translateZ(30px)}.card p{color:var(--ink2);font-size:14.5px;transform:translateZ(18px)}
+.svc-img{width:100%;aspect-ratio:16/10;border-radius:12px;overflow:hidden;margin-bottom:18px;border:2px solid #fff;box-shadow:0 10px 20px rgba(90,50,10,.2);transform:translateZ(35px)}.svc-img img{width:100%;height:100%;object-fit:cover;object-position:top center}
+.stats-band{background:linear-gradient(120deg,#fff6dc,#f0d99a 50%,#fff6dc);border-block:1px solid var(--gd);padding:64px 0;position:relative;z-index:2}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;text-align:center;perspective:1200px}
+.stat{background:#fffdf7;border-radius:16px;padding:24px 10px;box-shadow:0 7px 0 #d8bb78,0 24px 30px rgba(110,70,10,.2);transform-style:preserve-3d}
+.stat b{font-family:var(--fd);font-size:clamp(30px,4vw,44px);color:#8a3a08;display:block;text-shadow:1px 1px 0 #e6c887,2px 3px 5px rgba(60,30,5,.3)}
+.stat span{font-size:12.5px;letter-spacing:1.5px;text-transform:uppercase;color:var(--ink2)}
+.ph{display:flex;align-items:center;justify-content:space-between;margin-bottom:36px;flex-wrap:wrap;gap:18px}
+.pt{display:flex;align-items:center;gap:14px}
+.pt .pi{width:50px;height:50px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:24px;color:#fff;box-shadow:0 5px 0 rgba(0,0,0,.3),0 12px 20px rgba(0,0,0,.25)}
+.pt h3{font-family:var(--fe);font-size:26px}.pt p{font-size:13px;color:var(--ink2)}
+.shell{border-radius:20px;overflow:hidden;box-shadow:0 12px 0 rgba(43,26,13,.85),0 50px 80px rgba(60,30,5,.45);will-change:transform}
+.yt{background:#0f0f0f;border:1px solid #272727}
+.yt-banner{height:150px;background:linear-gradient(120deg,#3a0a0a,#7a1a1a,#c9450f);position:relative}.yt-banner img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%}
+.yt-row{display:flex;align-items:flex-end;gap:20px;padding:0 30px;margin-top:-26px;position:relative;flex-wrap:wrap}
+.yt-av{width:100px;height:100px;border-radius:50%;border:4px solid #0f0f0f;background:linear-gradient(140deg,var(--sf),var(--mr));overflow:hidden;flex-shrink:0}.yt-av img{width:100%;height:100%;object-fit:cover;object-position:top center}
+.yt-info{padding-bottom:10px;flex:1;min-width:200px}.yt-info h4{color:#fff;font-size:22px;font-family:var(--fe)}.yt-info div{color:#aaa;font-size:13.5px;margin-top:4px}
+.sub-btn{background:#fff;color:#0f0f0f;font-weight:700;padding:12px 26px;border-radius:50px;font-size:14px;margin:0 30px 20px auto}
+.yt-tabs{display:flex;gap:28px;padding:0 30px;border-bottom:1px solid #272727;margin-top:14px;overflow-x:auto}
+.yt-tabs span{padding:14px 4px;color:#aaa;font-size:14.5px;font-weight:600;border-bottom:2px solid transparent;white-space:nowrap}.yt-tabs .on{color:#fff;border-color:#fff}
+.vg{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:26px 30px 34px;perspective:1000px}
+.vc{cursor:pointer;transition:transform .35s;transform-style:preserve-3d}.vc:hover{transform:translateY(-8px) rotateX(6deg) scale(1.03)}
+.vt{aspect-ratio:16/9;border-radius:12px;position:relative;overflow:hidden;background:linear-gradient(135deg,var(--panel2),var(--mr));display:flex;align-items:center;justify-content:center;margin-bottom:10px;box-shadow:0 14px 20px rgba(0,0,0,.5)}
+.vt img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pl{width:46px;height:46px;border-radius:50%;background:rgba(255,0,0,.88);display:flex;align-items:center;justify-content:center;color:#fff;font-size:16px;position:relative;z-index:2}
+.dur{position:absolute;bottom:6px;right:6px;background:rgba(0,0,0,.8);color:#fff;font-size:11px;padding:2px 6px;border-radius:4px;z-index:2}
+.vc h5{color:#fff;font-size:14.5px;font-weight:600;line-height:1.35;margin-bottom:4px}.vc>span{color:#aaa;font-size:12.5px}
+.sh-row{display:flex;gap:16px;padding:0 30px 34px;overflow-x:auto;perspective:900px}
+.sc{min-width:130px;aspect-ratio:9/16;border-radius:14px;position:relative;overflow:hidden;flex-shrink:0;background:linear-gradient(160deg,var(--sfd),var(--panel2));display:flex;align-items:flex-end;padding:10px;cursor:pointer;transition:transform .35s;box-shadow:0 14px 20px rgba(0,0,0,.5)}
+.sc:hover{transform:translateZ(30px) rotateY(-8deg) scale(1.05)}
+.sc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.sc span{color:#fff;font-size:12px;font-weight:600;position:relative;z-index:2;text-shadow:0 1px 4px rgba(0,0,0,.7)}
+.sc i{position:absolute;top:44%;left:50%;transform:translate(-50%,-50%);width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.25);display:flex;align-items:center;justify-content:center;color:#fff;z-index:2;font-style:normal}
+.ig{background:#000;border:1px solid #262626}
+.ig-top{display:flex;justify-content:space-between;padding:18px 24px;border-bottom:1px solid #262626;color:#fff;font-family:var(--fe);font-size:18px}
+.ig-pr{display:flex;gap:24px;padding:26px 24px 10px;align-items:center;flex-wrap:wrap}
+.ig-av{width:92px;height:92px;border-radius:50%;padding:3px;background:conic-gradient(from 90deg,#f9ce34,#ee2a7b,#6228d7,#f9ce34)}.ig-av div{width:100%;height:100%;border-radius:50%;border:3px solid #000;overflow:hidden}.ig-av img{width:100%;height:100%;object-fit:cover;object-position:top center}
+.ig-c{display:flex;gap:30px;flex:1;flex-wrap:wrap}.ig-c div{text-align:center}.ig-c b{display:block;color:#fff;font-size:19px}.ig-c span{color:#a8a8a8;font-size:13px}
+.ig-bio{padding:6px 24px 20px;color:#fff}.ig-bio b{display:block;font-size:15px;margin-bottom:4px}.ig-bio p{color:#dbdbdb;font-size:13.5px}.ig-bio a{color:#7db8ff}
+.ig-act{display:flex;gap:10px;padding:0 24px 20px}.ig-act a{flex:1;text-align:center;padding:9px;border-radius:8px;font-weight:600;font-size:13.5px;background:#262626;color:#fff}.ig-act .f{background:linear-gradient(90deg,#f9ce34,#ee2a7b)}
+.ig-hl{display:flex;gap:18px;padding:8px 24px 22px;overflow-x:auto}.ig-hl div{display:flex;flex-direction:column;align-items:center;gap:6px;font-size:11px;color:#dbdbdb}
+.ig-hl i{width:60px;height:60px;border-radius:50%;border:2px solid #ee2a7b;padding:2px;display:flex;align-items:center;justify-content:center;font-size:20px;background:#111;font-style:normal;overflow:hidden}.ig-hl i img{width:100%;height:100%;object-fit:cover;object-position:top center;border-radius:50%}
+.ig-tabs{display:flex;justify-content:center;gap:60px;border-top:1px solid #262626}.ig-tabs span{padding:14px 4px;color:#a8a8a8;font-size:12px;letter-spacing:1px;border-top:1.5px solid transparent}.ig-tabs .on{color:#fff;border-color:#fff}
+.rg{display:grid;grid-template-columns:repeat(5,1fr);gap:3px;padding:3px;perspective:1000px}
+.rl{aspect-ratio:9/16;position:relative;overflow:hidden;cursor:pointer;background:linear-gradient(165deg,var(--mr),var(--sfd));transition:transform .35s,box-shadow .35s}
+.rl:hover{transform:translateZ(40px) scale(1.07);z-index:5;box-shadow:0 20px 30px rgba(0,0,0,.7)}
+.rl img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.rl span{position:absolute;top:6px;right:6px;color:#fff;font-size:13px;z-index:2}
+.fb{background:#18191a;border:1px solid #303030}
+.fb-cv{height:160px;background:linear-gradient(120deg,#0d3b8f,#1877f2,#0a2a63);position:relative}.fb-cv img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 28%}
+.fb-pr{display:flex;align-items:flex-end;gap:18px;padding:0 26px;margin-top:-40px;flex-wrap:wrap;position:relative}
+.fb-av{width:96px;height:96px;border-radius:50%;border:4px solid #18191a;background:linear-gradient(140deg,var(--sf),var(--mr));overflow:hidden;flex-shrink:0}.fb-av img{width:100%;height:100%;object-fit:cover;object-position:top center}
+.fb-i{padding-bottom:12px;flex:1;min-width:200px}.fb-i h4{color:#e4e6eb;font-family:var(--fe);font-size:22px}.fb-i span{color:#b0b3b8;font-size:13.5px}
+.fb-b{display:flex;gap:10px;padding:16px 26px 20px;border-bottom:1px solid #303030;flex-wrap:wrap}.fb-b a{padding:10px 20px;border-radius:8px;font-weight:700;font-size:14px;background:#3a3b3c;color:#e4e6eb}.fb-b .p{background:#1877f2;color:#fff}
+.fb-post{padding:20px 26px}.fb-ph{display:flex;gap:12px;align-items:center;margin-bottom:12px}.fb-pa{width:42px;height:42px;border-radius:50%;background:linear-gradient(140deg,var(--sf),var(--mr));overflow:hidden;flex-shrink:0}.fb-pa img{width:100%;height:100%;object-fit:cover;object-position:top center}
+.fb-ph b{color:#e4e6eb;font-size:14.5px;display:block}.fb-ph span{color:#b0b3b8;font-size:12px}.fb-post p{color:#e4e6eb;font-size:14.5px;margin-bottom:14px;white-space:pre-line}
+.fb-m{aspect-ratio:16/9;border-radius:10px;background:linear-gradient(150deg,var(--panel2),var(--mr));margin-bottom:12px;overflow:hidden;position:relative}.fb-m img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.fb-s{display:flex;justify-content:space-between;color:#b0b3b8;font-size:13px;padding-top:10px;border-top:1px solid #303030}
+.fb-ab{background:#242526;border-radius:14px;padding:22px 24px;margin:0 26px 26px}.fb-ab h5{font-family:var(--fe);color:#e4e6eb;font-size:16px;margin-bottom:14px}.fb-ab div{padding:8px 0;color:#e4e6eb;font-size:13.5px}
+.sp{background:linear-gradient(180deg,#1a1a1a,#000);border:1px solid #2a2a2a;padding-bottom:10px}
+.sp-h{background:linear-gradient(160deg,#1db954,#0c4a26);padding:40px 30px 26px;display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+.sp-av{width:110px;height:110px;border-radius:50%;overflow:hidden;box-shadow:0 14px 30px rgba(0,0,0,.5);flex-shrink:0}.sp-av img{width:100%;height:100%;object-fit:cover;object-position:top center}
+.sp-h h4{color:#fff;font-family:var(--fd);font-size:clamp(26px,4vw,40px)}.sp-h p{color:#e5ffe9;font-size:13.5px;margin-top:6px}
+.sp-t{padding:24px 26px}.sp-w{margin-bottom:18px;border-radius:14px;overflow:hidden;background:#181818}.sp-w iframe{display:block;width:100%;border:0}
+.sp-cta{display:flex;gap:14px;padding:6px 26px 26px;flex-wrap:wrap}.sp-cta a{flex:1;min-width:180px;justify-content:center}
+.sp-f{border:1.5px solid #fff;color:#fff;padding:12px 24px;border-radius:50px;font-weight:700;font-size:14px;text-align:center}
+.gal{background:linear-gradient(180deg,#fdfaf3,#f6ecd2)}
+.gg{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;max-width:1000px;margin:0 auto;perspective:1200px}
+.gi{position:relative;height:130px;border-radius:12px;overflow:hidden;cursor:pointer;border:4px solid #fff;box-shadow:0 6px 0 #d8bb78,0 20px 30px rgba(60,30,5,.3);transition:transform .45s,box-shadow .45s;background:var(--panel2)}
+.gi.t{grid-row:span 2;height:100%;min-height:274px}.gi img{width:100%;height:100%;object-fit:cover;transition:transform .7s}.gi:hover img{transform:scale(1.08)}
+.gi:hover{transform:rotateY(-8deg) translateZ(30px)}
+.stage{height:360px;perspective:1400px;display:flex;align-items:center;justify-content:center;margin-top:20px;overflow:hidden}
+.rg3{position:relative;width:150px;height:210px;transform-style:preserve-3d;animation:rs 36s linear infinite}.stage:hover .rg3{animation-play-state:paused}
+.rp{position:absolute;inset:0;border-radius:12px;background-size:cover;background-position:top center;border:4px solid #fff;box-shadow:0 22px 40px rgba(60,30,5,.4);cursor:pointer;transform:rotateY(calc(var(--i)*25.714deg)) translateZ(380px)}
+@keyframes rs{from{transform:rotateX(-8deg) rotateY(0)}to{transform:rotateX(-8deg) rotateY(-360deg)}}
+.er{display:grid;grid-template-columns:110px 1fr auto;gap:26px;align-items:center;padding:26px 0;border-bottom:1px solid var(--line);transition:.3s}
+.er:hover{background:rgba(217,169,79,.1);padding-inline:14px;border-radius:12px}.er.tba{opacity:.65}
+.ed{text-align:center;background:linear-gradient(150deg,#fff,#f6e8c4);border:1px solid var(--gd);border-radius:12px;padding:14px 8px;box-shadow:0 6px 0 #d8bb78,0 16px 20px rgba(110,70,10,.2)}
+.ed b{display:block;font-family:var(--fd);font-size:26px;color:#8a3a08}.ed span{font-size:11px;letter-spacing:1px;text-transform:uppercase;color:var(--ink2)}
+.et{display:inline-block;background:var(--sfd);color:#fff;font-size:10.5px;font-weight:700;padding:3px 10px;border-radius:50px;margin-bottom:8px;text-transform:uppercase}
+.er h4{font-family:var(--fe);font-size:19px;margin-bottom:6px}.er .m{font-size:13.5px;color:var(--ink2)}
+.ev-main{display:flex;align-items:center;gap:18px;flex-wrap:wrap}.ev-thumb{width:84px;height:84px;border-radius:12px;overflow:hidden;border:2px solid #fff;box-shadow:0 6px 14px rgba(60,30,5,.22);flex-shrink:0}.ev-thumb img{width:100%;height:100%;object-fit:cover;object-position:top center}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:26px;perspective:1400px}
+.step b.n{font-family:var(--fd);font-size:54px;color:var(--sf);display:block;transform:translateZ(50px);text-shadow:var(--ext)}
+.bw{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:flex-start;perspective:1600px}
+.bi{background:linear-gradient(160deg,#fff,#f6e8c4);border:1px solid var(--line);border-radius:20px;padding:38px;box-shadow:0 8px 0 #d8bb78,0 40px 50px rgba(110,70,10,.25)}
+.bi h3{font-family:var(--fd);font-size:26px;margin-bottom:16px;color:#8a3a08}.bi>p{color:var(--ink2);margin-bottom:26px;font-size:15px}
+.cl{display:flex;align-items:center;gap:14px;padding:14px 0;border-top:1px solid var(--line)}.cl.f{border-top:0}
+.cl .ci{width:44px;height:44px;border-radius:12px;background:rgba(168,116,28,.15);display:flex;align-items:center;justify-content:center;font-size:19px;flex-shrink:0}
+.cl b{display:block;font-size:14px}.cl span{font-size:13px;color:var(--ink2)}
+.form-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:38px;box-shadow:0 8px 0 #d8bb78,0 40px 50px rgba(110,70,10,.25)}
+.fr{display:grid;grid-template-columns:1fr 1fr;gap:16px}.field{display:flex;flex-direction:column;gap:7px;margin-bottom:16px}
+.field label{font-size:12.5px;letter-spacing:1px;text-transform:uppercase;color:var(--gold)}
+.field input,.field select,.field textarea{background:#fffdf7;border:1px solid var(--line);border-radius:10px;padding:13px 14px;color:var(--ink);font-family:var(--fb);font-size:14.5px;width:100%;box-shadow:inset 0 3px 6px rgba(110,70,10,.1)}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--gb)}.field textarea{resize:vertical;min-height:90px}
+.err{font-size:12px;color:#c0392b;min-height:16px}
+.fa{display:flex;gap:16px;margin-top:8px;flex-wrap:wrap}.fa button{flex:1;min-width:180px;justify-content:center}.note2{font-size:12.5px;color:var(--ink2);margin-top:14px;text-align:center}
+.mantra{background:radial-gradient(circle at 50% 40%,var(--mr),var(--royal));text-align:center;perspective:900px;overflow:hidden}
+.mantra h2{font-family:var(--fb);font-weight:800;font-size:clamp(50px,12vw,160px);line-height:1.15;color:#f3cd77;animation:sway 8s ease-in-out infinite alternate;text-shadow:1px 1px 0 #d8a94c,2px 2px 0 #c99a3a,3px 3px 0 #b8832f,4px 4px 0 #9a6a1f,5px 5px 0 #7a4f12,6px 6px 0 #5a360a,10px 18px 30px rgba(0,0,0,.6)}
+@keyframes sway{from{transform:rotateY(-20deg) rotateX(6deg)}to{transform:rotateY(20deg) rotateX(-4deg)}}
+.mantra p{font-family:var(--fq);font-style:italic;font-size:22px;color:#ecd9b0;margin:10px 0 34px}
+footer{background:linear-gradient(#fdfaf3,#f1e3bd);border-top:2px solid var(--gd);padding:70px 0 26px;position:relative;z-index:2}
+.fg{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:40px;margin-bottom:50px}
+.fg p{color:var(--ink2);font-size:14px;max-width:280px;margin-top:14px}
+.fc2 h5{font-family:var(--fe);color:var(--gold);font-size:16px;margin-bottom:18px}.fc2 a{display:block;color:var(--ink2);font-size:14px;margin-bottom:11px;transition:.3s}.fc2 a:hover{color:var(--sfd);padding-left:4px}
+.soc{display:flex;gap:12px;margin-top:20px;flex-wrap:wrap}.soc a{width:42px;height:42px;border-radius:50%;border:1px solid var(--gd);background:#fff;display:flex;align-items:center;justify-content:center;font-size:16px;transition:.3s;box-shadow:0 4px 0 #d8bb78}.soc a:hover{transform:translateY(-5px);background:var(--gb);color:#fff}
+.fbm{border-top:1px solid var(--line);padding-top:26px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;color:var(--ink2);font-size:13px}
+.float{position:fixed;bottom:28px;z-index:900;width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:24px;box-shadow:0 5px 0 rgba(0,0,0,.25),0 14px 24px rgba(0,0,0,.3);transition:.3s;cursor:pointer}.float:hover{transform:translateY(-4px)}
+#wa{right:28px;background:linear-gradient(135deg,#25d366,#128c46);color:#fff}
+#top{right:96px;background:#fff;border:1px solid var(--gd);color:var(--gb);opacity:0;visibility:hidden}#top.show{opacity:1;visibility:visible}
+#toast{position:fixed;bottom:96px;left:50%;transform:translate(-50%,20px);background:#fff;border:1px solid var(--gd);color:var(--ink);padding:14px 24px;border-radius:12px;font-size:14px;z-index:2000;opacity:0;visibility:hidden;transition:.35s;box-shadow:0 12px 30px rgba(0,0,0,.25);max-width:88%;text-align:center}
+#toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+#videoViewer,#imageViewer{position:fixed;inset:0;z-index:9999;background:rgba(20,10,3,.85);display:none;align-items:center;justify-content:center;padding:16px;backdrop-filter:blur(8px)}
+#videoViewer.open,#imageViewer.open{display:flex}
+.vm{position:relative;width:100%;max-width:420px}.vm.yt-mode{max-width:820px}
+.vf{position:relative;width:100%;border-radius:16px;overflow:hidden;background:#000;box-shadow:0 30px 70px rgba(0,0,0,.6)}
+.vf.r916{aspect-ratio:9/16;max-height:85vh;margin:0 auto}.vf.r169{aspect-ratio:16/9}.vf iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.x{position:absolute;top:-46px;right:0;width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);color:#fff;display:flex;align-items:center;justify-content:center;font-size:22px;cursor:pointer;z-index:3}
+.vm a.ol{display:inline-flex;margin-top:14px;font-size:13.5px;color:#f3cd77}
+#imageViewer img{max-height:88vh;max-width:95vw;border-radius:10px;object-fit:contain;box-shadow:0 30px 60px rgba(0,0,0,.6)}#imageViewer .x{top:20px;right:20px}
+.reveal{opacity:0;transform:perspective(1100px) translateY(70px) rotateX(24deg) translateZ(-120px);transform-origin:50% 100%;transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1)}
+.reveal.in{opacity:1;transform:perspective(1100px)}.d1{transition-delay:.1s}.d2{transition-delay:.22s}.d3{transition-delay:.34s}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.mandala,.ring3,.cube,.rg3,.mantra h2,.note{animation:none!important}}
+@media(max-width:1000px){.hero-grid,.about-grid,.bw{grid-template-columns:1fr}.hero-visual{height:380px;order:-1}.mandala{width:300px;height:300px}.grid3{grid-template-columns:repeat(2,1fr)}.stats,.grid4{grid-template-columns:repeat(2,1fr)}.vg{grid-template-columns:repeat(2,1fr)}.rg{grid-template-columns:repeat(3,1fr)}.fg{grid-template-columns:1fr 1fr}}
+@media(max-width:860px){.nav-links,.nav-cta{display:none}.burger{display:flex}}
+@media(max-width:720px){section{padding:90px 0}.fr,.vg,.grid3,.grid4,.fg{grid-template-columns:1fr}.rg{grid-template-columns:repeat(2,1fr)}.er{grid-template-columns:80px 1fr}.er .ghost-btn{grid-column:1/-1;justify-self:start}.gg{grid-template-columns:repeat(2,1fr)}.gi.t{grid-row:span 1;height:130px;min-height:0}.rp{transform:rotateY(calc(var(--i)*25.714deg)) translateZ(235px)}.rg3{width:110px;height:160px}.next-in{flex-direction:column;align-items:flex-start}#wa{right:18px;bottom:18px;width:50px;height:50px}#top{right:78px;bottom:18px;width:44px;height:44px}}
 </style>
 </head>
 <body>
-
-<!-- PRELOADER -->
-<div id="preloader">
-  <div class="om-loader">
-    <svg viewBox="0 0 100 100"><text x="50" y="68" text-anchor="middle" font-size="70" fill="url(#g1)" font-family="Cinzel Decorative, serif">ॐ</text>
-      <defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#f3cd77"/><stop offset="100%" stop-color="#ff7a1a"/></linearGradient></defs>
-    </svg>
-  </div>
-  <div class="preloader-text">Dhruv Ladla</div>
-</div>
-
+<div id="preloader"><div class="om-loader"><svg viewBox="0 0 100 100"><defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#d49a2c"/><stop offset="100%" stop-color="#c8590d"/></linearGradient></defs><text x="50" y="68" text-anchor="middle" font-size="70" fill="url(#g1)" font-family="Cinzel Decorative, serif">ॐ</text></svg></div><div class="pl-t">Dhruv Ladla</div></div>
 <canvas id="particle-canvas"></canvas>
-
-<!-- HEADER -->
-<header id="site-header">
-  <div class="nav-inner">
-    <a href="#home" class="logo"><span class="om">ॐ</span> Dhruv Ladla</a>
-    <nav class="nav-links">
-      <a href="#about" class="nav-link">About</a>
-      <a href="#youtube" class="nav-link">YouTube</a>
-      <a href="#instagram" class="nav-link">Instagram</a>
-      <a href="#facebook" class="nav-link">Facebook</a>
-      <a href="#spotify" class="nav-link">Spotify</a>
-      <a href="#events" class="nav-link">Events</a>
-      <a href="#booking" class="nav-link">Booking</a>
-    </nav>
-    <div class="nav-cta">
-      <a href="https://wa.me/917248252881?text=Jai%20Shri%20Krishna%20%F0%9F%99%8F%20I%20would%20like%20to%20book%20Dhruv%20Ladla%20Ji%20for%20an%20event." target="_blank" rel="noopener" class="gold-btn">📞 Book Now</a>
-    </div>
-    <div class="burger" id="burger" role="button" aria-label="Open menu" tabindex="0"><span></span><span></span><span></span></div>
-  </div>
-</header>
-
+<header id="hd"><div class="nav-inner"><a href="#home" class="logo"><span class="om">ॐ</span> Dhruv Ladla</a><nav class="nav-links" id="nav"></nav><div class="nav-cta"><a href="https://wa.me/917248252881?text=Jai%20Shri%20Krishna%20%F0%9F%99%8F%20I%20would%20like%20to%20book%20Dhruv%20Ladla%20Ji%20for%20an%20event." target="_blank" rel="noopener" class="gold-btn">📞 Book Now</a></div><div class="burger" id="burger" role="button" aria-label="Open menu" tabindex="0"><span></span><span></span><span></span></div></div></header>
 <div class="overlay-bg" id="overlay"></div>
-<div class="mobile-menu" id="mobileMenu">
-  <a href="#about">About</a>
-  <a href="#youtube">YouTube</a>
-  <a href="#instagram">Instagram</a>
-  <a href="#facebook">Facebook</a>
-  <a href="#spotify">Spotify</a>
-  <a href="#gallery">Gallery</a>
-  <a href="#events">Events</a>
-  <a href="#booking">Booking</a>
-  <a href="https://wa.me/917248252881" target="_blank" rel="noopener" style="color:#25d366;">WhatsApp Us →</a>
-</div>
+<div class="mobile-menu" id="mm"><a href="https://wa.me/917248252881" target="_blank" rel="noopener" style="color:#128c46">WhatsApp Us →</a></div>
 
-<!-- HERO -->
-<section class="hero" id="home">
-  <div class="container hero-grid">
-    <div>
-      <div class="hero-eyebrow reveal">Bhakti · Kirtan · Live Vocalist</div>
-      <h1 class="reveal reveal-delay-1">Dhruv Ladla<br><span class="accent">Voice of Devotion</span></h1>
-      <p class="hero-sub reveal reveal-delay-2">A devotional bhajan &amp; kirtan singer rooted in Vrindavan dham, carrying Radha-Krishna bhakti to temples, jagrans &amp; celebrations across India.</p>
-      <div class="hero-actions reveal reveal-delay-3">
-        <a href="https://wa.me/917248252881?text=Jai%20Shri%20Krishna%20%F0%9F%99%8F%20I%20would%20like%20to%20book%20Dhruv%20Ladla%20Ji%20for%20my%20event.%20Please%20share%20availability%20and%20details." target="_blank" rel="noopener" class="gold-btn">🎤 Book For Event</a>
-        <a href="#spotify" class="ghost-btn">▶ Listen Now</a>
-      </div>
-      <div class="hero-mini-stats reveal reveal-delay-3">
-        <div><b data-count="1610">0</b><span>YouTube Subscribers</span></div>
-        <div><b data-count="2324">0</b><span>Instagram Followers</span></div>
-        <div><b data-count="8200">0</b><span>Facebook Followers</span></div>
-        <div><b data-count="155">0</b><span>Videos Uploaded</span></div>
-      </div>
-    </div>
-    <div class="hero-visual">
-      <div class="mandala-wrap">
-        <div class="mandala-ring"></div>
-        <div class="mandala-ring r2"></div>
-        <div class="mandala-ring r3"></div>
-        <div class="artist-portrait">
-          <!-- TODO: replace with real photo -->
-          <img src="https://instagram.fdel25-3.fna.fbcdn.net/v/t51.82787-19/542748536_18137493223438890_453966680086387567_n.jpg?_nc_cat=101&ccb=7-5&_nc_sid=bf7eb4&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=dbzX-MUGdtcQ7kNvwFFG5WR&_nc_oc=AdrJHkXCdF-7Lniyt5qaFvLROON7KHNkw0tLBcVTKnPtV5Gt4Osxn9vuoEYLioVRr1lH3GbnW2CfuF8EWUjgbPcT&_nc_zt=24&_nc_ht=instagram.fdel25-3.fna&_nc_gid=qKSEZhWGTWusP4YiayN0Rg&_nc_ss=7b6a8&oh=00_AQFvbN_LMqRvFgdptIUwyiB2xPU5ubvjpyZnTOJ8atxIQA&oe=6A80C66C" alt="Dhruv Ladla portrait" loading="lazy" onerror="this.remove()">
-          <span class="om-glyph"></span>
-        </div>
-        <div class="floating-note">🎵</div>
-        <div class="floating-note">🪔</div>
-        <div class="floating-note">🎶</div>
-      </div>
-    </div>
-  </div>
-  <div class="scroll-cue"><span>Scroll</span><div class="line"></div></div>
-</section>
+<section class="hero" id="home"><div class="container hero-grid"><div>
+<div class="eyebrow reveal">Bhakti · Kirtan · Live Vocalist</div>
+<h1 class="reveal d1">Dhruv Ladla<br><span class="accent">Voice of Devotion</span></h1>
+<p class="hero-sub reveal d2">A devotional bhajan &amp; kirtan singer rooted in Vrindavan dham, carrying Radha-Krishna bhakti to temples &amp; celebrations across India.</p>
+<div class="hero-actions reveal d3"><a href="https://wa.me/917248252881?text=Jai%20Shri%20Krishna%20%F0%9F%99%8F%20I%20would%20like%20to%20book%20Dhruv%20Ladla%20Ji%20for%20my%20event.%20Please%20share%20availability%20and%20details." target="_blank" rel="noopener" class="gold-btn">🎤 Book For Event</a><a href="#spotify" class="ghost-btn">▶ Listen Now</a></div>
+<div class="mini reveal d3"><div><b data-count="1610">0</b><span>YouTube Subscribers</span></div><div><b data-count="2324">0</b><span>Instagram Followers</span></div><div><b data-count="8200">0</b><span>Facebook Followers</span></div><div><b data-count="155">0</b><span>Videos Uploaded</span></div></div>
+</div><div class="hero-visual"><div class="mandala"><div class="ring3"></div><div class="ring3 r2"></div><div class="ring3 r3"></div><div class="portrait">
+    <img src="img5.png" alt="Dhruv Ladla portrait">
+</div><div class="note">🎵</div><div class="note">🪔</div><div class="note">🎶</div></div>
+<div class="cube-wrap"><div class="cube"><i>ॐ</i><i>🪔</i><i>🎶</i><i>🌸</i><i>🔔</i><i>🕉️</i></div></div></div></div></section>
 
-<!-- NEXT EVENT BANNER (real, from Facebook page) -->
-<div class="next-event-banner">
-  <div class="container next-event-inner">
-    <div class="next-event-left">
-      <span class="next-event-badge">Next Event</span>
-      <div class="next-event-text">
-        <b>दशम हरियाली तीज महोत्सव — with Shashikant Mishra Ji &amp; Dhruv Ladla Ji</b>
-        <span>12 August 2026 · 6:00 PM · Mera Govind Mandir, Vrindavan</span>
-      </div>
-    </div>
-    <a href="https://wa.me/917248252881?text=Jai%20Shri%20Krishna%20%F0%9F%99%8F%20I%20want%20details%20about%20the%20Hariyali%20Teej%20Mahotsav%20on%2012%20Aug." target="_blank" rel="noopener" class="ghost-btn">Get Details</a>
-    </div>
-</div>
+<div class="next"><div class="container next-in"><div class="next-l"><div class="next-thumb"><img src="img11.png" alt="Hariyali Teej Mahotsav"></div><span class="badge">Next Event</span><div><b>दशम हरियाली तीज महोत्सव — with Shashikant Mishra Ji &amp; Dhruv Ladla Ji</b><span class="d">12 August 2026 · 6:00 PM · Mera Govind Mandir, Vrindavan</span></div></div><a href="https://wa.me/917248252881?text=Jai%20Shri%20Krishna%20%F0%9F%99%8F%20I%20want%20details%20about%20the%20Hariyali%20Teej%20Mahotsav%20on%2012%20Aug." target="_blank" rel="noopener" class="ghost-btn">Get Details</a></div></div>
+<div class="marquee"><div class="mq"><span>Bhajan Sandhya</span><span>Kirtan Mahotsav</span><span>Wedding Sangeet</span><span>Temple Aarti</span><span>Live Concerts</span><span>Bhajan Sandhya</span><span>Kirtan Mahotsav</span><span>Wedding Sangeet</span><span>Temple Aarti</span><span>Live Concerts</span></div></div>
 
-<!-- MARQUEE -->
-<div class="marquee-bar">
-  <div class="marquee-track">
-    <span>Bhajan Sandhya</span><span>Kirtan Mahotsav</span><span>Wedding Sangeet</span><span>Temple Aarti</span><span>Jagran</span><span>Live Concerts</span>
-    <span>Bhajan Sandhya</span><span>Kirtan Mahotsav</span><span>Wedding Sangeet</span><span>Temple Aarti</span><span>Jagran</span><span>Live Concerts</span>
-  </div>
-</div>
+<section id="about"><div class="container about-grid"><div class="about-frame reveal"><div class="about-photo"><div class="fc tl"></div><div class="fc br"></div><img src="img12.png" alt="Dhruv Ladla" loading="lazy"><div class="abadge"><b>155+</b><span>Videos Shared</span></div></div></div>
+<div class="about-text"><div class="tag reveal">The Journey</div><h2 class="title reveal d1">Rooted in <span>Vrindavan</span>, Singing for the World</h2>
+<p class="reveal d2">Dhruv Ladla is a devotional singer based in <strong>Vrindavan</strong>, from Khurja, Uttar Pradesh. His music is steeped in the bhakti of Radha-Krishna — bhajans, kirtans and stutis carrying the spirit of the dham to every stage he sings on.</p>
+<p class="reveal d2">He performs Bhajan Sandhyas, Kirtan Mahotsavs, private celebrations, and shares his devotional music with followers across YouTube, Instagram, Facebook and Spotify — where every upload continues the same mission: to make bhakti accessible, beautiful and unforgettable.</p>
+<div class="timeline reveal d3"><div class="ti"><b>Rooted in Vrindavan</b><p>Grew up amid the temples and traditions of Vrindavan dham, from Khurja, Uttar Pradesh.</p></div><div class="ti"><b>Live Performances</b><p>Performs Bhajan Sandhyas, Kirtan Mahotsavs, temple events &amp; wedding sangeets.</p></div><div class="ti"><b>Digital Bhakti</b><p>Sharing devotional music on YouTube (@dhruvladla6062), Instagram (@dhruvladla), Facebook &amp; Spotify.</p></div><div class="ti"><b>Today</b><p>Booking events across India — WhatsApp +91 72482 52881 for sankirtan &amp; live bookings.</p></div></div></div></div></section>
 
-<!-- ABOUT -->
-<section id="about">
-  <div class="container about-grid">
-    <div class="about-frame reveal">
-      <div class="about-photo">
-        <div class="frame-corner tl"></div><div class="frame-corner br"></div>
-        <!-- TODO: replace with real photo -->
-        <img src="https://instagram.fdel25-1.fna.fbcdn.net/v/t51.82787-15/541942704_18137291365438890_2203308349271365047_n.jpg?stp=dst-jpegr_e35_tt6&_nc_cat=108&ig_cache_key=MzcxMzIwNTY3MDExMjIyNjc1NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHMuMTA4NC5oZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=OJYvf9SfctAQ7kNvwFzElxJ&_nc_oc=AdqRSa_IVFnDxq8fnjGeGlxVPRRaIu77Q5rhwzR2cVVMhbNKUPmUC4qHc_Ma5i09wLZUw19IT1YW8pcq2WUC4FnI&_nc_ad=z-m&_nc_cid=2034&_nc_zt=23&_nc_ht=instagram.fdel25-1.fna&_nc_gid=LWUCxYNqMyyZgBY2qdyASQ&_nc_ss=7a22e&oh=00_AQGYSvQwDU6MZU6-sgvAXbHJ-yJ1oYHu8zIF8KuRwPrv-A&oe=6A80D728" alt="Dhruv Ladla" loading="lazy" onerror="this.remove()">
-        <span class="om-glyph">ॐ</span>
-        <div class="about-badge"><b>155+</b><span>Videos Shared</span></div>
-      </div>
-    </div>
-    <div class="about-text">
-      <div class="section-tag reveal">The Journey</div>
-      <h2 class="section-title reveal reveal-delay-1">Rooted in <span>Vrindavan</span>, Singing for the World</h2>
-      <p class="reveal reveal-delay-2">Dhruv Ladla is a devotional singer based in <strong>Vrindavan</strong>, from Khurja, Uttar Pradesh. His music is steeped in the bhakti of Radha-Krishna — bhajans, kirtans and stutis carrying the spirit of the dham to every stage he sings on.</p>
-      <p class="reveal reveal-delay-2">He performs Bhajan Sandhyas, Kirtan Mahotsavs, Ratri Jagrans and private celebrations, and shares his devotional music with followers across YouTube, Instagram, Facebook and Spotify — where every upload continues the same mission: to make bhakti accessible, beautiful and unforgettable.</p>
-      <div class="timeline reveal reveal-delay-3">
-        <div class="timeline-item"><b>Rooted in Vrindavan</b><p>Grew up amid the temples and traditions of Vrindavan dham, from Khurja, Uttar Pradesh.</p></div>
-        <div class="timeline-item"><b>Live Performances</b><p>Performs Bhajan Sandhyas, Kirtan Mahotsavs, Jagrans, temple events &amp; wedding sangeets.</p></div>
-        <div class="timeline-item"><b>Digital Bhakti</b><p>Sharing devotional music on YouTube (@dhruvladla6062), Instagram (@dhruvladla), Facebook &amp; Spotify.</p></div>
-        <div class="timeline-item"><b>Today</b><p>Booking events across India — WhatsApp +91 72482 52881 for sankirtan &amp; live bookings.</p></div>
-      </div>
-    </div>
-  </div>
-</section>
+<section class="alt"><div class="container"><div class="tag reveal center">What We Offer</div><h2 class="title reveal center" style="text-align:center">Book Dhruv Ladla For <span>Every Sacred Occasion</span></h2><p class="sub reveal center" style="text-align:center">From intimate temple gatherings to grand wedding sangeets — every performance is tailored with devotion.</p><div class="grid3" id="svc"></div></div></section>
 
-<!-- SERVICES -->
-<section class="section-alt">
-  <div class="container">
-    <div class="section-tag reveal center">What We Offer</div>
-    <h2 class="section-title reveal center" style="text-align:center;">Book Dhruv Ladla For <span>Every Sacred Occasion</span></h2>
-    <p class="section-sub reveal center" style="text-align:center;">From intimate temple gatherings to grand wedding sangeets — every performance is tailored with devotion.</p>
-    <div class="services-grid">
-      <div class="service-card reveal"><div class="service-icon">🕉️</div><h3>Bhajan Sandhya</h3><p>An evening of soulful Krishna &amp; Ram bhajans designed to immerse your community in devotion and peace.</p></div>
-      <div class="service-card reveal reveal-delay-1"><div class="service-icon">🪔</div><h3>Kirtan Mahotsav</h3><p>High-energy kirtan sessions with dhol, harmonium &amp; tabla that bring entire crowds into joyful naam-sankirtan.</p></div>
-      <div class="service-card reveal reveal-delay-2"><div class="service-icon">💍</div><h3>Wedding Sangeet</h3><p>Devotional &amp; folk fusion performances that add a sacred, elegant touch to wedding functions.</p></div>
-      <div class="service-card reveal"><div class="service-icon">🛕</div><h3>Temple &amp; Aarti Events</h3><p>Traditional aarti and stuti performances for temple trusts, festivals &amp; religious institutions.</p></div>
-      <div class="service-card reveal reveal-delay-1"><div class="service-icon">🌙</div><h3>Jagran &amp; Ratri Jaagran</h3><p>Full-night devotional programs with a powerful blend of bhajans, stories &amp; audience engagement.</p></div>
-      <div class="service-card reveal reveal-delay-2"><div class="service-icon">🎙️</div><h3>Private &amp; Corporate Events</h3><p>Customized devotional music experiences for private gatherings, satsangs &amp; corporate spiritual events.</p></div>
-    </div>
-  </div>
-</section>
+<div class="stats-band"><div class="container stats"><div class="stat reveal"><b data-count="12134">0</b><span>Combined Reach</span></div><div class="stat reveal d1"><b data-count="1610">0</b><span>YouTube Subscribers</span></div><div class="stat reveal d2"><b data-count="8200">0</b><span>Facebook Followers</span></div><div class="stat reveal d3"><b data-count="953">0</b><span>Instagram Posts</span></div></div></div>
 
-<!-- STATS BAND (real combined reach across platforms) -->
-<div class="stats-band">
-  <div class="container stats-grid">
-    <div class="stat-item reveal"><b data-count="12134">0</b><span>Combined Reach</span></div>
-    <div class="stat-item reveal reveal-delay-1"><b data-count="1610">0</b><span>YouTube Subscribers</span></div>
-    <div class="stat-item reveal reveal-delay-2"><b data-count="8200">0</b><span>Facebook Followers</span></div>
-    <div class="stat-item reveal reveal-delay-3"><b data-count="953">0</b><span>Instagram Posts</span></div>
-  </div>
-</div>
+<section id="youtube"><div class="container"><div class="ph"><div class="pt reveal"><div class="pi" style="background:linear-gradient(135deg,#f00,#8f0000)">▶</div><div><h3>YouTube Channel</h3><p>Latest bhajans, kirtans &amp; live performance videos</p></div></div><a href="https://youtube.com/@dhruvladla6062" target="_blank" rel="noopener" class="ghost-btn reveal">Visit Channel ↗</a></div>
+<div class="shell yt reveal"><div class="yt-banner"><img data-img="ytb" alt="Dhruv Ladla YouTube banner" loading="lazy" onerror="this.remove()"></div>
+<div class="yt-row"><div class="yt-av"><img data-img="yta" alt="Dhruv Ladla channel avatar" loading="lazy" onerror="this.remove()"></div><div class="yt-info"><h4>Dhruv Ladla ✔️</h4><div><span>1.61K</span> subscribers · <span>155</span> videos · @dhruvladla6062</div></div><a href="https://youtube.com/@dhruvladla6062?sub_confirmation=1" target="_blank" rel="noopener" class="sub-btn">🔔 Subscribe</a></div>
+<div class="yt-tabs"><span class="on">Home</span><span>Videos</span><span>Shorts</span><span>Live</span><span>Playlists</span><span>Posts</span></div>
+<div class="vg" id="vg"></div><div class="yt-tabs" style="border-top:1px solid #272727"><span class="on">🔻 Shorts</span></div><div class="sh-row" id="shr"></div></div>
+<div class="stats" style="margin-top:34px;grid-template-columns:repeat(2,1fr)"><div class="stat reveal"><b data-count="1610">0</b><span>Subscribers</span></div><div class="stat reveal d1"><b data-count="155">0</b><span>Videos</span></div></div></div></section>
 
-<!-- YOUTUBE -->
-<section id="youtube">
-  <div class="container">
-    <div class="platform-header">
-      <div class="platform-title reveal">
-        <div class="p-icon" style="background:linear-gradient(135deg,#ff0000,#8f0000);">▶</div>
-        <div><h3>YouTube Channel</h3><p>Latest bhajans, kirtans &amp; live performance videos</p></div>
-      </div>
-      <a href="https://youtube.com/@dhruvladla6062" target="_blank" rel="noopener" class="ghost-btn reveal">Visit Channel ↗</a>
-    </div>
+<section class="alt" id="instagram"><div class="container"><div class="ph"><div class="pt reveal"><div class="pi" style="background:linear-gradient(135deg,#f9ce34,#ee2a7b,#6228d7)">📷</div><div><h3>Instagram</h3><p>Reels, moments &amp; daily devotion behind the scenes</p></div></div><a href="https://www.instagram.com/dhruvladla" target="_blank" rel="noopener" class="ghost-btn reveal">Visit Profile ↗</a></div>
+<div class="shell ig reveal"><div class="ig-top"><b>dhruvladla</b><span style="color:#a8a8a8">⋮</span></div>
+<div class="ig-pr"><div class="ig-av"><div><img data-img="ig" alt="Dhruv Ladla" loading="lazy" onerror="this.remove()"></div></div><div class="ig-c"><div><b data-count="953">0</b><span>Posts</span></div><div><b data-count="2324">0</b><span>Followers</span></div><div><b data-count="184">0</b><span>Following</span></div></div></div>
+<div class="ig-bio"><b>Dhruv Ladla · Mere Banke Bihari 🕉️</b><p>🎤 Devotional Singer<br>📞 7248252881 / 9675605868 · Contact us<br>📍 #vrindavan<br>🙏🏻 सजन धुन 🙏🏻 राधा नाम की मौज<br>🔗 <a href="https://dhruv-ladla.vercel.app/" target="_blank" rel="noopener">dhruv-ladla.vercel.app</a></p></div>
+<div class="ig-act"><a href="https://www.instagram.com/dhruvladla" target="_blank" rel="noopener" class="f">Follow</a><a href="https://ig.me/m/dhruvladla" target="_blank" rel="noopener">Message</a><a href="mailto:dhruv7248ladla@gmail.com">Email</a></div>
+<div class="ig-hl"><div><i><img src="img5.png" alt="Life"></i>Life</div><div><i><img src="img4.png" alt="Surbhi Ji"></i>Surbhi Ji</div><div><i><img src="img3.png" alt="Highlights"></i>Highlights</div><div><i><img src="img11.png" alt="Highlights"></i>Highlights</div><div><i><img src="img2.png" alt="Love"></i>Love</div></div>
+<div class="ig-tabs"><span class="on">▦ POSTS</span><span>▶ REELS</span><span>🏷️ TAGGED</span></div><div class="rg" id="rg"></div></div></div></section>
 
-    <div class="yt-shell reveal">
-      <div class="yt-banner">
-        <!-- TODO: replace with real channel banner -->
-        <img src="https://yt3.googleusercontent.com/NVLnUKbgPY0kbAJnh8ngHdIYTEWR48zQgZYantq2kWxwjq0L_KBr3eIzXW428elYg0_dCp-8=w1707-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj" alt="Dhruv Ladla YouTube banner" loading="lazy" onerror="this.remove()">
-      </div>
-      <div class="yt-channel-row">
-        <div class="yt-avatar">
-          <img src="https://yt3.googleusercontent.com/L_W2JKbPwg_MLBwjJxY6t0vixVx_M0gG9TS7voF4s_5Ias0P6h5QAzl1X_BAn_aPCGboTdrZNQ=s160-c-k-c0x00ffffff-no-rj" alt="Dhruv Ladla channel avatar" loading="lazy" onerror="this.remove()">
-        </div>
-        <div class="yt-channel-info">
-          <h4>Dhruv Ladla <span class="yt-verified">✔️</span></h4>
-          <div class="yt-meta"><span id="yt-sub-count">1.61K</span> subscribers · <span id="yt-vid-count">155</span> videos · @dhruvladla6062</div>
-        </div>
-        <a href="https://youtube.com/@dhruvladla6062?sub_confirmation=1" target="_blank" rel="noopener" class="yt-sub-btn">🔔 Subscribe</a>
-      </div>
-      <div class="yt-tabs">
-        <span class="active">Home</span><span>Videos</span><span>Shorts</span><span>Live</span><span>Playlists</span><span>Posts</span>
-      </div>
-
-      <div class="yt-video-grid">
-       <div class="yt-card" onclick="openVideo('x6f2yDDsvGU','https://www.youtube.com/watch?v=x6f2yDDsvGU')">
-          <div class="yt-thumb"><img src="https://i.ytimg.com/vi/x6f2yDDsvGU/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLCIU0bbQBoLVp2cE5OUyeHMP5XFTQ" alt="" loading="lazy" onerror="this.remove()"><div class="play-ic">▶</div><span class="dur">14:30</span></div>
-          <h5>Dhruv Ladla Ji Ke Bhajan || धुर लाडला जी भजन</h5><span>302 views · 11 months ago</span>
-        </div>
-        <div class="yt-card" onclick="openVideo('dwRHy7LPFjw','https://www.youtube.com/watch?v=dwRHy7LPFjw')">
-          <div class="yt-thumb"><img src="https://i.ytimg.com/vi/dwRHy7LPFjw/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLDt1PcWW57sQflwsZIf5epT0ydAJw" alt="" loading="lazy" onerror="this.remove()"><div class="play-ic">▶</div><span class="dur">14:30</span></div>
-          <h5>Dhruv Ladla Ji Ke Bhajan || धुर लाडला जी भजन</h5><span>302 views · 11 months ago</span>
-        </div>
-        <div class="yt-card" onclick="openVideo('M5c2n51gE3I','https://www.youtube.com/watch?v=M5c2n51gE3I&pp=0gcJCckLAYcqIYzv')">
-          <div class="yt-thumb"><img src="https://i.ytimg.com/vi/M5c2n51gE3I/hqdefault.jpg?sqp=-oaymwFBCNACELwBSFryq4qpAzMIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB8AEB-AH-CYAC0AWKAgwIABABGGUgRihNMA8=&rs=AOn4CLAt0_3i7FNQFNbAAYx6uIiiHFrNJA" alt="" loading="lazy" onerror="this.remove()"><div class="play-ic">▶</div><span class="dur">14:30</span></div>
-          <h5>Dhruv Ladla Ji Ke Bhajan || धुर लाडला जी भजन</h5><span>302 views · 11 months ago</span>
-        </div>
-        <div class="yt-card" onclick="openVideo('MNGBiK2HFPQ','https://www.youtube.com/watch?v=MNGBiK2HFPQ')">
-          <div class="yt-thumb"><img src="https://i.ytimg.com/an_webp/MNGBiK2HFPQ/mqdefault_6s.webp?du=3000&sqp=COSI7NMG&rs=AOn4CLAWvlY-1VtfdOfTsZcIR7iR5SFhew" alt="" loading="lazy" onerror="this.remove()"><div class="play-ic">▶</div><span class="dur">21:39</span></div>
-          <h5>राम रटो बंसी वारे उजरिया | Rama Ratato Bansi Ware</h5><span>134 views · 1 year ago</span>
-        </div>
-        <div class="yt-card" onclick="openVideo('IdB30yWtKYk','https://www.youtube.com/watch?v=IdB30yWtKYk')">
-          <div class="yt-thumb"><img src="https://i.ytimg.com/an_webp/IdB30yWtKYk/mqdefault_6s.webp?du=3000&sqp=CNDX69MG&rs=AOn4CLCTpETRMuZNI7bnTTlIGyXllUL4Tg" alt="" loading="lazy" onerror="this.remove()"><div class="play-ic">▶</div><span class="dur">9:11</span></div>
-          <h5>करुणामई श्री राधे कृष्णा जी || भजन प्रवाहक</h5><span>1K views · 1 year ago</span>
-        </div>
-        <div class="yt-card" onclick="window.open('https://youtube.com/@dhruvladla6062','_blank')">
-          <div class="yt-thumb"><img src="img4.png" alt="" loading="lazy" onerror="this.remove()"><div class="play-ic">▶</div></div>
-          <h5>See all 155 videos on the channel</h5><span>youtube.com/@dhruvladla6062</span>
-        </div>
-      </div>
-
-      <div class="yt-tabs" style="border-top:1px solid #272727;"><span class="active">🔻 Shorts</span></div>
-      <div class="yt-shorts-row">
-        <div class="yt-short" onclick="openVideo('dQkORcDBfkU','https://www.youtube.com/shorts/dQkORcDBfkU')"><img src="https://i.ytimg.com/vi/dQkORcDBfkU/oar2.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAIhC2AEB4gEKCBgQAhgGOAFAAQ==&rs=AOn4CLCN9-V-dZsULYWICl3u069b5wFxDg&usqp=CCk" alt="" loading="lazy" onerror="this.remove()"><div class="play-ic-sm">▶</div><span>मुझे लाडो भजन वाली माता... #shyam · 139 views</span></div>
-        <div class="yt-short" onclick="openVideo('SE328GIJ_do','https://www.youtube.com/shorts/SE328GIJ_do')"><img src="https://i.ytimg.com/vi/SE328GIJ_do/oar2.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAIhC2AEB4gEKCBgQAhgGOAFAAQ==&rs=AOn4CLBZi0INMoBe2Y3xqJWRZI-Ui0jEzQ&usqp=CCk" alt="" loading="lazy" onerror="this.remove()"><div class="play-ic-sm">▶</div><span>Shri Radha Naam Ke Pagal... #bankebihari · 233 views</span></div>
-        <div class="yt-short" onclick="openVideo('V1jHyQK_zwU','https://www.youtube.com/shorts/V1jHyQK_zwU')"><img src="https://i.ytimg.com/vi/V1jHyQK_zwU/oar2.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAIhC2AEB4gEKCBgQAhgGOAFAAQ==&rs=AOn4CLBvA1RFC3EAPrSsFqyMEfafq_-gOg&usqp=CCk" alt="" loading="lazy" onerror="this.remove()"><div class="play-ic-sm">▶</div><span>मुझे लाडो भजन वाली माला... · 290 views</span></div>
-        <div class="yt-short" onclick="openVideo('gIsysAlOP8w','https://www.youtube.com/shorts/gIsysAlOP8w')"><img src="https://i.ytimg.com/vi/gIsysAlOP8w/oar2.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAIhC2AEB4gEKCBgQAhgGOAFAAQ==&rs=AOn4CLA9kVH4rRbtWQf52cpXgALaQmg7PQ&usqp=CCk" alt="" loading="lazy" onerror="this.remove()"><div class="play-ic-sm">▶</div><span>राधे किशोरी कृपा करो... #bankebihari · 1.5K views</span></div>
-        <div class="yt-short" onclick="openVideo('t1B2M9gAXXI','https://www.youtube.com/shorts/t1B2M9gAXXI')"><img src="https://i.ytimg.com/vi/t1B2M9gAXXI/oar2.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAIhC2AEB4gEKCBgQAhgGOAFAAQ==&rs=AOn4CLDM6RYZVepz2cIhGY2w0VuPBf565Q&usqp=CCk" alt="" loading="lazy" onerror="this.remove()"><div class="play-ic-sm">▶</div><span>Shyam Sacche Mein Aata Voh Nahi... #radhakrishan · 1.4K views</span></div>
-        <div class="yt-short" onclick="openVideo('DRGGID-iO9M','https://www.youtube.com/shorts/DRGGID-iO9M')"><img src="https://i.ytimg.com/vi/DRGGID-iO9M/oar2.jpg?sqp=-oaymwEoCJcDENAFSFqQAgHyq4qpAxcIARUAAIhC2AEB4gEKCBgQAhgGOAFAAQ==&rs=AOn4CLB0EMnuSqrf_WR8eHa1_3KMM5vmvA&usqp=CCk" alt="" loading="lazy" onerror="this.remove()"><div class="play-ic-sm">▶</div><span>कहा भय संकीर्तन महाराज जी के... · 1.2K views</span></div>
-      </div>
-    </div>
-
-    <div class="stats-grid" style="margin-top:34px;grid-template-columns:repeat(2,1fr);">
-      <div class="stat-item reveal"><b data-count="1610">0</b><span>Subscribers</span></div>
-      <div class="stat-item reveal reveal-delay-1"><b data-count="155">0</b><span>Videos</span></div>
-    </div>
-  </div>
-</section>
-
-<!-- INSTAGRAM -->
-<section class="section-alt" id="instagram">
-  <div class="container">
-    <div class="platform-header">
-      <div class="platform-title reveal">
-        <div class="p-icon" style="background:linear-gradient(135deg,var(--ig1),var(--ig2),var(--ig3));">📷</div>
-        <div><h3>Instagram</h3><p>Reels, moments &amp; daily devotion behind the scenes</p></div>
-      </div>
-      <a href="https://www.instagram.com/dhruvladla" target="_blank" rel="noopener" class="ghost-btn reveal">Visit Profile ↗</a>
-    </div>
-
-    <div class="ig-shell reveal">
-      <div class="ig-topbar"><b>dhruvladla</b><span style="color:#a8a8a8;">⋮</span></div>
-      <div class="ig-profile-row">
-        <div class="ig-avatar"><div><img src="https://instagram.fdel25-3.fna.fbcdn.net/v/t51.82787-19/542748536_18137493223438890_453966680086387567_n.jpg?_nc_cat=101&ccb=7-5&_nc_sid=bf7eb4&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=dbzX-MUGdtcQ7kNvwFFG5WR&_nc_oc=AdrJHkXCdF-7Lniyt5qaFvLROON7KHNkw0tLBcVTKnPtV5Gt4Osxn9vuoEYLioVRr1lH3GbnW2CfuF8EWUjgbPcT&_nc_zt=24&_nc_ht=instagram.fdel25-3.fna&_nc_gid=qKSEZhWGTWusP4YiayN0Rg&_nc_ss=7b6a8&oh=00_AQFvbN_LMqRvFgdptIUwyiB2xPU5ubvjpyZnTOJ8atxIQA&oe=6A80C66C" alt="Dhruv Ladla" loading="lazy" onerror="this.remove()"></div></div>
-        <div class="ig-counts">
-          <div><b data-count="953">0</b><span>Posts</span></div>
-          <div><b data-count="2324">0</b><span>Followers</span></div>
-          <div><b data-count="184">0</b><span>Following</span></div>
-        </div>
-      </div>
-      <div class="ig-bio">
-        <b>Dhruv Ladla · Mere Banke Bihari 🕉️</b>
-        <p>🎤 Devotional Singer<br>📞 7248252881 · Contact us<br>📍 #vrindavan<br>🙏🏻 सजन धुन 🙏🏻 राधा नाम की मौज<br>🔗 <a href="https://dhruv-ladla.vercel.app/" target="_blank" rel="noopener">dhruv-ladla.vercel.app</a></p>
-      </div>
-      <div class="ig-actions">
-        <a href="https://www.instagram.com/dhruvladla" target="_blank" rel="noopener" class="ig-follow">Follow</a>
-        <a href="https://ig.me/m/dhruvladla" target="_blank" rel="noopener">Message</a>
-        <a href="mailto:dhruv7248ladla@gmail.com">Email</a>
-      </div>
-      <div class="ig-highlights">
-        <div class="ig-highlight"><div class="ig-h-circle">❤️</div><span>Life</span></div>
-        <div class="ig-highlight"><div class="ig-h-circle">🎤</div><span>Surbhi Ji</span></div>
-        <div class="ig-highlight"><div class="ig-h-circle">🛕</div><span>Highlights</span></div>
-        <div class="ig-highlight"><div class="ig-h-circle">🪔</div><span>Highlights</span></div>
-        <div class="ig-highlight"><div class="ig-h-circle">💞</div><span>Love</span></div>
-      </div>
-      <div class="ig-tab-row"><span class="active">▦ POSTS</span><span>▶ REELS</span><span>🏷️ TAGGED</span></div>
-      <div class="ig-reel-grid" id="ig-reel-grid"><!-- filled by JS from the reelData array below --></div>
-    </div>
-  </div>
-</section>
-
-<!-- FACEBOOK -->
-<section id="facebook">
-  <div class="container">
-    <div class="platform-header">
-      <div class="platform-title reveal">
-        <div class="p-icon" style="background:linear-gradient(135deg,var(--fb-blue),#0a2a63);">f</div>
-        <div><h3>Facebook Page</h3><p>Community updates, event posters &amp; announcements</p></div>
-      </div>
-      <a href="https://www.facebook.com/dhruv.ladla.5/" target="_blank" rel="noopener" class="ghost-btn reveal">Visit Page ↗</a>
-    </div>
-
-    <div class="fb-shell reveal">
-      <div class="fb-cover">
-        <!-- TODO: replace with real cover photo -->
-        <img src="https://scontent.fdel25-1.fna.fbcdn.net/v/t39.30808-6/475152735_1298881234489001_7147648302829471840_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1024&ctp=s960x960&_nc_cat=109&ccb=1-7&_nc_sid=cc71e4&_nc_ohc=H_Twz0MmjAgQ7kNvwGHoiG0&_nc_oc=Adrh-2h9WRaYiDkWG8PNe7Ud9nqmUX1w7ujVDX5n6lOP3NrTJspOq7iQfX1jM5MlE2lMo0mfUtWGclEo-4d8Gkw8&_nc_zt=23&_nc_ht=scontent.fdel25-1.fna&_nc_gid=HVdgRZeT3ddQkLkJJ2shsA&_nc_ss=7b2a8&oh=00_AQHC2zo8NO2SaaOAXnnOhuwVXgF21VCR53Oo359Hb7oQbA&oe=6A80C443" alt="Dhruv Ladla Facebook cover" loading="lazy" onerror="this.remove()">
-      </div>
-      <div class="fb-profile-row">
-        <div class="fb-avatar"><img src="https://scontent.fdel25-2.fna.fbcdn.net/v/t39.30808-1/679367101_1637753123935142_7698097681079942305_n.jpg?stp=dst-jpg_tt6&cstp=mx1985x1986&ctp=s200x200&_nc_cat=110&ccb=1-7&_nc_sid=1d2534&_nc_ohc=KeuuuEZ5RNEQ7kNvwH7CNHf&_nc_oc=AdowA93ojSMyOI83-FTIa74195Fo2xxSALr3pds2y73oHn3-vHoGPsU813BJ2kO11ZH-G0QVnTlbwB1BRf6SpyjC&_nc_zt=24&_nc_ht=scontent.fdel25-2.fna&_nc_gid=HVdgRZeT3ddQkLkJJ2shsA&_nc_ss=7b2a8&oh=00_AQFF3jRVw0Nqwo5WsT_yh4EmiMvaYByV43I_3sJ4GrJz1Q&oe=6A80CC30" alt="Dhruv Ladla" loading="lazy" onerror="this.remove()"></div>
-        <div class="fb-info">
-          <h4>Dhruv Ladla</h4>
-          <span><b data-count="8200">0</b> followers · Musician/Band</span>
-        </div>
-      </div>
-      <div class="fb-btns">
-        <a href="https://www.facebook.com/dhruv.ladla.5/" target="_blank" rel="noopener" class="fb-btn-primary">👍 Follow</a>
-        <a href="https://m.me/dhruv.ladla.5" target="_blank" rel="noopener" class="fb-btn-secondary">💬 Message</a>
-        <a href="https://www.facebook.com/dhruv.ladla.5/" target="_blank" rel="noopener" class="fb-btn-secondary">📤 Share</a>
-      </div>
-      <div class="fb-post">
-        <div class="fb-post-head"><div class="fb-post-avatar"><img src="https://placehold.co/100x100/241608/d9a94f?text=DL" alt="" loading="lazy" onerror="this.remove()"></div><div><b>Dhruv Ladla</b><span>Shri Sneh Bihari Lal, Vrindavan · Public 🌐</span></div></div>
-        <p>दशम हरियाली तीज महोत्सव 🪔🙏
+<section id="facebook"><div class="container"><div class="ph"><div class="pt reveal"><div class="pi" style="background:linear-gradient(135deg,#1877f2,#0a2a63)">f</div><div><h3>Facebook Page</h3><p>Community updates, event posters &amp; announcements</p></div></div><a href="https://www.facebook.com/dhruv.ladla.5/" target="_blank" rel="noopener" class="ghost-btn reveal">Visit Page ↗</a></div>
+<div class="shell fb reveal"><div class="fb-cv"><img data-img="fbc" alt="Dhruv Ladla Facebook cover" loading="lazy" onerror="this.remove()"></div>
+<div class="fb-pr"><div class="fb-av"><img data-img="fba" alt="Dhruv Ladla" loading="lazy" onerror="this.remove()"></div><div class="fb-i"><h4>Dhruv Ladla</h4><span><b data-count="8200">0</b> followers · Musician/Band</span></div></div>
+<div class="fb-b"><a href="https://www.facebook.com/dhruv.ladla.5/" target="_blank" rel="noopener" class="p">👍 Follow</a><a href="https://m.me/dhruv.ladla.5" target="_blank" rel="noopener">💬 Message</a><a href="https://www.facebook.com/dhruv.ladla.5/" target="_blank" rel="noopener">📤 Share</a></div>
+<div class="fb-post"><div class="fb-ph"><div class="fb-pa"><img src="img1.png" alt="Dhruv Ladla"></div><div><b>Dhruv Ladla</b><span>Shri Sneh Bihari Lal, Vrindavan · Public 🌐</span></div></div>
+<p>दशम हरियाली तीज महोत्सव 🪔🙏
 शशिकांत मिश्रा जी &amp; ध्रुव लाडला जी के साथ
 📅 12 अगस्त 2026 · शाम 6:00 बजे
-📍 मेरा गोविंद मंदिर, वृन्दावन</p>
-        <div class="fb-post-media">
-          <img src="https://scontent.fdel25-2.fna.fbcdn.net/v/t51.82787-15/770610322_18173924449438890_5710781633129473689_n.webp?stp=dst-jpg_tt6&cstp=mx1440x1920&ctp=s1440x1920&_nc_cat=111&ccb=1-7&_nc_sid=127cfc&_nc_ohc=EJrYtxVcsDAQ7kNvwGNHHQ1&_nc_oc=AdqhBHizMEG9D9LtbeYp3JTyM8kQIKfR8jbTnd33u17Z9jKryjHgOW-oMuUVzW1_jf3Gz890_QxG-LHWdojVas5w&_nc_zt=23&_nc_ht=scontent.fdel25-2.fna&_nc_gid=ntUTBMqjSb93eG-ktn-b9Q&_nc_ss=7b2a8&oh=00_AQHgKyTXEMq9B0Zf29p3_hAyUbj6UQedV0Oic5PVawuWiQ&oe=6A80E6F8" alt="Hariyali Teej Mahotsav poster" loading="lazy" onerror="this.remove()">
-        </div>
-        <div class="fb-post-stats"><span>❤️ 26 Likes</span><span>💬 1 Comment</span><span>↗ 2 Shares</span></div>
-      </div>
+📍 मेरा गोविंद मंदिर, वृन्दावन</p><div class="fb-m"><img data-img="fbp" alt="Hariyali Teej Mahotsav poster" loading="lazy" onerror="this.remove()"></div><div class="fb-s"><span>❤️ 26 Likes</span><span>💬 1 Comment</span><span>↗ 2 Shares</span></div></div>
+<div class="fb-ab"><h5>About</h5><div>📍 Lives in Vrindavan</div><div>🏠 From Khurja, Uttar Pradesh</div><div>💼 Self-employed · Musician</div><div>🎓 University of Delhi</div><div>🔗 <a href="https://youtube.com/@dhruvladla6062" target="_blank" rel="noopener" style="color:#7db8ff">youtube.com/@dhruvladla6062</a></div></div></div></div></section>
 
-      <div class="fb-about-card">
-        <h5>About</h5>
-        <div class="fb-about-row"><span class="ic">📍</span> Lives in Vrindavan</div>
-        <div class="fb-about-row"><span class="ic">🏠</span> From Khurja, Uttar Pradesh</div>
-        <div class="fb-about-row"><span class="ic">💼</span> Self-employed · Musician</div>
-        <div class="fb-about-row"><span class="ic">🎓</span> University of Delhi</div>
-        <div class="fb-about-row"><span class="ic">🔗</span> <a href="https://youtube.com/@dhruvladla6062" target="_blank" rel="noopener" style="color:#7db8ff;">youtube.com/@dhruvladla6062</a></div>
-      </div>
-    </div>
-  </div>
-</section>
+<section class="alt" id="spotify"><div class="container"><div class="ph"><div class="pt reveal"><div class="pi" style="background:#1db954">🎧</div><div><h3>Spotify</h3><p>Stream official devotional tracks</p></div></div><a href="https://open.spotify.com/track/5hKRX4YqLWksKJgip5ydhg" target="_blank" rel="noopener" class="ghost-btn reveal">Open Spotify ↗</a></div>
+<div class="shell sp reveal"><div class="sp-h"><div class="sp-av"><img data-img="fba" alt="Dhruv Ladla" loading="lazy" onerror="this.remove()"></div><div><h4>Dhruv Ladla</h4><p>🎧 Devotional / Bhakti · Stream now on Spotify</p></div></div>
+<div class="sp-t"><div class="sp-w"><iframe src="https://open.spotify.com/embed/track/5hKRX4YqLWksKJgip5ydhg?utm_source=generator&theme=0" height="152" allowfullscreen allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe></div><div class="sp-w"><iframe src="https://open.spotify.com/embed/track/3S5jjy7PZEiVEchkNefn8F?utm_source=generator&theme=0" height="152" allowfullscreen allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe></div></div>
+<div class="sp-cta"><a href="https://open.spotify.com/track/5hKRX4YqLWksKJgip5ydhg" target="_blank" rel="noopener" class="sp-f">▶ Play on Spotify</a><a href="https://wa.me/917248252881?text=Jai%20Shri%20Krishna%20%F0%9F%99%8F%20I%20loved%20your%20songs%20on%20Spotify.%20Please%20share%20more%20details." target="_blank" rel="noopener" class="gold-btn">💬 Request a Song</a></div></div></div></section>
 
-<!-- SPOTIFY -->
-<section class="section-alt" id="spotify">
-  <div class="container">
-    <div class="platform-header">
-      <div class="platform-title reveal">
-        <div class="p-icon" style="background:var(--sp-green);">🎧</div>
-        <div><h3>Spotify</h3><p>Stream official devotional tracks</p></div>
-      </div>
-      <a href="https://open.spotify.com/track/5hKRX4YqLWksKJgip5ydhg" target="_blank" rel="noopener" class="ghost-btn reveal">Open Spotify ↗</a>
-    </div>
+<section class="gal" id="gallery"><div class="container"><div class="tag reveal center">Moments</div><h2 class="title reveal center" style="text-align:center">Glimpses of <span>Bhakti</span> on Stage</h2><p class="sub reveal center" style="text-align:center">Photographs from performances across India — updated regularly.</p><div class="gg" id="gg"></div></div></section>
 
-    <div class="sp-shell reveal">
-      <div class="sp-header">
-        <div class="sp-avatar"><img src="https://scontent.fdel25-2.fna.fbcdn.net/v/t39.30808-1/679367101_1637753123935142_7698097681079942305_n.jpg?stp=dst-jpg_tt6&cstp=mx1985x1986&ctp=s200x200&_nc_cat=110&ccb=1-7&_nc_sid=1d2534&_nc_ohc=KeuuuEZ5RNEQ7kNvwH7CNHf&_nc_oc=AdowA93ojSMyOI83-FTIa74195Fo2xxSALr3pds2y73oHn3-vHoGPsU813BJ2kO11ZH-G0QVnTlbwB1BRf6SpyjC&_nc_zt=24&_nc_ht=scontent.fdel25-2.fna&_nc_gid=HVdgRZeT3ddQkLkJJ2shsA&_nc_ss=7b2a8&oh=00_AQFF3jRVw0Nqwo5WsT_yh4EmiMvaYByV43I_3sJ4GrJz1Q&oe=6A80CC30" alt="Dhruv Ladla" loading="lazy" onerror="this.remove()"></div>
-        <div><h4>Dhruv Ladla</h4><p>🎧 Devotional / Bhakti · Stream now on Spotify</p></div>
-      </div>
-      <div class="sp-tracks">
-        <div class="sp-track-wrap">
-          <iframe src="https://open.spotify.com/embed/track/5hKRX4YqLWksKJgip5ydhg?utm_source=generator&theme=0" width="100%" height="152" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
-        </div>
-        <div class="sp-track-wrap">
-          <iframe src="https://open.spotify.com/embed/track/3S5jjy7PZEiVEchkNefn8F?utm_source=generator&theme=0" width="100%" height="152" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
-        </div>
-      </div>
-      <div class="sp-cta-row">
-        <a href="https://open.spotify.com/track/5hKRX4YqLWksKJgip5ydhg" target="_blank" rel="noopener" class="sp-follow-btn">▶ Play on Spotify</a>
-        <a href="https://wa.me/917248252881?text=Jai%20Shri%20Krishna%20%F0%9F%99%8F%20I%20loved%20your%20songs%20on%20Spotify.%20Please%20share%20more%20details." target="_blank" rel="noopener" class="gold-btn">💬 Request a Song</a>
-      </div>
-    </div>
-  </div>
-</section>
+<section id="gallery3d"><div class="container"><div class="tag reveal center">3D Gallery</div><h2 class="title reveal center" style="text-align:center">Bhakti in <span>Every Direction</span></h2><p class="sub reveal center" style="text-align:center">Hover to pause · tap any photo to view it full-size.</p></div><div class="stage"><div class="rg3" id="rg3"></div></div></section>
 
-<!-- GALLERY -->
-<section class="relative w-full overflow-hidden bg-[#090704] px-4 py-10 sm:px-6 md:py-14 lg:px-8">
+<section class="alt" id="events"><div class="container"><div class="tag reveal">Upcoming</div><h2 class="title reveal">Upcoming <span>Bhajan &amp; Kirtan</span> Events</h2><p class="sub reveal">Join Dhruv Ladla live at one of these upcoming devotional gatherings.</p>
+<div class="er reveal"><div class="ed"><b>12</b><span>Aug</span></div><div class="ev-main"><div class="ev-thumb"><img src="img11.png" alt="Hariyali Teej Mahotsav" loading="lazy"></div><div><span class="et">Confirmed</span><h4>दशम हरियाली तीज महोत्सव — with Shashikant Mishra Ji</h4><span class="m">Mera Govind Mandir, Vrindavan · 6:00 PM Onwards</span></div></div><a href="https://wa.me/917248252881?text=Jai%20Shri%20Krishna%20%F0%9F%99%8F%20I'm%20interested%20in%20the%20Hariyali%20Teej%20Mahotsav%20on%2012%20Aug.%20Please%20share%20details." target="_blank" rel="noopener" class="ghost-btn">Enquire</a></div>
+<div class="er tba reveal"><div class="ed"><b>TBA</b><span>2026</span></div><div class="ev-main"><div class="ev-thumb"><img src="img9.png" alt="Upcoming Bhajan Events" loading="lazy"></div><div><span class="et">Coming Soon</span><h4>More events announced on Facebook &amp; Instagram</h4><span class="m">Follow for the next Bhajan Sandhya, Kirtan &amp; Sangeet dates</span></div></div><a href="https://www.facebook.com/dhruv.ladla.5/" target="_blank" rel="noopener" class="ghost-btn">Follow Updates</a></div></div></section>
 
-  <!-- Background -->
-  <div class="absolute inset-0 bg-[radial-gradient(circle_at_50%_20%,rgba(77,43,15,0.15),transparent_45%)]"></div>
+<section id="steps"><div class="container"><div class="tag reveal center">Simple Process</div><h2 class="title reveal center" style="text-align:center">How <span>Booking</span> Works</h2><p class="sub reveal center" style="text-align:center">Four easy steps from your first message to a soulful evening of bhakti.</p><div class="grid4" id="stp"></div></div></section>
 
-  <div class="relative mx-auto w-full max-w-[1380px]">
+<section class="alt" id="booking"><div class="container"><div class="tag reveal center">Get In Touch</div><h2 class="title reveal center" style="text-align:center">Book Dhruv Ladla <span>For Your Event</span></h2><p class="sub reveal center" style="text-align:center">Fill the form below — your message will be auto-filled and sent directly via WhatsApp or Email.</p>
+<div class="bw"><div class="bi reveal"><h3>Direct Contact</h3><p>For fastest response, reach out directly on WhatsApp or Email. We personally reply to every booking enquiry.</p>
+<div class="cl f"><div class="ci">💬</div><div><b>WhatsApp</b><span>+91 72482 52881</span></div></div><div class="cl"><div class="ci">📞</div><div><b>Phone</b><a href="tel:+919675605868">+91 96756 05868</a></div></div><div class="cl"><div class="ci">📧</div><div><b>Email</b><span>dhruv7248ladla@gmail.com</span></div></div><div class="cl"><div class="ci">📍</div><div><b>Based In</b><span>Vrindavan, Uttar Pradesh (originally from Khurja)</span></div></div><div class="cl"><div class="ci">🕒</div><div><b>Availability</b><span>Pan-India Bookings, All Seasons</span></div></div>
+<div class="soc"><a href="https://youtube.com/@dhruvladla6062" target="_blank" rel="noopener" aria-label="YouTube">▶</a><a href="https://www.instagram.com/dhruvladla" target="_blank" rel="noopener" aria-label="Instagram">📷</a><a href="https://www.facebook.com/dhruv.ladla.5/" target="_blank" rel="noopener" aria-label="Facebook">f</a><a href="https://open.spotify.com/track/5hKRX4YqLWksKJgip5ydhg" target="_blank" rel="noopener" aria-label="Spotify">🎧</a></div></div>
+<div class="form-card reveal"><form id="bookingForm" novalidate>
+<div class="fr"><div class="field"><label for="f-name">Your Name</label><input type="text" id="f-name" placeholder="Enter full name" required><span class="err" id="err-name"></span></div><div class="field"><label for="f-phone">Phone Number</label><input type="tel" id="f-phone" placeholder="+91 XXXXX XXXXX" required><span class="err" id="err-phone"></span></div></div>
+<div class="fr"><div class="field"><label for="f-event">Event Type</label><select id="f-event"><option>Bhajan Sandhya</option><option>Kirtan Mahotsav</option><option>Wedding Sangeet</option><option>Temple / Aarti Event</option><option>Private / Corporate Event</option><option>Other</option></select></div><div class="field"><label for="f-date">Event Date</label><input type="date" id="f-date"></div></div>
+<div class="field"><label for="f-location">Event Location</label><input type="text" id="f-location" placeholder="City, Venue"></div>
+<div class="field"><label for="f-message">Message</label><textarea id="f-message" placeholder="Tell us more about your event..."></textarea></div>
+<div class="fa"><button type="button" onclick="sendWhatsApp()" class="gold-btn wa-btn">💬 Send via WhatsApp</button><button type="button" onclick="sendEmail()" class="ghost-btn">📧 Send via Email</button></div>
+<p class="note2">Your message is auto-filled and opens directly in WhatsApp or your Email app — no data is stored on our server.</p></form></div></div></div></section>
 
-    <!-- Small Title -->
-    <div class="mb-4 flex items-center justify-center gap-2">
-      <span class="h-px w-5 bg-[#8f6427]"></span>
+<section class="mantra"><div class="container"><div class="tag reveal center" style="color:#f3cd77">Jai Shri Krishna</div><h2>राधे राधे</h2><p>Let the naam of Radha-Krishna fill your next celebration.</p><a href="https://wa.me/917248252881?text=Jai%20Shri%20Krishna%20%F0%9F%99%8F" target="_blank" rel="noopener" class="gold-btn">🙏 Connect on WhatsApp</a></div></section>
 
-      <span class="text-[9px] font-semibold uppercase tracking-[3px] text-[#dca43f] sm:text-[11px]">
-        Moments
-      </span>
+<footer><div class="container"><div class="fg"><div><a href="#home" class="logo"><span class="om">ॐ</span> Dhruv Ladla</a><p>Devotional bhajan &amp; kirtan singer from Vrindavan, spreading bhakti through music across India — on stage and online.</p><div class="soc"><a href="https://youtube.com/@dhruvladla6062" target="_blank" rel="noopener" aria-label="YouTube">▶</a><a href="https://www.instagram.com/dhruvladla" target="_blank" rel="noopener" aria-label="Instagram">📷</a><a href="https://www.facebook.com/dhruv.ladla.5/" target="_blank" rel="noopener" aria-label="Facebook">f</a><a href="https://open.spotify.com/track/5hKRX4YqLWksKJgip5ydhg" target="_blank" rel="noopener" aria-label="Spotify">🎧</a></div></div>
+<div class="fc2"><h5>Explore</h5><a href="#about">About</a><a href="#events">Events</a><a href="#gallery">Gallery</a><a href="#booking">Booking</a><a href="services.html">Services &amp; Programs</a></div>
+<div class="fc2"><h5>Pages</h5><a href="about.html">About &amp; Journey</a><a href="bhajans.html">Bhajans &amp; Music</a><a href="gallery.html">Full Photo Gallery</a><a href="events.html">Events Calendar</a><a href="packages.html">Booking Packages</a><a href="testimonials.html">Reviews &amp; FAQ</a><a href="contact.html">Contact Page</a></div>
+<div class="fc2"><h5>Contact &amp; Platforms</h5><a href="#youtube">YouTube</a><a href="#instagram">Instagram</a><a href="#facebook">Facebook</a><a href="#spotify">Spotify</a><a href="https://wa.me/917248252881" target="_blank" rel="noopener">+91 72482 52881 (WhatsApp)</a><a href="tel:+919675605868">+91 96756 05868</a><a href="mailto:dhruv7248ladla@gmail.com">dhruv7248ladla@gmail.com</a></div></div>
+<div class="fbm"><span>© <span id="year"></span> Dhruv Ladla. All Rights Reserved.</span><span>Made by <a href="https://www.instagram.com/nikhil.gupta.in/" target="_blank" rel="noopener">Nikhil Gupta</a></span></div></div></footer>
 
-      <span class="h-px w-5 bg-[#8f6427]"></span>
-    </div>
-
-
-    <!-- Main Heading -->
-    <h2 class="mx-auto max-w-[1000px] text-center font-serif text-[34px] font-semibold uppercase leading-[0.95] tracking-tight text-[#eee2d1] sm:text-[44px] md:text-[52px] lg:text-[58px]">
-
-      Glimpses of
-
-      <span class="text-[#dca43f]">
-        Bhakti
-      </span>
-
-      on Stage
-
-    </h2>
-
-
-    <!-- Subtitle -->
-    <p class="mx-auto mb-9 mt-5 max-w-[650px] px-2 text-center font-serif text-[13px] italic leading-relaxed text-[#9f8d78] sm:mb-11 sm:text-[15px]">
-
-      Photographs from performances across India — updated regularly.
-
-    </p>
-
-
-   
-<!-- =========================
-     GALLERY
-========================= -->
-
-<div class="mx-auto grid max-w-5xl grid-cols-2 gap-3 sm:grid-cols-4">
-
-  <!-- IMAGE 1 -->
-  <div
-    class="group relative h-64 cursor-pointer overflow-hidden rounded-xl border border-[#6d3c10] bg-[#241508] sm:row-span-2 sm:h-full"
-    onclick="openImage('img1.png')"
-  >
-    <img
-      src="img1.png"
-      alt="Bhakti Performance 1"
-      class="h-full w-full object-cover transition duration-700 group-hover:scale-105"
-    />
-  </div>
-
-
-  <!-- IMAGE 2 -->
-  <div
-    class="group relative h-32 cursor-pointer overflow-hidden rounded-xl border border-[#6d3c10] bg-[#241508]"
-    onclick="openImage('img2.png')"
-  >
-    <img
-      src="img2.png"
-      alt="Bhakti Performance 2"
-      class="h-full w-full object-cover transition duration-700 group-hover:scale-105"
-    />
-  </div>
-
-
-  <!-- IMAGE 3 -->
-  <div
-    class="group relative h-32 cursor-pointer overflow-hidden rounded-xl border border-[#6d3c10] bg-[#241508]"
-    onclick="openImage('img3.png')"
-  >
-    <img
-      src="img3.png"
-      alt="Bhakti Performance 3"
-      class="h-full w-full object-cover transition duration-700 group-hover:scale-105"
-    />
-  </div>
-
-
-  <!-- IMAGE 4 -->
-  <div
-    class="group relative h-64 cursor-pointer overflow-hidden rounded-xl border border-[#6d3c10] bg-[#241508] sm:row-span-2 sm:h-full"
-    onclick="openImage('img4.png')"
-  >
-    <img
-      src="img4.png"
-      alt="Bhakti Performance 4"
-      class="h-full w-full object-cover transition duration-700 group-hover:scale-105"
-    />
-  </div>
-
-
-  <!-- IMAGE 5 -->
-  <div
-    class="group relative h-32 cursor-pointer overflow-hidden rounded-xl border border-[#6d3c10] bg-[#241508]"
-    onclick="openImage('img5.png')"
-  >
-    <img
-      src="img5.png"
-      alt="Bhakti Performance 5"
-      class="h-full w-full object-cover transition duration-700 group-hover:scale-105"
-    />
-  </div>
-
-
-  <!-- IMAGE 6 -->
-  <div
-    class="group relative h-32 cursor-pointer overflow-hidden rounded-xl border border-[#6d3c10] bg-[#241508]"
-    onclick="openImage('img6.png')"
-  >
-    <img
-      src="img6.png"
-      alt="Bhakti Performance 6"
-      class="h-full w-full object-cover transition duration-700 group-hover:scale-105"
-    />
-  </div>
-
-
-  <!-- IMAGE 7 -->
-  <div
-    class="group relative h-32 cursor-pointer overflow-hidden rounded-xl border border-[#6d3c10] bg-[#241508]"
-    onclick="openImage('img7.png')"
-  >
-    <img
-      src="img7.png"
-      alt="Bhakti Performance 7"
-      class="h-full w-full object-cover transition duration-700 group-hover:scale-105"
-    />
-  </div>
-
-
-  <!-- IMAGE 8 -->
-  <div
-    class="group relative h-32 cursor-pointer overflow-hidden rounded-xl border border-[#6d3c10] bg-[#241508]"
-    onclick="openImage('img8.png')"
-  >
-    <img
-      src="img8.png"
-      alt="Bhakti Performance 8"
-      class="h-full w-full object-cover transition duration-700 group-hover:scale-105"
-    />
-  </div>
-
-</div>
-
-
-<!-- =====================================================
-     FULLSCREEN IMAGE VIEWER
-====================================================== -->
-
-<div
-  id="imageViewer"
-  class="fixed inset-0 z-[9999] hidden items-center justify-center bg-black/80 p-4 backdrop-blur-md"
-  onclick="closeImage(event)"
->
-
-  <!-- Close Button -->
-  <button
-    onclick="closeImage()"
-    class="absolute right-4 top-4 z-[10000] flex h-11 w-11 items-center justify-center rounded-full border border-white/20 bg-black/50 text-3xl font-light text-white transition hover:bg-white/20 sm:right-7 sm:top-7"
-    aria-label="Close image"
-  >
-    &times;
-  </button>
-
-
-  <!-- Image Container -->
-  <div
-    class="relative flex max-h-[90vh] max-w-[95vw] items-center justify-center"
-    onclick="event.stopPropagation()"
-  >
-
-    <img
-      id="viewerImage"
-      src=""
-      alt="Full size image"
-      class="max-h-[88vh] max-w-[95vw] rounded-lg object-contain shadow-2xl"
-    />
-
-  </div>
-
-</div>
-
-
-  </div>
-
-</section>
-
-<!-- EVENTS -->
-<section class="section-alt" id="events">
-  <div class="container">
-    <div class="section-tag reveal">Upcoming</div>
-    <h2 class="section-title reveal">Upcoming <span>Bhajan &amp; Kirtan</span> Events</h2>
-    <p class="section-sub reveal">Join Dhruv Ladla live at one of these upcoming devotional gatherings.</p>
-    <div class="events-list">
-      <div class="event-row reveal">
-        <div class="event-date"><b>12</b><span>Aug</span></div>
-        <div class="event-info">
-          <span class="event-tag">Confirmed</span>
-          <h4>दशम हरियाली तीज महोत्सव — with Shashikant Mishra Ji</h4>
-          <span>Mera Govind Mandir, Vrindavan · 6:00 PM Onwards</span>
-        </div>
-        <a href="https://wa.me/917248252881?text=Jai%20Shri%20Krishna%20%F0%9F%99%8F%20I'm%20interested%20in%20the%20Hariyali%20Teej%20Mahotsav%20on%2012%20Aug.%20Please%20share%20details." target="_blank" rel="noopener" class="ghost-btn">Enquire</a>
-      </div>
-      <div class="event-row reveal event-tba">
-        <div class="event-date"><b>TBA</b><span>2026</span></div>
-        <div class="event-info">
-          <span class="event-tag">Coming Soon</span>
-          <h4>More events announced on Facebook &amp; Instagram</h4>
-          <span>Follow for the next Bhajan Sandhya, Jagran &amp; Sangeet dates</span>
-        </div>
-        <a href="https://www.facebook.com/dhruv.ladla.5/" target="_blank" rel="noopener" class="ghost-btn">Follow Updates</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- BOOKING -->
-<section id="booking">
-  <div class="container">
-    <div class="section-tag reveal center">Get In Touch</div>
-    <h2 class="section-title reveal center" style="text-align:center;">Book Dhruv Ladla <span>For Your Event</span></h2>
-    <p class="section-sub reveal center" style="text-align:center;">Fill the form below — your message will be auto-filled and sent directly via WhatsApp or Email.</p>
-    <div class="booking-wrap">
-      <div class="booking-info-card reveal">
-        <h3>Direct Contact</h3>
-        <p>For fastest response, reach out directly on WhatsApp or Email. We personally reply to every booking enquiry.</p>
-        <div class="contact-line"><div class="c-ic">💬</div><div><b>WhatsApp</b><span>+91 72482 52881</span></div></div>
-        <div class="contact-line"><div class="c-ic">📧</div><div><b>Email</b><span>dhruv7248ladla@gmail.com</span></div></div>
-        <div class="contact-line"><div class="c-ic">📍</div><div><b>Based In</b><span>Vrindavan, Uttar Pradesh (originally from Khurja)</span></div></div>
-        <div class="contact-line"><div class="c-ic">🕒</div><div><b>Availability</b><span>Pan-India Bookings, All Seasons</span></div></div>
-        <div class="social-icons-row" style="margin-top:24px;">
-          <a href="https://youtube.com/@dhruvladla6062" target="_blank" rel="noopener" aria-label="YouTube">▶</a>
-          <a href="https://www.instagram.com/dhruvladla" target="_blank" rel="noopener" aria-label="Instagram">📷</a>
-          <a href="https://www.facebook.com/dhruv.ladla.5/" target="_blank" rel="noopener" aria-label="Facebook">f</a>
-          <a href="https://open.spotify.com/track/5hKRX4YqLWksKJgip5ydhg" target="_blank" rel="noopener" aria-label="Spotify">🎧</a>
-        </div>
-      </div>
-
-      <div class="form-card reveal">
-        <form id="bookingForm" novalidate>
-          <div class="form-row">
-            <div class="field"><label for="f-name">Your Name</label><input type="text" id="f-name" placeholder="Enter full name" required><span class="field-error" id="err-name"></span></div>
-            <div class="field"><label for="f-phone">Phone Number</label><input type="tel" id="f-phone" placeholder="+91 XXXXX XXXXX" required><span class="field-error" id="err-phone"></span></div>
-          </div>
-          <div class="form-row">
-            <div class="field"><label for="f-event">Event Type</label>
-              <select id="f-event">
-                <option>Bhajan Sandhya</option>
-                <option>Kirtan Mahotsav</option>
-                <option>Wedding Sangeet</option>
-                <option>Temple / Aarti Event</option>
-                <option>Ratri Jagran</option>
-                <option>Private / Corporate Event</option>
-                <option>Other</option>
-              </select>
-            </div>
-            <div class="field"><label for="f-date">Event Date</label><input type="date" id="f-date"></div>
-          </div>
-          <div class="field"><label for="f-location">Event Location</label><input type="text" id="f-location" placeholder="City, Venue"></div>
-          <div class="field"><label for="f-message">Message</label><textarea id="f-message" placeholder="Tell us more about your event..."></textarea></div>
-          <div class="form-actions">
-            <button type="button" onclick="sendWhatsApp()" class="gold-btn wa-btn">💬 Send via WhatsApp</button>
-            <button type="button" onclick="sendEmail()" class="ghost-btn">📧 Send via Email</button>
-          </div>
-          <p class="form-note">Your message is auto-filled and opens directly in WhatsApp or your Email app — no data is stored on our server.</p>
-        </form>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- FOOTER -->
-<footer>
-  <div class="container">
-    <div class="footer-grid">
-      <div class="footer-brand">
-        <a href="#home" class="logo"><span class="om">ॐ</span> Dhruv Ladla</a>
-        <p>Devotional bhajan &amp; kirtan singer from Vrindavan, spreading bhakti through music across India — on stage and online.</p>
-        <div class="social-icons-row">
-          <a href="https://youtube.com/@dhruvladla6062" target="_blank" rel="noopener" aria-label="YouTube">▶</a>
-          <a href="https://www.instagram.com/dhruvladla" target="_blank" rel="noopener" aria-label="Instagram">📷</a>
-          <a href="https://www.facebook.com/dhruv.ladla.5/" target="_blank" rel="noopener" aria-label="Facebook">f</a>
-          <a href="https://open.spotify.com/track/5hKRX4YqLWksKJgip5ydhg" target="_blank" rel="noopener" aria-label="Spotify">🎧</a>
-        </div>
-      </div>
-      <div class="footer-col"><h5>Explore</h5>
-        <a href="#about">About</a><a href="#events">Events</a><a href="#gallery">Gallery</a><a href="#booking">Booking</a>
-      </div>
-      <div class="footer-col"><h5>Platforms</h5>
-        <a href="#youtube">YouTube</a><a href="#instagram">Instagram</a><a href="#facebook">Facebook</a><a href="#spotify">Spotify</a>
-      </div>
-      <div class="footer-col"><h5>Contact</h5>
-        <a href="https://wa.me/917248252881" target="_blank" rel="noopener">+91 72482 52881</a>
-        <a href="mailto:dhruv7248ladla@gmail.com">dhruv7248ladla@gmail.com</a>
-        <a href="#booking">Book an Event →</a>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <span>© <span id="year"></span> Dhruv Ladla. All Rights Reserved.</span>
-      <span>Made by <a href="https://www.instagram.com/nikhil.gupta.in/" target="_blank" rel="noopener" class = "footer-link">Nikhil Gupta</a></span>
-    </div>
-  </div>
-</footer>
-
-<a id="wa-float" class="float-btn" href="https://wa.me/917248252881?text=Jai%20Shri%20Krishna%20%F0%9F%99%8F%20I%20would%20like%20to%20connect%20with%20Dhruv%20Ladla%20Ji." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">💬</a>
-<div id="top-float" class="float-btn" role="button" aria-label="Back to top">↑</div>
-<div id="toast" role="status" aria-live="polite"></div>
-
-<!-- VIDEO / REEL MODAL (plays YouTube videos, Shorts & Instagram Reels right on this website) -->
-<div id="videoViewer" onclick="closeVideo(event)">
-  <div class="video-modal-inner" id="videoModalInner">
-    <div class="video-modal-close" onclick="closeVideo()" aria-label="Close video">&times;</div>
-    <div class="video-frame-wrap" id="videoFrameWrap"></div>
-    <a href="#" id="videoOpenLink" target="_blank" rel="noopener" class="video-modal-open-link">↗ Open on original app</a>
-  </div>
-</div>
+<a id="wa" class="float" href="https://wa.me/917248252881?text=Jai%20Shri%20Krishna%20%F0%9F%99%8F%20I%20would%20like%20to%20connect%20with%20Dhruv%20Ladla%20Ji." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">💬</a>
+<div id="top" class="float" role="button" aria-label="Back to top">↑</div><div id="toast" role="status" aria-live="polite"></div>
+<div id="videoViewer" onclick="closeVideo(event)"><div class="vm" id="vm"><div class="x" onclick="closeVideo()" aria-label="Close video">&times;</div><div class="vf" id="vf"></div><a href="#" id="vl" target="_blank" rel="noopener" class="ol">↗ Open on original app</a></div></div>
+<div id="imageViewer" onclick="closeImage(event)"><div class="x" onclick="closeImage()" aria-label="Close image">&times;</div><img id="viewerImage" src="" alt="Full size image"></div>
 
 <script>
-/* ================= PRELOADER ================= */
-window.addEventListener('load', ()=>{
-  setTimeout(()=>document.getElementById('preloader').classList.add('hide'), 500);
-});
-// Fallback in case load event is delayed by slow embeds (Spotify iframes)
-setTimeout(()=>document.getElementById('preloader').classList.add('hide'), 3500);
-
-/* ================= YEAR ================= */
-document.getElementById('year').textContent = new Date().getFullYear();
-
-/* ================= TOAST ================= */
-function showToast(msg){
-  const t = document.getElementById('toast');
-  t.textContent = msg;
-  t.classList.add('show');
-  clearTimeout(window._toastTimer);
-  window._toastTimer = setTimeout(()=>t.classList.remove('show'), 3200);
-}
-
-/* ================= NAV SCROLL STATE ================= */
-const header = document.getElementById('site-header');
-const topFloat = document.getElementById('top-float');
-window.addEventListener('scroll', ()=>{
-  if(window.scrollY > 60){ header.classList.add('scrolled'); topFloat.classList.add('show'); }
-  else { header.classList.remove('scrolled'); topFloat.classList.remove('show'); }
-
-  // active nav link
-  let current = '';
-  document.querySelectorAll('section[id]').forEach(sec=>{
-    const rect = sec.getBoundingClientRect();
-    if(rect.top <= 140 && rect.bottom >= 140) current = sec.id;
-  });
-  document.querySelectorAll('.nav-link').forEach(a=>{
-    a.classList.toggle('active', a.getAttribute('href') === '#'+current);
-  });
-});
-topFloat.addEventListener('click', ()=>window.scrollTo({top:0,behavior:'smooth'}));
-
-/* ================= MOBILE MENU ================= */
-const burger = document.getElementById('burger');
-const mobileMenu = document.getElementById('mobileMenu');
-const overlay = document.getElementById('overlay');
-function toggleMenu(){
-  mobileMenu.classList.toggle('open');
-  overlay.classList.toggle('show');
-  document.body.style.overflow = mobileMenu.classList.contains('open') ? 'hidden' : '';
-}
-burger.addEventListener('click', toggleMenu);
-burger.addEventListener('keydown', (e)=>{ if(e.key==='Enter' || e.key===' ') toggleMenu(); });
-overlay.addEventListener('click', toggleMenu);
-document.querySelectorAll('.mobile-menu a').forEach(a=>a.addEventListener('click', toggleMenu));
-
-/* ================= SCROLL REVEAL ================= */
-const revealEls = document.querySelectorAll('.reveal');
-const io = new IntersectionObserver((entries)=>{
-  entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
-},{threshold:0.15});
-revealEls.forEach(el=>io.observe(el));
-
-/* ================= COUNT UP STATS ================= */
-const counters = document.querySelectorAll('[data-count]');
-const counterIO = new IntersectionObserver((entries)=>{
-  entries.forEach(entry=>{
-    if(entry.isIntersecting){
-      const el = entry.target;
-      const target = parseInt(el.getAttribute('data-count'),10);
-      let cur = 0;
-      const duration = 1600;
-      const stepTime = 16;
-      const steps = duration/stepTime;
-      const inc = target/steps;
-      const fmt = (n)=> n>=1000000? (n/1000000).toFixed(1)+'M' : n>=1000? (n/1000).toFixed(1)+'K' : Math.floor(n);
-      const timer = setInterval(()=>{
-        cur += inc;
-        if(cur >= target){ cur = target; clearInterval(timer); }
-        el.textContent = fmt(Math.floor(cur));
-      }, stepTime);
-      counterIO.unobserve(el);
-    }
-  });
-},{threshold:0.4});
-counters.forEach(c=>counterIO.observe(c));
-
-/* ================= VIDEO / REEL MODAL LOGIC =================
-   Works for BOTH YouTube videos/Shorts AND Instagram Reels.
-   - openVideo(youtubeId, youtubeUrl)  -> plays the YouTube video/short inline
-   - openReel(reelUrl)                 -> plays the Instagram Reel inline
-   Both also show an "Open on original app" link so it can be watched
-   on YouTube / Instagram directly too. */
-function closeVideo(e){
-  if(e && e.target !== e.currentTarget) return; // clicked inside modal, ignore
-  const viewer = document.getElementById('videoViewer');
-  viewer.classList.remove('open');
-  document.getElementById('videoFrameWrap').innerHTML = '';
-  document.body.classList.remove('overflow-hidden');
-}
-function openVideo(youtubeId, youtubeUrl){
-  const viewer = document.getElementById('videoViewer');
-  const inner = document.getElementById('videoModalInner');
-  const wrap = document.getElementById('videoFrameWrap');
-  const link = document.getElementById('videoOpenLink');
-  inner.classList.add('yt-mode');
-  wrap.className = 'video-frame-wrap ratio-169';
-  wrap.innerHTML = `<iframe src="https://www.youtube.com/embed/${youtubeId}?autoplay=1&rel=0" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`;
-  link.href = youtubeUrl;
-  link.textContent = '↗ Watch on YouTube';
-  viewer.classList.add('open');
-  document.body.classList.add('overflow-hidden');
-}
-function openReel(reelUrl){
-  const viewer = document.getElementById('videoViewer');
-  const inner = document.getElementById('videoModalInner');
-  const wrap = document.getElementById('videoFrameWrap');
-  const link = document.getElementById('videoOpenLink');
-  inner.classList.remove('yt-mode');
-  wrap.className = 'video-frame-wrap ratio-916';
-  // Instagram provides a public embed endpoint at /reel/{shortcode}/embed
-  const embedUrl = reelUrl.replace(/\/?$/, '/') + 'embed/';
-  wrap.innerHTML = `<iframe src="${embedUrl}" title="Instagram reel" allowtransparency="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture" scrolling="no"></iframe>`;
-  link.href = reelUrl;
-  link.textContent = '↗ Watch on Instagram';
-  viewer.classList.add('open');
-  document.body.classList.add('overflow-hidden');
-}
-document.addEventListener('keydown', (e)=>{ if(e.key === 'Escape') closeVideo(); });
-
-/* ================= INSTAGRAM REELS GRID =================
-   ✅ EDIT HERE — add/remove reels one by one.
-   Each reel is its own separate object with its own "url" AND its own "thumb":
-
-   {
-     url:   'https://www.instagram.com/dhruvladla/reel/XXXXXXXXXXX/',  <-- the reel's real link
-     thumb: 'https://.../thumbnail-image.jpg'                          <-- that reel's own thumbnail image
-   },
-
-   - You can add as many objects as you want (no fixed limit of 10).
-   - If you leave "thumb" empty (thumb:''), a placeholder image is shown automatically
-     until you add the real thumbnail.
-   - Clicking any tile plays that reel right here on the website (via Instagram's embed
-     player), and the "Watch on Instagram" link inside the popup opens it in Instagram too. */
-const reelData = [
-  {
-    url:   'https://www.instagram.com/dhruvladla/reel/DZwxoH0BSAZ/',
-    thumb: 'https://i.ytimg.com/vi/dQkORcDBfkU/oar2.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAIhC2AEB4gEKCBgQAhgGOAFAAQ==&rs=AOn4CLCN9-V-dZsULYWICl3u069b5wFxDg&usqp=CCk'
-  },
-  {
-    url:   'https://www.instagram.com/dhruvladla/reel/DOFsLo8jOhh/',
-    thumb: 'https://i.ytimg.com/vi/7N-QpToUWD8/oar2.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAIhC2AEB4gEKCBgQAhgGOAFAAQ==&rs=AOn4CLCeHE7Mbm227TRHbIuOl7GMqtlenQ&usqp=CCk'
-  },
-  {
-    url:   'https://www.instagram.com/dhruvladla/reel/Da67mI2BBiW/',
-    thumb: 'img1.png'
-  },
-  {
-    url:   'https://www.instagram.com/dhruvladla/reel/DbvYVZhBGPw/',
-    thumb: 'img11.png'
-  },
-  {
-    url:   'https://www.instagram.com/dhruvladla/reel/DaZ0nGDh-rD/',
-    thumb: 'img10.png'
-  },
-  {
-    url:   'https://www.instagram.com/payal.khurana.3591/reel/DaT_vQVzHmx/',
-    thumb: 'img9.png'
-  },
-  {
-    url:   'https://www.instagram.com/dhruvladla/reel/DaKhY2_hApa/',
-    thumb: 'img8.png'
-  },
-  {
-    url:   'https://www.instagram.com/dhruvladla/reel/DaHTR-qhC70/',
-    thumb: 'img7.png'
-  },
-  {
-    url:   'https://www.instagram.com/dhruvladla/reel/DZmTHFfhs8f/',
-    thumb: 'img5.png'
-  },
-  {
-    url:   'https://www.instagram.com/dhruvladla/reel/DYnxkyyhju2/',
-    thumb: 'img3.png'
-  }
-];
-const reelGrid = document.getElementById('ig-reel-grid');
-reelData.forEach((r,i)=>{
-  const div = document.createElement('div');
-  div.className = 'ig-reel';
-  const fallbackThumb = `https://placehold.co/300x530/5c0f14/f3cd77?text=Reel+${i+1}`;
-  const thumbSrc = (r.thumb && r.thumb.trim() !== '') ? r.thumb : fallbackThumb;
-  div.innerHTML = `<img src="${thumbSrc}" alt="" loading="lazy" onerror="this.src='${fallbackThumb}'"><span class="reel-ic">▶</span>`;
-  div.onclick = ()=>openReel(r.url);
-  reelGrid.appendChild(div);
-});
-
-/* ================= GALLERY GRID ================= */
-/* TODO: replace placeholder images below with real event photos */
-const galleryGrid = document.getElementById('gallery-grid');
-const galleryIcons = ['🎤','🛕','🪔','🎶','🙏','🌸','🕉️','💫'];
-if(galleryGrid){
-  galleryIcons.forEach((ic,i)=>{
-    const div = document.createElement('div');
-    div.className = 'g-item reveal' + (i%3===1 ? ' reveal-delay-1' : i%3===2 ? ' reveal-delay-2' : '');
-    div.innerHTML = `<img src="https://placehold.co/400x400/241608/d9a94f?text=${encodeURIComponent(ic)}" alt="Gallery photo" loading="lazy" onerror="this.remove()"><span>${ic}</span>`;
-    galleryGrid.appendChild(div);
-    io.observe(div);
-  });
-}
-
-/* ================= BOOKING FORM -> WHATSAPP / EMAIL ================= */
-function validateForm(){
-  let ok = true;
-  const name = document.getElementById('f-name');
-  const phone = document.getElementById('f-phone');
-  document.getElementById('err-name').textContent = '';
-  document.getElementById('err-phone').textContent = '';
-
-  if(!name.value.trim()){
-    document.getElementById('err-name').textContent = 'Please enter your name';
-    ok = false;
-  }
-  const phoneDigits = phone.value.replace(/[^0-9]/g,'');
-  if(phoneDigits.length < 10){
-    document.getElementById('err-phone').textContent = 'Please enter a valid phone number';
-    ok = false;
-  }
-  return ok;
-}
-function buildMessage(){
-  const name = document.getElementById('f-name').value.trim() || 'Not provided';
-  const phone = document.getElementById('f-phone').value.trim() || 'Not provided';
-  const eventType = document.getElementById('f-event').value;
-  const date = document.getElementById('f-date').value || 'Flexible';
-  const location = document.getElementById('f-location').value.trim() || 'Not provided';
-  const message = document.getElementById('f-message').value.trim() || 'No additional message';
-  return `Jai Shri Krishna 🙏\nI would like to book Dhruv Ladla for an event.\n\nName: ${name}\nPhone: ${phone}\nEvent Type: ${eventType}\nDate: ${date}\nLocation: ${location}\nMessage: ${message}`;
-}
-function sendWhatsApp(){
-  if(!validateForm()){ showToast('Please fill in your name and a valid phone number'); return; }
-  const text = encodeURIComponent(buildMessage());
-  window.open(`https://wa.me/917248252881?text=${text}`, '_blank');
-  showToast('Opening WhatsApp with your booking details…');
-}
-function sendEmail(){
-  if(!validateForm()){ showToast('Please fill in your name and a valid phone number'); return; }
-  const subject = encodeURIComponent('Booking Enquiry — Dhruv Ladla');
-  const body = encodeURIComponent(buildMessage());
-  window.location.href = `mailto:dhruv7248ladla@gmail.com?subject=${subject}&body=${body}`;
-  showToast('Opening your email app…');
-}
-
-/* ================= 3D TILT ON SERVICE CARDS ================= */
-document.querySelectorAll('.service-card').forEach(card=>{
-  card.addEventListener('mousemove', (e)=>{
-    const r = card.getBoundingClientRect();
-    const x = e.clientX - r.left; const y = e.clientY - r.top;
-    const rx = ((y / r.height) - 0.5) * -10;
-    const ry = ((x / r.width) - 0.5) * 10;
-    card.style.transform = `translateY(-8px) rotateX(${rx}deg) rotateY(${ry}deg)`;
-  });
-  card.addEventListener('mouseleave', ()=>{ card.style.transform = ''; });
-});
-
-/* ================= HERO MANDALA MOUSE PARALLAX ================= */
-const mandalaWrap = document.querySelector('.mandala-wrap');
-document.querySelector('.hero').addEventListener('mousemove', (e)=>{
-  if(window.innerWidth < 1000 || !mandalaWrap) return;
-  const x = (e.clientX / window.innerWidth - 0.5) * 20;
-  const y = (e.clientY / window.innerHeight - 0.5) * 20;
-  mandalaWrap.style.transform = `rotateY(${x}deg) rotateX(${-y}deg)`;
-});
-
-/* ================= PARTICLE CANVAS (floating gold sparks) ================= */
-const canvas = document.getElementById('particle-canvas');
-const ctx = canvas.getContext('2d');
-let w,h,particles=[];
-function resize(){ w = canvas.width = window.innerWidth; h = canvas.height = document.body.scrollHeight; }
-resize();
-window.addEventListener('resize', resize);
-function initParticles(){
-  particles = [];
-  const count = window.innerWidth < 700 ? 24 : 55;
-  for(let i=0;i<count;i++){
-    particles.push({
-      x: Math.random()*w, y: Math.random()*h,
-      r: Math.random()*1.8+0.5,
-      speedY: Math.random()*0.4+0.1,
-      speedX: (Math.random()-0.5)*0.2,
-      alpha: Math.random()*0.5+0.2
-    });
-  }
-}
-initParticles();
-function animateParticles(){
-  ctx.clearRect(0,0,w,h);
-  particles.forEach(p=>{
-    ctx.beginPath();
-    ctx.arc(p.x,p.y,p.r,0,Math.PI*2);
-    ctx.fillStyle = `rgba(217,169,79,${p.alpha})`;
-    ctx.fill();
-    p.y -= p.speedY;
-    p.x += p.speedX;
-    if(p.y < -10){ p.y = h+10; p.x = Math.random()*w; }
-  });
-  requestAnimationFrame(animateParticles);
-}
-animateParticles();
-setInterval(()=>{ resize(); }, 3000);
-
-
-
-
- function openImage(imageSrc) {
-
-    const viewer = document.getElementById("imageViewer");
-    const image = document.getElementById("viewerImage");
-
-    image.src = imageSrc;
-
-    viewer.classList.remove("hidden");
-    viewer.classList.add("flex");
-
-    // Prevent background scrolling
-    document.body.classList.add("overflow-hidden");
-  }
-
-
-  function closeImage(event) {
-
-    // If clicked on image container, don't close
-    if (event && event.target !== event.currentTarget) {
-      return;
-    }
-
-    const viewer = document.getElementById("imageViewer");
-
-    viewer.classList.add("hidden");
-    viewer.classList.remove("flex");
-
-    document.body.classList.remove("overflow-hidden");
-
-    // Clear image
-    document.getElementById("viewerImage").src = "";
-  }
-
-
-  // ESC key to close
-  document.addEventListener("keydown", function(event) {
-
-    if (event.key === "Escape") {
-      closeImage();
-    }
-
-  });
-
-
+const $=s=>document.querySelector(s);
+const IMG={
+ig:"img11.png",
+about:"img12.png",
+ytb:"img14.png",
+yta:"img4.png",
+fbc:"img3.png",
+fba:"img1.png",
+fbp:"img9.png"};
+document.querySelectorAll('[data-img]').forEach(i=>i.src=IMG[i.dataset.img]);
+const yt=id=>`https://i.ytimg.com/vi/${id}/hqdefault.jpg`;
+/* nav */
+const NAV=[['about','About'],['youtube','YouTube'],['instagram','Instagram'],['facebook','Facebook'],['spotify','Spotify'],['gallery','Gallery'],['events','Events'],['booking','Booking']];
+const PAGES=[['about.html','🙏 About & Journey'],['services.html','🪔 Services & Programs'],['bhajans.html','🎵 Bhajans & Music'],['gallery.html','📸 Photo Gallery'],['events.html','📅 Events Calendar'],['packages.html','✨ Booking Packages'],['testimonials.html','⭐ Reviews & FAQ'],['contact.html','📞 Contact & Enquiry']];
+$('#nav').innerHTML=NAV.map(n=>`<a href="#${n[0]}" class="nav-link">${n[1]}</a>`).join('')+`<div class="nav-drop"><button type="button" class="nav-drop-btn" aria-haspopup="true">Pages ▾</button><div class="nav-drop-menu">${PAGES.map(p=>`<a href="${p[0]}">${p[1]}</a>`).join('')}</div></div>`;
+$('#mm').insertAdjacentHTML('afterbegin',NAV.map(n=>`<a href="#${n[0]}">${n[1]}</a>`).join('')+`<div style="padding:12px 0 6px;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--gold)">Website Pages</div>`+PAGES.map(p=>`<a href="${p[0]}">${p[1]}</a>`).join(''));
+/* services */
+const SVC=[['🕉️','Bhajan Sandhya','An evening of soulful Krishna & Ram bhajans designed to immerse your community in devotion and peace.','img4.png'],['🪔','Kirtan Mahotsav','High-energy kirtan sessions with dhol, harmonium & tabla that bring entire crowds into joyful naam-sankirtan.','img10.png'],['💍','Wedding Sangeet','Devotional & folk fusion performances that add a sacred, elegant touch to wedding functions.','img6.png'],['🛕','Temple & Aarti Events','Traditional aarti and stuti performances for temple trusts, festivals & religious institutions.','img3.png'],['🎙️','Private & Corporate Events','Customized devotional music experiences for private gatherings, satsangs & corporate spiritual events.','img7.png']];
+$('#svc').innerHTML=SVC.map((s,i)=>`<div class="card reveal d${i%3}"><div class="svc-img"><img src="${s[3]}" alt="${s[1]}" loading="lazy"></div><div class="ic">${s[0]}</div><h3>${s[1]}</h3><p>${s[2]}</p></div>`).join('');
+/* youtube */
+const VID=[['x6f2yDDsvGU','https://www.youtube.com/watch?v=x6f2yDDsvGU','Dhruv Ladla Ji Ke Bhajan || धुर लाडला जी भजन','302 views · 11 months ago','14:30','img1.png'],['dwRHy7LPFjw','https://www.youtube.com/watch?v=dwRHy7LPFjw','Dhruv Ladla Ji Ke Bhajan || धुर लाडला जी भजन','302 views · 11 months ago','14:30','img13.png'],['M5c2n51gE3I','https://www.youtube.com/watch?v=M5c2n51gE3I&pp=0gcJCckLAYcqIYzv','Dhruv Ladla Ji Ke Bhajan || धुर लाडला जी भजन','302 views · 11 months ago','14:30','img14.png'],['MNGBiK2HFPQ','https://www.youtube.com/watch?v=MNGBiK2HFPQ','राम रटो बंसी वारे उजरिया | Rama Ratato Bansi Ware','134 views · 1 year ago','21:39','img3.png'],['IdB30yWtKYk','https://www.youtube.com/watch?v=IdB30yWtKYk','करुणामई श्री राधे कृष्णा जी || भजन प्रवाहक','1K views · 1 year ago','9:11','img12.png']];
+$('#vg').innerHTML=VID.map(v=>`<div class="vc" onclick="openVideo('${v[0]}','${v[1]}')"><div class="vt"><img src="${yt(v[0])}" alt="${v[2]}" loading="lazy" onerror="this.onerror=null;this.src='${v[5]}'"><div class="pl">▶</div><span class="dur">${v[4]}</span></div><h5>${v[2]}</h5><span>${v[3]}</span></div>`).join('')+`<div class="vc" onclick="window.open('https://youtube.com/@dhruvladla6062','_blank')"><div class="vt"><img src="img4.png" alt="Dhruv Ladla YouTube" loading="lazy"><div class="pl">▶</div></div><h5>See all 155 videos on the channel</h5><span>youtube.com/@dhruvladla6062</span></div>`;
+const SH=[['dQkORcDBfkU','मुझे लाडो भजन वाली माता... #shyam · 139 views','img1.png'],['SE328GIJ_do','Shri Radha Naam Ke Pagal... #bankebihari · 233 views','img2.png'],['V1jHyQK_zwU','मुझे लाडो भजन वाली माला... · 290 views','img5.png'],['gIsysAlOP8w','राधे किशोरी कृपा करो... #bankebihari · 1.5K views','img6.png'],['t1B2M9gAXXI','Shyam Sacche Mein Aata Voh Nahi... #radhakrishan · 1.4K views','img10.png'],['DRGGID-iO9M','कहा भय संकीर्तन महाराज जी के... · 1.2K views','img11.png']];
+$('#shr').innerHTML=SH.map(s=>`<div class="sc" onclick="openVideo('${s[0]}','https://www.youtube.com/shorts/${s[0]}')"><img src="${yt(s[0])}" alt="${s[1]}" loading="lazy" onerror="this.onerror=null;this.src='${s[2]}'"><i>▶</i><span>${s[1]}</span></div>`).join('');
+/* gallery + ring */
+const GT=[1,0,0,1,0,0,0,0,0,0,0,0,0,0];
+$('#gg').innerHTML=GT.map((t,i)=>`<div class="gi${t?' t':''}" onclick="openImage('img${i+1}.png')"><img src="img${i+1}.png" alt="Bhakti Performance ${i+1}"></div>`).join('');
+$('#rg3').innerHTML=GT.map((t,i)=>`<div class="rp" style="--i:${i};background-image:url(img${i+1}.png)" onclick="openImage('img${i+1}.png')"></div>`).join('');
+const STP=[['01','Enquire','Send your event details through the form, WhatsApp or email.'],['02','Confirm Date','Share your date, venue and occasion so availability can be confirmed.'],['03','Plan the Evening','Discuss the kind of bhajan or kirtan that suits your gathering.'],['04','Live Bhakti','Enjoy a soulful, devotional performance with your family and community.']];
+$('#stp').innerHTML=STP.map((s,i)=>`<div class="card step reveal d${i%4>2?3:i%4}"><b class="n">${s[0]}</b><h3>${s[1]}</h3><p>${s[2]}</p></div>`).join('');
+/* reels */
+const reelData=[
+{url:'https://www.instagram.com/dhruvladla/reel/DZwxoH0BSAZ/',thumb:'img2.png'},
+{url:'https://www.instagram.com/dhruvladla/reel/DOFsLo8jOhh/',thumb:'img6.png'},
+{url:'https://www.instagram.com/dhruvladla/reel/Da67mI2BBiW/',thumb:'img1.png'},
+{url:'https://www.instagram.com/dhruvladla/reel/DbvYVZhBGPw/',thumb:'img11.png'},
+{url:'https://www.instagram.com/dhruvladla/reel/DaZ0nGDh-rD/',thumb:'img10.png'},
+{url:'https://www.instagram.com/payal.khurana.3591/reel/DaT_vQVzHmx/',thumb:'img9.png'},
+{url:'https://www.instagram.com/dhruvladla/reel/DaKhY2_hApa/',thumb:'img8.png'},
+{url:'https://www.instagram.com/dhruvladla/reel/DaHTR-qhC70/',thumb:'img7.png'},
+{url:'https://www.instagram.com/dhruvladla/reel/DZmTHFfhs8f/',thumb:'img5.png'},
+{url:'https://www.instagram.com/dhruvladla/reel/DYnxkyyhju2/',thumb:'img3.png'}];
+reelData.forEach((r,i)=>{const d=document.createElement('div');d.className='rl';const fb='img14.png';d.innerHTML=`<img src="${r.thumb&&r.thumb.trim()?r.thumb:fb}" alt="Instagram Reel ${i+1}" loading="lazy" onerror="this.src='${fb}'"><span>▶</span>`;d.onclick=()=>openReel(r.url);$('#rg').appendChild(d)});
+/* video + image modals */
+function closeVideo(e){if(e&&e.target!==e.currentTarget)return;$('#videoViewer').classList.remove('open');$('#vf').innerHTML='';document.body.style.overflow=''}
+function openVideo(id,url){$('#vm').classList.add('yt-mode');$('#vf').className='vf r169';$('#vf').innerHTML=`<iframe src="https://www.youtube.com/embed/${id}?autoplay=1&rel=0" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`;$('#vl').href=url;$('#vl').textContent='↗ Watch on YouTube';$('#videoViewer').classList.add('open');document.body.style.overflow='hidden'}
+function openReel(url){$('#vm').classList.remove('yt-mode');$('#vf').className='vf r916';$('#vf').innerHTML=`<iframe src="${url.replace(/\/?$/,'/')+'embed/'}" title="Instagram reel" allowtransparency="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture" scrolling="no"></iframe>`;$('#vl').href=url;$('#vl').textContent='↗ Watch on Instagram';$('#videoViewer').classList.add('open');document.body.style.overflow='hidden'}
+function openImage(s){$('#viewerImage').src=s;$('#imageViewer').classList.add('open');document.body.style.overflow='hidden'}
+function closeImage(e){if(e&&e.target!==e.currentTarget)return;$('#imageViewer').classList.remove('open');$('#viewerImage').src='';document.body.style.overflow=''}
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeVideo();closeImage()}});
+/* basics */
+addEventListener('load',()=>setTimeout(()=>$('#preloader').classList.add('hide'),500));setTimeout(()=>$('#preloader').classList.add('hide'),3500);
+$('#year').textContent=new Date().getFullYear();
+function showToast(m){const t=$('#toast');t.textContent=m;t.classList.add('show');clearTimeout(window._tt);window._tt=setTimeout(()=>t.classList.remove('show'),3200)}
+addEventListener('scroll',()=>{const s=scrollY>60;$('#hd').classList.toggle('scrolled',s);$('#top').classList.toggle('show',s);let c='';document.querySelectorAll('section[id]').forEach(x=>{const r=x.getBoundingClientRect();if(r.top<=140&&r.bottom>=140)c=x.id});document.querySelectorAll('.nav-link').forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+c))});
+$('#top').onclick=()=>scrollTo({top:0,behavior:'smooth'});
+function tm(){$('#mm').classList.toggle('open');$('#overlay').classList.toggle('show');document.body.style.overflow=$('#mm').classList.contains('open')?'hidden':''}
+$('#burger').onclick=tm;$('#burger').onkeydown=e=>{if(e.key==='Enter'||e.key===' ')tm()};$('#overlay').onclick=tm;document.querySelectorAll('.mobile-menu a').forEach(a=>a.addEventListener('click',()=>{if($('#mm').classList.contains('open'))tm()}));
+const nd=$('.nav-drop');if(nd){nd.querySelector('.nav-drop-btn').onclick=e=>{e.stopPropagation();nd.classList.toggle('open')};document.addEventListener('click',()=>nd.classList.remove('open'))}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(e=>io.observe(e));
+const cio=new IntersectionObserver(es=>es.forEach(en=>{if(!en.isIntersecting)return;const el=en.target,T=+el.dataset.count;let c=0;const inc=T/100,f=n=>n>=1e6?(n/1e6).toFixed(1)+'M':n>=1e3?(n/1e3).toFixed(1)+'K':Math.floor(n);const t=setInterval(()=>{c+=inc;if(c>=T){c=T;clearInterval(t)}el.textContent=f(Math.floor(c))},16);cio.unobserve(el)}),{threshold:.4});
+document.querySelectorAll('[data-count]').forEach(c=>cio.observe(c));
+/* booking */
+function validateForm(){let ok=true;$('#err-name').textContent='';$('#err-phone').textContent='';if(!$('#f-name').value.trim()){$('#err-name').textContent='Please enter your name';ok=false}if($('#f-phone').value.replace(/[^0-9]/g,'').length<10){$('#err-phone').textContent='Please enter a valid phone number';ok=false}return ok}
+function buildMessage(){const v=i=>document.getElementById(i).value.trim();return `Jai Shri Krishna 🙏\nI would like to book Dhruv Ladla for an event.\n\nName: ${v('f-name')||'Not provided'}\nPhone: ${v('f-phone')||'Not provided'}\nEvent Type: ${$('#f-event').value}\nDate: ${$('#f-date').value||'Flexible'}\nLocation: ${v('f-location')||'Not provided'}\nMessage: ${v('f-message')||'No additional message'}`}
+function sendWhatsApp(){if(!validateForm()){showToast('Please fill in your name and a valid phone number');return}window.open(`https://wa.me/917248252881?text=${encodeURIComponent(buildMessage())}`,'_blank');showToast('Opening WhatsApp with your booking details…')}
+function sendEmail(){if(!validateForm()){showToast('Please fill in your name and a valid phone number');return}location.href=`mailto:dhruv7248ladla@gmail.com?subject=${encodeURIComponent('Booking Enquiry — Dhruv Ladla')}&body=${encodeURIComponent(buildMessage())}`;showToast('Opening your email app…')}
+/* 3D tilt + scroll depth */
+(function(){const fine=matchMedia('(hover:hover)').matches&&!matchMedia('(prefers-reduced-motion:reduce)').matches;
+function tilt(el,max,lift){el.addEventListener('mousemove',e=>{const r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;el._h=1;el.style.transition='transform .1s';el.style.transform=`perspective(1000px) rotateX(${-y*max}deg) rotateY(${x*max}deg) translateZ(${lift}px)`});el.addEventListener('mouseleave',()=>{el._h=0;el.style.transition='transform .6s';el.style.transform=''})}
+if(!fine)return;
+document.querySelectorAll('.shell').forEach(e=>tilt(e,4,0));
+document.querySelectorAll('.card,.stat,.ed,.bi,.form-card,.about-photo,.vc,.gi').forEach(e=>tilt(e,13,18));
+const sh=[...document.querySelectorAll('.shell')];let tk=0;
+function dep(){tk=0;sh.forEach(el=>{if(el._h)return;const r=el.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;const d=Math.max(-1,Math.min(1,(r.top+r.height/2-innerHeight/2)/innerHeight));el.style.transition='transform .2s linear';el.style.transform=`perspective(1400px) rotateX(${d*6}deg)`})}
+addEventListener('scroll',()=>{if(!tk){tk=1;requestAnimationFrame(dep)}},{passive:true});
+const m=$('.mandala');$('.hero').addEventListener('mousemove',e=>{if(innerWidth<1000)return;m.style.transform=`rotateY(${(e.clientX/innerWidth-.5)*20}deg) rotateX(${-(e.clientY/innerHeight-.5)*20}deg)`})})();
+/* particles */
+const cv=$('#particle-canvas'),cx=cv.getContext('2d');let W,H,P=[];
+function rs(){W=cv.width=innerWidth;H=cv.height=document.body.scrollHeight}rs();addEventListener('resize',rs);setInterval(rs,3000);
+for(let i=0;i<(innerWidth<700?24:55);i++)P.push({x:Math.random()*W,y:Math.random()*H,r:Math.random()*1.8+.8,sy:Math.random()*.4+.1,sx:(Math.random()-.5)*.2,a:Math.random()*.5+.25});
+(function an(){cx.clearRect(0,0,W,H);P.forEach(p=>{cx.beginPath();cx.arc(p.x,p.y,p.r,0,6.283);cx.fillStyle=`rgba(185,129,31,${p.a})`;cx.fill();p.y-=p.sy;p.x+=p.sx;if(p.y<-10){p.y=H+10;p.x=Math.random()*W}});requestAnimationFrame(an)})();
 </script>
 </body>
 </html>
