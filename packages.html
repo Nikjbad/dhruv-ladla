@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Booking Packages &amp; Stage Setup | Dhruv Ladla</title>
+<meta name="description" content="Explore Bhajan Sandhya, Ghar Puja, Kirtan Mahotsav, Wedding Sangeet, and Grand Festival booking packages by Dhruv Ladla Ji across India.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Marcellus&family=Mukta:wght@300;400;500;600;700;800&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fdfaf3;--panel:#fff;--panel2:#f7efdc;--gold:#a8741c;--gb:#b9811f;--gd:#c9a35a;--sf:#c8590d;--sfd:#a8420a;--mr:#6e1424;--royal:#3a0913;--ink:#2b1a0d;--ink2:#6a5436;--cream:#fff8e6;--line:rgba(168,116,28,.3);
+--fd:'Cinzel Decorative',serif;--fe:'Marcellus',serif;--fb:'Mukta',sans-serif;--fq:'Cormorant Garamond',serif}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:var(--fb);overflow-x:hidden;line-height:1.65}
+a{text-decoration:none;color:inherit}img{max-width:100%;display:block}button{font-family:inherit;cursor:pointer;border:none}
+.container{max-width:1180px;margin:0 auto;padding:0 24px;position:relative;z-index:2}
+section{position:relative;padding:90px 0;z-index:2}
+.alt{background:linear-gradient(180deg,transparent,rgba(217,169,79,.14),transparent)}
+.tag{display:inline-flex;align-items:center;gap:10px;font-family:var(--fe);letter-spacing:4px;text-transform:uppercase;font-size:12.5px;color:var(--gold);margin-bottom:14px}
+.tag::before,.tag::after{content:'';width:26px;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}.tag::after{background:linear-gradient(90deg,var(--gold),transparent)}
+.title{font-family:var(--fd);font-size:clamp(28px,4.2vw,48px);font-weight:700;margin-bottom:14px;line-height:1.25}.title span{color:var(--gb)}
+.sub{font-family:var(--fq);font-style:italic;font-size:19px;color:var(--ink2);max-width:650px;margin-bottom:36px}.center{text-align:center;margin-left:auto;margin-right:auto}
+.gold-btn,.ghost-btn{display:inline-flex;align-items:center;gap:10px;border-radius:50px;font-weight:700;font-size:14.5px;transition:.25s}
+.gold-btn{background:linear-gradient(135deg,#dba636,var(--sfd));color:#fffaf0;padding:13px 28px;box-shadow:0 6px 0 #7a2f08}
+.ghost-btn{border:1.5px solid var(--gd);color:var(--gold);padding:12px 26px;background:#fffdf7}
+header{position:fixed;top:0;left:0;right:0;z-index:1000;padding:14px 0;background:rgba(253,250,243,.92);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;max-width:1180px;margin:0 auto;padding:0 24px;gap:16px}
+.logo{font-family:var(--fd);font-size:21px;color:var(--gb);display:flex;align-items:center;gap:10px;white-space:nowrap}.logo .om{color:var(--sf);font-size:24px}
+.nav-links{display:flex;gap:18px;align-items:center;flex-wrap:wrap}.nav-links a{font-size:13.5px;font-weight:600;color:var(--ink2)}.nav-links a:hover,.nav-links a.active{color:var(--gb)}
+.burger{display:none;flex-direction:column;gap:5px;background:none}.burger span{width:26px;height:2px;background:var(--gb)}
+.mobile-menu{position:fixed;top:0;right:-100%;width:78%;max-width:320px;height:100vh;background:linear-gradient(160deg,#fff,var(--panel2));z-index:1100;padding:96px 28px 40px;transition:right .45s;border-left:1px solid var(--line)}.mobile-menu.open{right:0}.mobile-menu a{display:block;padding:13px 0;font-size:16px;color:var(--ink2);border-bottom:1px solid var(--line);font-family:var(--fe)}
+.overlay-bg{position:fixed;inset:0;background:rgba(40,20,5,.5);z-index:1050;opacity:0;visibility:hidden;transition:.4s}.overlay-bg.show{opacity:1;visibility:visible}
+.page-hero{padding:145px 0 76px;background:linear-gradient(135deg,rgba(58,9,19,.9),rgba(110,20,36,.84)),url('img4.png') center 20%/cover no-repeat;color:var(--cream);text-align:center;border-bottom:3px solid var(--gb)}
+.page-hero h1{font-family:var(--fd);font-size:clamp(34px,5vw,58px);margin-bottom:12px}.page-hero h1 span{color:#f3cd77}
+.page-hero p{font-family:var(--fq);font-style:italic;font-size:21px;color:#f5e6c4;max-width:640px;margin:0 auto}
+.pkg-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
+.pkg{background:#fff;border:1.5px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 8px 0 #d8bb78,0 24px 40px rgba(110,70,10,.16);display:flex;flex-direction:column}
+.pkg.feat{border:2px solid var(--sf);box-shadow:0 8px 0 var(--sfd),0 28px 48px rgba(168,66,10,.22)}
+.pkg-img{height:220px;position:relative;overflow:hidden}.pkg-img img{width:100%;height:100%;object-fit:cover;object-position:top center}
+.pkg-tag{position:absolute;top:14px;left:14px;background:rgba(58,9,19,.9);color:#f3cd77;font-family:var(--fe);font-size:12px;letter-spacing:1.5px;text-transform:uppercase;padding:6px 14px;border-radius:50px;border:1px solid #f3cd77}
+.pkg-b{padding:28px;flex:1;display:flex;flex-direction:column}
+.pkg-b h3{font-family:var(--fd);font-size:24px;color:var(--ink);margin-bottom:8px}
+.pkg-b p{color:var(--ink2);font-size:15px;margin-bottom:18px}
+.pkg-list{list-style:none;display:grid;gap:8px;margin-bottom:24px;flex:1}
+.pkg-list li{font-size:14.5px;color:var(--ink);display:flex;gap:10px;align-items:center}
+.pkg-list li::before{content:'✦';color:var(--sf);font-weight:800}
+.setup-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.scard{background:linear-gradient(155deg,#fff,#f8eed8);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 7px 0 #d8bb78}
+.scard img{width:100%;height:170px;object-fit:cover;object-position:top center}
+.scard div{padding:20px}.scard h4{font-family:var(--fe);font-size:18px;margin-bottom:6px}.scard p{font-size:14px;color:var(--ink2)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.st{background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px;box-shadow:0 6px 0 #d8bb78}
+.st b{font-family:var(--fd);font-size:40px;color:var(--sf);display:block;line-height:1;margin-bottom:10px}
+.st h4{font-family:var(--fe);font-size:19px;margin-bottom:8px}.st p{font-size:14.5px;color:var(--ink2)}
+footer{background:linear-gradient(#fdfaf3,#f1e3bd);border-top:2px solid var(--gd);padding:60px 0 26px}
+.fg{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:36px;margin-bottom:40px}.fg p{color:var(--ink2);font-size:14px;margin-top:12px}
+.fc2 h5{font-family:var(--fe);color:var(--gold);font-size:16px;margin-bottom:14px}.fc2 a{display:block;color:var(--ink2);font-size:14px;margin-bottom:9px}
+.fbm{border-top:1px solid var(--line);padding-top:22px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;color:var(--ink2);font-size:13px}
+.float{position:fixed;bottom:26px;right:26px;z-index:900;width:54px;height:54px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:23px;background:linear-gradient(135deg,#25d366,#128c46);color:#fff;box-shadow:0 5px 0 rgba(0,0,0,.25),0 14px 24px rgba(0,0,0,.3)}
+@media(max-width:980px){.pkg-grid,.setup-grid,.steps,.fg{grid-template-columns:1fr}.nav-links,.nav-cta{display:none}.burger{display:flex}}
+</style>
+</head>
+<body>
+<header>
+  <div class="nav-inner">
+    <a href="index.html" class="logo"><span class="om">ॐ</span> Dhruv Ladla</a>
+    <nav class="nav-links"><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="bhajans.html">Bhajans</a><a href="gallery.html">Gallery</a><a href="events.html">Events</a><a href="packages.html" class="active">Packages</a><a href="testimonials.html">Reviews</a><a href="contact.html">Contact</a></nav>
+    <div class="nav-cta"><a href="https://wa.me/917248252881?text=Jai%20Shri%20Krishna%20%F0%9F%99%8F%20Please%20share%20booking%20package%20details." target="_blank" class="gold-btn">💬 Get Quote</a></div>
+    <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<div class="overlay-bg" id="overlay"></div>
+<div class="mobile-menu" id="mm"><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="bhajans.html">Bhajans</a><a href="gallery.html">Gallery</a><a href="events.html">Events</a><a href="packages.html">Packages</a><a href="testimonials.html">Reviews</a><a href="contact.html">Contact</a></div>
+
+<section class="page-hero">
+  <div class="container">
+    <div style="color:#f3cd77;letter-spacing:3px;text-transform:uppercase;font-size:12.5px;margin-bottom:10px">Home ✦ Packages &amp; Setup</div>
+    <h1>Tailored <span>Bhajan &amp; Kirtan</span> Packages</h1>
+    <p>From intimate home Griha Pravesh satsangs to full-band temple mahotsavs — transparent booking packages tailored to your venue and gathering.</p>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="tag center">Choose Your Format</div>
+    <h2 class="title center">Devotional <span>Event Packages</span></h2>
+    <p class="sub center">Every package is customizable for city, duration, and sound requirements. Message on WhatsApp for exact availability and dakshina/fee quote.</p>
+    <div class="pkg-grid">
+      <div class="pkg">
+        <div class="pkg-img"><img src="img5.png" alt="Home Satsang Package"><span class="pkg-tag">Home &amp; Family</span></div>
+        <div class="pkg-b">
+          <h3>Ghar Puja &amp; Griha Pravesh</h3>
+          <p>Warm, peaceful devotional music for new homes, family anniversaries, Satyanarayan katha, and intimate satsangs.</p>
+          <ul class="pkg-list">
+            <li>1.5 to 2.5 hours live devotional singing</li>
+            <li>Solo or Duo ensemble (Harmonium + Tabla/Dholak)</li>
+            <li>Portable clarity sound system for living rooms</li>
+            <li>Ganesh Vandana, Radha-Krishna bhajans &amp; Aarti</li>
+          </ul>
+          <a href="https://wa.me/917248252881?text=Jai%20Shri%20Krishna%20%F0%9F%99%8F%20Please%20share%20quote%20for%20Ghar%20Puja%20%2F%20Griha%20Pravesh%20Package." target="_blank" class="gold-btn">💬 Enquire on WhatsApp</a>
+        </div>
+      </div>
+
+      <div class="pkg feat">
+        <div class="pkg-img"><img src="img4.png" alt="Bhajan Sandhya Package"><span class="pkg-tag">⭐ Signature Choice</span></div>
+        <div class="pkg-b">
+          <h3>Full Bhajan Sandhya</h3>
+          <p>Our most requested 3–5 hour complete devotional evening for mandirs, community halls, and sacred celebrations.</p>
+          <ul class="pkg-list">
+            <li>3 to 5 hours continuous Bhajan &amp; Sankirtan</li>
+            <li>Full 5–7 artist live devotional ensemble</li>
+            <li>Harmonium, Dholak, Tabla, Octopad &amp; Chorus</li>
+            <li>Custom festival &amp; deity setlist + PA sound coordination</li>
+          </ul>
+          <a href="https://wa.me/917248252881?text=Jai%20Shri%20Krishna%20%F0%9F%99%8F%20Please%20share%20quote%20for%20Full%20Bhajan%20Sandhya%20Package." target="_blank" class="gold-btn">💬 Book Signature Sandhya</a>
+        </div>
+      </div>
+
+      <div class="pkg">
+        <div class="pkg-img"><img src="img6.png" alt="Wedding Sangeet Package"><span class="pkg-tag">Weddings &amp; Celebrations</span></div>
+        <div class="pkg-b">
+          <h3>Wedding Sangeet &amp; Vivah Bhakti</h3>
+          <p>Elevate wedding rituals, Mata Ki Chowki, Mayra, or Bhajan-themed sangeet nights with soulful Brij melodies.</p>
+          <ul class="pkg-list">
+            <li>2 to 4 hours customized wedding devotional set</li>
+            <li>Radha-Krishna, Sita-Ram &amp; Brij folk fusion</li>
+            <li>Coordinated schedule with family &amp; ceremony pandit</li>
+            <li>Travel available across India for destination weddings</li>
+          </ul>
+          <a href="https://wa.me/917248252881?text=Jai%20Shri%20Krishna%20%F0%9F%99%8F%20Please%20share%20quote%20for%20Wedding%20Sangeet%20Package." target="_blank" class="gold-btn">💬 Enquire Wedding Date</a>
+        </div>
+      </div>
+
+      <div class="pkg">
+        <div class="pkg-img"><img src="img3.png" alt="Grand Temple Festival Package"><span class="pkg-tag">Mandirs &amp; Societies</span></div>
+        <div class="pkg-b">
+          <h3>Grand Kirtan &amp; Multi-Day Mahotsav</h3>
+          <p>Designed for Janmashtami, Radhashtami, Holi Mahotsav, colony jagrans, and multi-day temple trusts.</p>
+          <ul class="pkg-list">
+            <li>1 to 7 day temple &amp; society mahotsav coverage</li>
+            <li>Full band + stage monitoring &amp; lighting support</li>
+            <li>High-energy participatory Sankirtan &amp; Phoolon Ki Holi</li>
+            <li>Optional live broadcast coordination</li>
+          </ul>
+          <a href="https://wa.me/917248252881?text=Jai%20Shri%20Krishna%20%F0%9F%99%8F%20Please%20share%20quote%20for%20Grand%20Festival%20Mahotsav." target="_blank" class="gold-btn">💬 Request Custom Proposal</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="container">
+    <div class="tag center">Stage &amp; Sound</div>
+    <h2 class="title center">Ensemble &amp; <span>Technical Setup</span></h2>
+    <p class="sub center">Balanced devotional acoustics so every lyric and mantra is crystal clear across the venue.</p>
+    <div class="setup-grid">
+      <div class="scard"><img src="img14.png" alt="Lead Vocals & Harmonium"><div><h4>Lead Vocals &amp; Harmonium</h4><p>Dhruv Ladla Ji leading on classic scale-changer harmonium &amp; expressive vocal mics.</p></div></div>
+      <div class="scard"><img src="img10.png" alt="Percussion & Rhythm"><div><h4>Rhythm &amp; Percussion</h4><p>Experienced accompanists on dholak, tabla, mridanga, manjira, and electronic pads.</p></div></div>
+      <div class="scard"><img src="img8.png" alt="Acoustic & Melodic Support"><div><h4>Acoustic &amp; Melodic</h4><p>Acoustic guitar, flute/keyboard textures tailored for youth satsangs and wedding events.</p></div></div>
+      <div class="scard"><img src="img1.png" alt="Sound & Stage Rider"><div><h4>Sound &amp; Stage Check</h4><p>Early arrival for soundcheck, monitor balancing, and seamless venue coordination.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="tag center">4-Step Process</div>
+    <h2 class="title center">How <span>Booking</span> Works</h2>
+    <div class="steps" style="margin-top:32px">
+      <div class="st"><b>01</b><h4>Share Event Details</h4><p>Send date, city, occasion, and expected gathering via WhatsApp or our booking form.</p></div>
+      <div class="st"><b>02</b><h4>Package Consultation</h4><p>Select ensemble size, duration, and sound arrangement suited to your space.</p></div>
+      <div class="st"><b>03</b><h4>Date Confirmation</h4><p>Lock your auspicious date with written confirmation and custom bhajan preferences.</p></div>
+      <div class="st"><b>04</b><h4>Soulful Sandhya</h4><p>Our team arrives early, sets up with devotion, and creates an unforgettable bhakti evening.</p></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="fg">
+      <div><a href="index.html" class="logo"><span class="om">ॐ</span> Dhruv Ladla</a><p>Devotional bhajan &amp; kirtan singer from Shri Vrindavan Dham.</p></div>
+      <div class="fc2"><h5>Explore</h5><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="bhajans.html">Bhajans</a></div>
+      <div class="fc2"><h5>Pages</h5><a href="gallery.html">Gallery</a><a href="events.html">Events</a><a href="packages.html">Packages</a><a href="testimonials.html">Reviews &amp; FAQ</a></div>
+      <div class="fc2"><h5>Contact</h5><a href="https://wa.me/917248252881" target="_blank">+91 72482 52881</a><a href="tel:+919675605868">+91 96756 05868</a><a href="mailto:dhruv7248ladla@gmail.com">dhruv7248ladla@gmail.com</a><a href="contact.html">Book Event →</a></div>
+    </div>
+    <div class="fbm"><span>© <span id="yr"></span> Dhruv Ladla. All Rights Reserved.</span><span>Made by <a href="https://www.instagram.com/nikhil.gupta.in/" target="_blank">Nikhil Gupta</a></span></div>
+  </div>
+</footer>
+<a class="float" href="https://wa.me/917248252881" target="_blank" aria-label="WhatsApp">💬</a>
+<script>
+document.getElementById('yr').textContent=new Date().getFullYear();
+const b=document.getElementById('burger'),m=document.getElementById('mm'),o=document.getElementById('overlay');function tm(){m.classList.toggle('open');o.classList.toggle('show')}b.onclick=tm;o.onclick=tm;
+</script>
+</body>
+</html>

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Photo Gallery | Dhruv Ladla — Glimpses of Bhakti</title>
+<meta name="description" content="Explore all stage photographs, temple kirtans, studio portraits, and Vrindavan festival moments of Dhruv Ladla Ji.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Marcellus&family=Mukta:wght@300;400;500;600;700;800&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fdfaf3;--panel:#fff;--panel2:#f7efdc;--gold:#a8741c;--gb:#b9811f;--gd:#c9a35a;--sf:#c8590d;--sfd:#a8420a;--mr:#6e1424;--royal:#3a0913;--ink:#2b1a0d;--ink2:#6a5436;--cream:#fff8e6;--line:rgba(168,116,28,.3);
+--fd:'Cinzel Decorative',serif;--fe:'Marcellus',serif;--fb:'Mukta',sans-serif;--fq:'Cormorant Garamond',serif}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:var(--fb);overflow-x:hidden;line-height:1.6}
+a{text-decoration:none;color:inherit}img{max-width:100%;display:block}button{font-family:inherit;cursor:pointer;border:none}
+.container{max-width:1180px;margin:0 auto;padding:0 24px;position:relative;z-index:2}
+section{position:relative;padding:90px 0;z-index:2}
+.tag{display:inline-flex;align-items:center;gap:10px;font-family:var(--fe);letter-spacing:4px;text-transform:uppercase;font-size:12.5px;color:var(--gold);margin-bottom:14px}
+.tag::before,.tag::after{content:'';width:26px;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}.tag::after{background:linear-gradient(90deg,var(--gold),transparent)}
+.title{font-family:var(--fd);font-size:clamp(28px,4.2vw,48px);font-weight:700;margin-bottom:14px;line-height:1.25}.title span{color:var(--gb)}
+.sub{font-family:var(--fq);font-style:italic;font-size:19px;color:var(--ink2);max-width:650px;margin-bottom:34px}.center{text-align:center;margin-left:auto;margin-right:auto}
+.gold-btn{display:inline-flex;align-items:center;gap:10px;border-radius:50px;font-weight:700;font-size:14px;background:linear-gradient(135deg,#dba636,var(--sfd));color:#fffaf0;padding:12px 26px;box-shadow:0 6px 0 #7a2f08}
+header{position:fixed;top:0;left:0;right:0;z-index:1000;padding:14px 0;background:rgba(253,250,243,.92);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;max-width:1180px;margin:0 auto;padding:0 24px;gap:16px}
+.logo{font-family:var(--fd);font-size:21px;color:var(--gb);display:flex;align-items:center;gap:10px;white-space:nowrap}.logo .om{color:var(--sf);font-size:24px}
+.nav-links{display:flex;gap:18px;align-items:center;flex-wrap:wrap}.nav-links a{font-size:13.5px;font-weight:600;color:var(--ink2)}.nav-links a:hover,.nav-links a.active{color:var(--gb)}
+.burger{display:none;flex-direction:column;gap:5px;background:none}.burger span{width:26px;height:2px;background:var(--gb)}
+.mobile-menu{position:fixed;top:0;right:-100%;width:78%;max-width:320px;height:100vh;background:linear-gradient(160deg,#fff,var(--panel2));z-index:1100;padding:96px 28px 40px;transition:right .45s;border-left:1px solid var(--line)}.mobile-menu.open{right:0}.mobile-menu a{display:block;padding:13px 0;font-size:16px;color:var(--ink2);border-bottom:1px solid var(--line);font-family:var(--fe)}
+.overlay-bg{position:fixed;inset:0;background:rgba(40,20,5,.5);z-index:1050;opacity:0;visibility:hidden;transition:.4s}.overlay-bg.show{opacity:1;visibility:visible}
+.page-hero{padding:145px 0 76px;background:linear-gradient(135deg,rgba(58,9,19,.88),rgba(110,20,36,.84)),url('img11.png') center 25%/cover no-repeat;color:var(--cream);text-align:center;border-bottom:3px solid var(--gb)}
+.page-hero h1{font-family:var(--fd);font-size:clamp(34px,5vw,58px);margin-bottom:12px}.page-hero h1 span{color:#f3cd77}
+.page-hero p{font-family:var(--fq);font-style:italic;font-size:21px;color:#f5e6c4;max-width:620px;margin:0 auto}
+.filters{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:36px}
+.fbtn{padding:9px 22px;border-radius:50px;border:1.5px solid var(--gd);background:#fff;color:var(--ink2);font-weight:700;font-size:13.5px;transition:.25s}
+.fbtn.on,.fbtn:hover{background:linear-gradient(135deg,#dba636,var(--sfd));color:#fff;border-color:transparent}
+.gal-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.gcard{background:#fff;border-radius:16px;overflow:hidden;border:3px solid #fff;box-shadow:0 7px 0 #d8bb78,0 20px 30px rgba(60,30,5,.18);cursor:pointer;transition:transform .35s;display:flex;flex-direction:column}
+.gcard.hide{display:none}
+.gcard:hover{transform:translateY(-7px)}
+.gimg{aspect-ratio:4/5;overflow:hidden;position:relative}
+.gimg img{width:100%;height:100%;object-fit:cover;object-position:top center;transition:transform .6s}
+.gcard:hover .gimg img{transform:scale(1.07)}
+.gcap{padding:14px 16px;background:#fffdf7;border-top:1px solid var(--line)}
+.gcap b{display:block;font-family:var(--fe);font-size:15.5px;color:var(--ink)}
+.gcap span{font-size:12.5px;color:var(--gold)}
+.stage{height:380px;perspective:1400px;display:flex;align-items:center;justify-content:center;overflow:hidden;margin-top:20px}
+.rg3{position:relative;width:150px;height:210px;transform-style:preserve-3d;animation:rs 36s linear infinite}.stage:hover .rg3{animation-play-state:paused}
+.rp{position:absolute;inset:0;border-radius:12px;background-size:cover;background-position:top center;border:4px solid #fff;box-shadow:0 22px 40px rgba(60,30,5,.35);cursor:pointer;transform:rotateY(calc(var(--i)*25.714deg)) translateZ(380px)}
+@keyframes rs{from{transform:rotateX(-8deg) rotateY(0)}to{transform:rotateX(-8deg) rotateY(-360deg)}}
+footer{background:linear-gradient(#fdfaf3,#f1e3bd);border-top:2px solid var(--gd);padding:60px 0 26px}
+.fg{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:36px;margin-bottom:40px}.fg p{color:var(--ink2);font-size:14px;margin-top:12px}
+.fc2 h5{font-family:var(--fe);color:var(--gold);font-size:16px;margin-bottom:14px}.fc2 a{display:block;color:var(--ink2);font-size:14px;margin-bottom:9px}
+.fbm{border-top:1px solid var(--line);padding-top:22px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;color:var(--ink2);font-size:13px}
+#lb{position:fixed;inset:0;z-index:9999;background:rgba(20,10,3,.9);display:none;align-items:center;justify-content:center;padding:24px;flex-direction:column;gap:14px}
+#lb.open{display:flex}#lb img{max-height:80vh;max-width:92vw;border-radius:12px;border:3px solid #f3cd77}
+#lbCap{color:#f5e6c4;font-family:var(--fe);font-size:17px;text-align:center}
+.lb-nav{display:flex;gap:14px}.lb-nav button{padding:9px 20px;border-radius:50px;background:rgba(255,255,255,.15);color:#fff;font-weight:700}
+.lb-x{position:absolute;top:20px;right:24px;width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.18);color:#fff;font-size:24px}
+.float{position:fixed;bottom:26px;right:26px;z-index:900;width:54px;height:54px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:23px;background:linear-gradient(135deg,#25d366,#128c46);color:#fff;box-shadow:0 5px 0 rgba(0,0,0,.25),0 14px 24px rgba(0,0,0,.3)}
+@media(max-width:980px){.gal-grid{grid-template-columns:repeat(2,1fr)}.fg{grid-template-columns:1fr}.nav-links,.nav-cta{display:none}.burger{display:flex}}
+@media(max-width:560px){.gal-grid{grid-template-columns:1fr}.rp{transform:rotateY(calc(var(--i)*25.714deg)) translateZ(230px)}.rg3{width:110px;height:160px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="nav-inner">
+    <a href="index.html" class="logo"><span class="om">ॐ</span> Dhruv Ladla</a>
+    <nav class="nav-links"><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="bhajans.html">Bhajans</a><a href="gallery.html" class="active">Gallery</a><a href="events.html">Events</a><a href="packages.html">Packages</a><a href="testimonials.html">Reviews</a><a href="contact.html">Contact</a></nav>
+    <div class="nav-cta"><a href="contact.html" class="gold-btn">📞 Book Now</a></div>
+    <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<div class="overlay-bg" id="overlay"></div>
+<div class="mobile-menu" id="mm"><a href="index.html">Home</a><a href="about.html">About &amp; Journey</a><a href="services.html">Services</a><a href="bhajans.html">Bhajans</a><a href="gallery.html">Gallery</a><a href="events.html">Events</a><a href="packages.html">Packages</a><a href="testimonials.html">Reviews</a><a href="contact.html">Contact</a></div>
+
+<section class="page-hero">
+  <div class="container">
+    <div style="color:#f3cd77;letter-spacing:3px;text-transform:uppercase;font-size:12.5px;margin-bottom:10px">Home ✦ Photo Gallery</div>
+    <h1>Glimpses of <span>Bhakti</span> &amp; Live Stages</h1>
+    <p>All 14 treasured photographs from Vrindavan mandirs, Bhajan Sandhyas, Phoolon Ki Holi, and studio recordings — tap any photo to view full screen.</p>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="filters">
+      <button class="fbtn on" onclick="flt('all',this)">All Moments (14)</button>
+      <button class="fbtn" onclick="flt('stage',this)">Live Stage</button>
+      <button class="fbtn" onclick="flt('temple',this)">Vrindavan &amp; Temples</button>
+      <button class="fbtn" onclick="flt('festival',this)">Festivals &amp; Holi</button>
+      <button class="fbtn" onclick="flt('studio',this)">Studio &amp; Portraits</button>
+    </div>
+    <div class="gal-grid" id="galGrid"></div>
+  </div>
+</section>
+
+<section style="background:linear-gradient(180deg,transparent,rgba(217,169,79,.16),transparent)">
+  <div class="container">
+    <div class="tag center">3D Showcase</div>
+    <h2 class="title center">Bhakti in <span>360° Motion</span></h2>
+    <p class="sub center">Hover to pause the rotating gallery · Click any frame to enlarge.</p>
+    <div class="stage"><div class="rg3" id="rg3"></div></div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="fg">
+      <div><a href="index.html" class="logo"><span class="om">ॐ</span> Dhruv Ladla</a><p>Devotional bhajan &amp; kirtan singer from Shri Vrindavan Dham.</p></div>
+      <div class="fc2"><h5>Explore</h5><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="bhajans.html">Bhajans</a></div>
+      <div class="fc2"><h5>Pages</h5><a href="gallery.html">Gallery</a><a href="events.html">Events</a><a href="packages.html">Packages</a><a href="testimonials.html">Reviews &amp; FAQ</a></div>
+      <div class="fc2"><h5>Contact</h5><a href="https://wa.me/917248252881" target="_blank">+91 72482 52881</a><a href="tel:+919675605868">+91 96756 05868</a><a href="mailto:dhruv7248ladla@gmail.com">dhruv7248ladla@gmail.com</a><a href="contact.html">Book Event →</a></div>
+    </div>
+    <div class="fbm"><span>© <span id="yr"></span> Dhruv Ladla. All Rights Reserved.</span><span>Made by <a href="https://www.instagram.com/nikhil.gupta.in/" target="_blank">Nikhil Gupta</a></span></div>
+  </div>
+</footer>
+
+<a class="float" href="https://wa.me/917248252881" target="_blank" aria-label="WhatsApp">💬</a>
+<div id="lb" onclick="if(event.target===this)closeLb()"><button class="lb-x" onclick="closeLb()">&times;</button><img id="lbImg" src="" alt=""><div id="lbCap"></div><div class="lb-nav"><button onclick="step(-1)">← Prev</button><button onclick="step(1)">Next →</button></div></div>
+<script>
+document.getElementById('yr').textContent=new Date().getFullYear();
+const b=document.getElementById('burger'),m=document.getElementById('mm'),o=document.getElementById('overlay');function tm(){m.classList.toggle('open');o.classList.toggle('show')}b.onclick=tm;o.onclick=tm;
+const PHOTOS=[
+  {src:'img1.png',t:'Shyam Darbar Kirtan',c:'temple',l:'Temple & Sankirtan'},
+  {src:'img2.png',t:'Devotees Blessings & Joy',c:'stage',l:'Live Stage'},
+  {src:'img3.png',t:'Shri Radha-Krishna Darbar',c:'temple',l:'Temple Aarti'},
+  {src:'img4.png',t:'Harmonium Bhajan Sandhya',c:'stage',l:'Live Stage'},
+  {src:'img5.png',t:'Vrindavan Tilak Portrait',c:'studio',l:'Portrait'},
+  {src:'img6.png',t:'Utsav Pagdi & Garland',c:'festival',l:'Festival Special'},
+  {src:'img7.png',t:'Acoustic Studio Session',c:'studio',l:'Studio Music'},
+  {src:'img8.png',t:'Guitar & Melodies',c:'studio',l:'Studio Music'},
+  {src:'img9.png',t:'Evening Society Bhajan Sandhya',c:'stage',l:'Live Event'},
+  {src:'img10.png',t:'Soulful Chandan Kirtan',c:'stage',l:'Live Kirtan'},
+  {src:'img11.png',t:'Phoolon Ki Holi Mahotsav',c:'festival',l:'Holi & Utsav'},
+  {src:'img12.png',t:'Satsang Evening Bliss',c:'stage',l:'Satsang'},
+  {src:'img13.png',t:'Shri Harivansh Harmonium Seva',c:'temple',l:'Vrindavan Dham'},
+  {src:'img14.png',t:'Vrindavan Kunj Sankirtan',c:'temple',l:'Vrindavan Dham'}
+];
+document.getElementById('galGrid').innerHTML=PHOTOS.map((p,i)=>`<div class="gcard" data-cat="${p.c}" onclick="openLb(${i})"><div class="gimg"><img src="${p.src}" alt="${p.t}" loading="lazy"></div><div class="gcap"><b>${p.t}</b><span>${p.l}</span></div></div>`).join('');
+document.getElementById('rg3').innerHTML=PHOTOS.map((p,i)=>`<div class="rp" style="--i:${i};background-image:url(${p.src})" onclick="openLb(${i})"></div>`).join('');
+function flt(c,btn){document.querySelectorAll('.fbtn').forEach(x=>x.classList.remove('on'));btn.classList.add('on');document.querySelectorAll('.gcard').forEach(k=>k.classList.toggle('hide',c!=='all'&&k.dataset.cat!==c))}
+let cur=0;
+function openLb(i){cur=i;showLb();document.getElementById('lb').classList.add('open');document.body.style.overflow='hidden'}
+function showLb(){document.getElementById('lbImg').src=PHOTOS[cur].src;document.getElementById('lbCap').textContent=PHOTOS[cur].t+' — '+PHOTOS[cur].l}
+function step(d){cur=(cur+d+PHOTOS.length)%PHOTOS.length;showLb()}
+function closeLb(){document.getElementById('lb').classList.remove('open');document.body.style.overflow=''}
+document.addEventListener('keydown',e=>{if(!document.getElementById('lb').classList.contains('open'))return;if(e.key==='Escape')closeLb();if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
+</script>
+</body>
+</html>
